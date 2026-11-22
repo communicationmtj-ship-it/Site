@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Send, FileText, Briefcase, Mail, Phone, User } from 'lucide-react';
+import React, { useState, useRef } from 'react';
+import { Send, FileText, Briefcase, Mail, Phone, User, Loader2 } from 'lucide-react';
 import { toast } from 'sonner';
 import axios from 'axios';
 import { Link } from 'react-router-dom';
@@ -22,6 +22,8 @@ const Recrutement = () => {
   const [attachments, setAttachments] = useState([]);
   const [fileNames, setFileNames] = useState([]);
   const [consent, setConsent] = useState(false);
+  const [envoiEnCours, setEnvoiEnCours] = useState(false);
+  const envoiRef = useRef(false);
   const [formLoadedAt] = useState(() => String(Date.now() / 1000));
 
   const handleChange = (e) => {
@@ -49,6 +51,10 @@ const Recrutement = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    // 22/11/2026 : un seul envoi à la fois. Le bouton restait cliquable pendant l'envoi (quelques secondes) et
+    // chaque clic renvoyait la demande (5 mails identiques le 22/11/2026). Le drapeau useRef bloque aussi deux
+    // clics plus rapides que l'affichage ; le bouton est grisé tant que la réponse n'est pas revenue.
+    if (envoiRef.current) return;
     if (!consent) {
       toast.error("Consentement requis", {
         description: "Veuillez cocher la case de consentement pour envoyer votre candidature.",
@@ -76,6 +82,8 @@ const Recrutement = () => {
       submitData.append('attachments', file);
     });
     
+    envoiRef.current = true;
+    setEnvoiEnCours(true);
     // Call backend API
     axios.post(`${BACKEND_URL}/api/recrutement`, submitData, {
       headers: {
@@ -114,6 +122,10 @@ const Recrutement = () => {
         toast.error("Erreur", {
           description: error.response?.data?.message || "Une erreur est survenue. Veuillez réessayer.",
         });
+      })
+      .finally(() => {
+        envoiRef.current = false;
+        setEnvoiEnCours(false);
       });
   };
 
@@ -319,9 +331,13 @@ const Recrutement = () => {
                 <div className="text-center pt-4">
                   <button
                     type="submit"
-                    className="group px-10 py-4 bg-amber-400 hover:bg-amber-500 text-black font-bold text-lg uppercase tracking-wider transition-all duration-300 transform hover:scale-105 inline-flex items-center"
+                    disabled={envoiEnCours}
+                    aria-busy={envoiEnCours}
+                    className="group px-10 py-4 bg-amber-400 hover:bg-amber-500 text-black font-bold text-lg uppercase tracking-wider transition-all duration-300 transform hover:scale-105 inline-flex items-center disabled:opacity-60 disabled:cursor-wait disabled:hover:scale-100 disabled:hover:bg-amber-400"
                   >
-                    <Send size={20} className="mr-3 group-hover:translate-x-1 transition-transform" />
+                    {envoiEnCours
+                      ? <Loader2 size={20} className="mr-3 animate-spin" aria-hidden="true" />
+                      : <Send size={20} className="mr-3 group-hover:translate-x-1 transition-transform" />}
                     Envoyer ma candidature
                   </button>
                 </div>

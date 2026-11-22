@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { FileText, Send, CheckCircle } from 'lucide-react';
+import React, { useState, useRef } from 'react';
+import { FileText, Send, CheckCircle, Loader2 } from 'lucide-react';
 import { quoteForm } from '../data/mock';
 import { toast } from '../components/ui/sonner';
 import axios from 'axios';
@@ -16,6 +16,8 @@ const Quote = () => {
     message: '',
   });
   const [consent, setConsent] = useState(false);
+  const [envoiEnCours, setEnvoiEnCours] = useState(false);
+  const envoiRef = useRef(false);
   const [attachment, setAttachment] = useState(null);
   const [fileName, setFileName] = useState('');
   const [formLoadedAt] = useState(() => String(Date.now() / 1000));
@@ -45,6 +47,10 @@ const Quote = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    // 22/11/2026 : un seul envoi à la fois. Le bouton restait cliquable pendant l'envoi (quelques secondes) et
+    // chaque clic renvoyait la demande (5 mails identiques le 22/11/2026). Le drapeau useRef bloque aussi deux
+    // clics plus rapides que l'affichage ; le bouton est grisé tant que la réponse n'est pas revenue.
+    if (envoiRef.current) return;
     
     // Create FormData for file upload
     const submitData = new FormData();
@@ -65,6 +71,8 @@ const Quote = () => {
       submitData.append('attachment', attachment);
     }
     
+    envoiRef.current = true;
+    setEnvoiEnCours(true);
     // Call backend API
     axios.post(`${BACKEND_URL}/api/quote`, submitData, {
       headers: {
@@ -104,6 +112,10 @@ const Quote = () => {
         toast.error("Erreur", {
           description: error.response?.data?.message || "Une erreur est survenue. Veuillez réessayer.",
         });
+      })
+      .finally(() => {
+        envoiRef.current = false;
+        setEnvoiEnCours(false);
       });
   };
 
@@ -301,9 +313,13 @@ const Quote = () => {
               <div className="text-center pt-4">
                 <button
                   type="submit"
-                  className="group px-10 py-4 bg-amber-400 hover:bg-amber-500 text-black font-bold text-lg uppercase tracking-wider transition-all duration-300 transform hover:scale-105 inline-flex items-center"
+                  disabled={envoiEnCours}
+                  aria-busy={envoiEnCours}
+                  className="group px-10 py-4 bg-amber-400 hover:bg-amber-500 text-black font-bold text-lg uppercase tracking-wider transition-all duration-300 transform hover:scale-105 inline-flex items-center disabled:opacity-60 disabled:cursor-wait disabled:hover:scale-100 disabled:hover:bg-amber-400"
                 >
-                  <Send size={20} className="mr-3 group-hover:translate-x-1 transition-transform" />
+                  {envoiEnCours
+                    ? <Loader2 size={20} className="mr-3 animate-spin" aria-hidden="true" />
+                    : <Send size={20} className="mr-3 group-hover:translate-x-1 transition-transform" />}
                   Envoyer la demande
                 </button>
               </div>

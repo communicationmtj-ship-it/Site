@@ -91,6 +91,22 @@ class _FausseCollection:
             if all(doc.get(k) == v for k, v in filtre.items()):
                 doc.update(maj.get("$set", {}))
 
+    async def find_one(self, filtre, projection=None):
+        # 22/11/2026 : le contrôle des demandes reçues deux fois cherche la même demande récente
+        # (égalité, « $gte » sur la date, « $ne » sur l'état du mail), comme MongoDB.
+        def correspond(valeur, condition):
+            if isinstance(condition, dict):
+                if "$gte" in condition and (valeur is None or valeur < condition["$gte"]):
+                    return False
+                if "$ne" in condition and valeur == condition["$ne"]:
+                    return False
+                return True
+            return valeur == condition
+        for doc in reversed(self.docs):
+            if all(correspond(doc.get(k), v) for k, v in filtre.items()):
+                return dict(doc)
+        return None
+
 
 class _FausseBase:
     def __init__(self):

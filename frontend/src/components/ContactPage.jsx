@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
 import FloatingCTA from './FloatingCTA';
-import { Mail, Phone, MapPin, Send, MessageSquare } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, MessageSquare, Loader2 } from 'lucide-react';
 import { contactInfo, companyInfo, postalAddressSchema } from '../data/mock';
 import { toast } from 'sonner';
 import axios from 'axios';
@@ -24,6 +24,8 @@ const ContactPage = () => {
   const [attachment, setAttachment] = useState(null);
   const [fileName, setFileName] = useState('');
   const [consent, setConsent] = useState(false);
+  const [envoiEnCours, setEnvoiEnCours] = useState(false);
+  const envoiRef = useRef(false);
   const [formLoadedAt] = useState(() => String(Date.now() / 1000));
 
   const handleChange = (e) => {
@@ -44,6 +46,10 @@ const ContactPage = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    // 22/11/2026 : un seul envoi à la fois. Le bouton restait cliquable pendant l'envoi (quelques secondes) et
+    // chaque clic renvoyait la demande (5 mails identiques le 22/11/2026). Le drapeau useRef bloque aussi deux
+    // clics plus rapides que l'affichage ; le bouton est grisé tant que la réponse n'est pas revenue.
+    if (envoiRef.current) return;
     if (!consent) {
       toast.error("Consentement requis", { description: "Veuillez cocher la case de consentement pour envoyer votre message." });
       return;
@@ -63,6 +69,8 @@ const ContactPage = () => {
     submitData.append('hp', e.target.elements?.hp?.value || '');
     if (attachment) submitData.append('attachment', attachment);
 
+    envoiRef.current = true;
+    setEnvoiEnCours(true);
     axios.post(`${BACKEND_URL}/api/contact`, submitData, {
       headers: { 'Content-Type': 'multipart/form-data' },
     })
@@ -89,6 +97,10 @@ const ContactPage = () => {
         toast.error("Erreur", {
           description: error.response?.data?.message || "Une erreur est survenue. Veuillez réessayer.",
         });
+      })
+      .finally(() => {
+        envoiRef.current = false;
+        setEnvoiEnCours(false);
       });
   };
 
@@ -241,8 +253,10 @@ const ContactPage = () => {
                       </span>
                     </label>
                   </div>
-                  <button type="submit" className="group w-full px-8 py-4 bg-amber-400 hover:bg-amber-500 text-black font-bold uppercase tracking-wider transition-all duration-300 transform hover:scale-105 inline-flex items-center justify-center" data-testid="contact-submit">
-                    <Send size={20} className="mr-3 group-hover:translate-x-1 transition-transform" />
+                  <button type="submit" disabled={envoiEnCours} aria-busy={envoiEnCours} className="group w-full px-8 py-4 bg-amber-400 hover:bg-amber-500 text-black font-bold uppercase tracking-wider transition-all duration-300 transform hover:scale-105 inline-flex items-center justify-center disabled:opacity-60 disabled:cursor-wait disabled:hover:scale-100 disabled:hover:bg-amber-400" data-testid="contact-submit">
+                    {envoiEnCours
+                      ? <Loader2 size={20} className="mr-3 animate-spin" aria-hidden="true" />
+                      : <Send size={20} className="mr-3 group-hover:translate-x-1 transition-transform" />}
                     Envoyer le message
                   </button>
                   <div className="absolute opacity-0 -z-10" aria-hidden="true" tabIndex={-1}>

@@ -1,9 +1,10 @@
 from fastapi import APIRouter, UploadFile, File, Form
 from typing import List, Optional
 from pathlib import Path
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import uuid
 import logging
+from contextlib import contextmanager
 
 from email_service import send_quote_email, send_contact_email, send_recruitment_email
 from security import (
@@ -23,6 +24,10 @@ UPLOAD_DIR.mkdir(exist_ok=True)
 # 15/11/2026 (règle de Théo : « soit tu met pas soit tu laisse ce qui etait ») : les messages affichés au
 # visiteur après un envoi sont ceux du site en ligne, mot pour mot.
 GENERIC_ERROR = "Une erreur est survenue. Veuillez reessayer."
+MESSAGE_DEVIS_ENVOYE = "Votre demande de devis a ete envoyee avec succes. Nous vous contacterons dans les plus brefs delais."
+MESSAGE_CONTACT_ENVOYE = "Votre message a ete envoye avec succes. Nous vous repondrons dans les plus brefs delais."
+MESSAGE_CANDIDATURE_ENVOYEE = ("Votre candidature a ete envoyee avec succes. Nous examinerons votre profil et vous "
+                               "contacterons rapidement.")
 
 
 def _get_db():
@@ -86,6 +91,53 @@ def _validate_base_contact(name: str, email: str, message: str, phone: str | Non
     }
 
 
+# ─── Demande envoyée plusieurs fois de suite (22/11/2026) ─────────
+# Le 22/11/2026 à 18:53, une même demande de devis est arrivée 5 fois : le bouton restait cliquable pendant
+# l'envoi du mail (quelques secondes) et chaque clic envoyait la demande. Le bouton est désormais bloqué
+# pendant l'envoi (frontend) ; le serveur, lui, ne garde et n'envoie qu'UNE fois une demande identique :
+# même formulaire, mêmes champs saisis, reçue il y a moins de FENETRE_DOUBLON_MINUTES, dont le mail est
+# parti ou en cours d'envoi. Si le mail de la première n'est PAS parti (email_sent False), la nouvelle
+# passe : l'équipe doit être prévenue. Le visiteur reçoit la même réponse que pour la première.
+
+FENETRE_DOUBLON_MINUTES = 10
+EN_COURS = "en cours d'enregistrement"
+_en_cours: set = set()
+
+
+@contextmanager
+def _demande_en_cours(kind: str, champs: dict):
+    """Rend True si une demande identique est EN TRAIN d'être enregistrée (deux clics presque simultanés : la
+    base ne l'a pas encore), sinon la marque « en cours » jusqu'à la fin du bloc. Pas de await entre le test et
+    la marque : deux requêtes du même serveur ne passent jamais toutes les deux."""
+    cle = (kind,) + tuple(sorted(champs.items()))
+    if cle in _en_cours:
+        yield True
+        return
+    _en_cours.add(cle)
+    try:
+        yield False
+    finally:
+        _en_cours.discard(cle)
+
+
+async def _demande_deja_recue(collection, champs: dict) -> Optional[str]:
+    """L'identifiant de la même demande reçue il y a moins de FENETRE_DOUBLON_MINUTES (mail parti ou en
+    cours d'envoi), sinon None."""
+    depuis = (datetime.now(timezone.utc) - timedelta(minutes=FENETRE_DOUBLON_MINUTES)).isoformat()
+    doc = await collection.find_one(
+        {**champs, "timestamp": {"$gte": depuis}, "email_sent": {"$ne": False}},
+        {"_id": 0, "id": 1},
+    )
+    return (doc or {}).get("id") or None
+
+
+def _signaler_doublon(kind: str, premier: str) -> None:
+    """Au journal, sans donnée du visiteur : la nature de la demande et l'identifiant de la première."""
+    origine = premier if premier == EN_COURS else f"id {premier}"
+    logger.info(f"Demande de {kind} reçue une nouvelle fois (même contenu, moins de {FENETRE_DOUBLON_MINUTES} min) : "
+                f"ni enregistrée ni envoyée une seconde fois (première demande : {origine}).")
+
+
 async def _mark_email_sent(collection, record_id: str, sent: bool, kind: str) -> None:
     """Le mail est le seul moyen de prévenir l'équipe (13/11/2026, règle « échec visible ») :
     l'état d'envoi est gardé avec la demande (email_sent), compté par le tableau
@@ -130,26 +182,36 @@ async def submit_quote(
         fields["serviceType"] = validate_field("serviceType", serviceType)
         fields["company"] = validate_field("company", company) if company else None
 
-        att_path, att_name = (None, None)
-        if attachment and attachment.filename:
-            att_path, att_name = _save_single_upload(attachment)
-
         db = _get_db()
         record_id = str(uuid.uuid4())
         # Date de début et urgence (site-104), facultatives, texte court gardé tel quel.
         start_date = (startDate or "").strip()[:40] or None
         urgency_value = (urgency or "").strip()[:40] or None
-        await db.quotes.insert_one({
-            "id": record_id,
-            **fields,
-            "attachment_filename": att_name,
-            "attachment_path": att_path,
-            "start_date": start_date,
-            "urgency": urgency_value,
-            **_consent_record(consent),
-            "timestamp": datetime.now(timezone.utc).isoformat(),
-            "status": "pending",
-        })
+        champs = {
+            "name": fields["name"], "email": fields["email"], "phone": fields["phone"],
+            "serviceType": fields["serviceType"], "company": fields["company"], "message": fields["message"],
+        }
+        with _demande_en_cours("devis", champs) as deja_en_cours:
+            premier = EN_COURS if deja_en_cours else await _demande_deja_recue(db.quotes, champs)
+            if premier:
+                _signaler_doublon("devis", premier)
+                return {"status": "success", "message": MESSAGE_DEVIS_ENVOYE}
+
+            att_path, att_name = (None, None)
+            if attachment and attachment.filename:
+                att_path, att_name = _save_single_upload(attachment)
+
+            await db.quotes.insert_one({
+                "id": record_id,
+                **fields,
+                "attachment_filename": att_name,
+                "attachment_path": att_path,
+                "start_date": start_date,
+                "urgency": urgency_value,
+                **_consent_record(consent),
+                "timestamp": datetime.now(timezone.utc).isoformat(),
+                "status": "pending",
+            })
 
         sent = send_quote_email(
             name=fields["name"], company=fields["company"], email=fields["email"],
@@ -159,7 +221,7 @@ async def submit_quote(
         )
         await _mark_email_sent(db.quotes, record_id, sent, "devis")
 
-        return {"status": "success", "message": "Votre demande de devis a ete envoyee avec succes. Nous vous contacterons dans les plus brefs delais."}
+        return {"status": "success", "message": MESSAGE_DEVIS_ENVOYE}
 
     except ValueError as e:
         logger.warning(f"Validation error (quote): {e}")
@@ -195,22 +257,32 @@ async def submit_contact(
         fields = _validate_base_contact(name, email, message, phone)
         fields["subject"] = validate_field("subject", subject)
 
-        att_path, att_name = (None, None)
-        if attachment and attachment.filename:
-            att_path, att_name = _save_single_upload(attachment)
-
         db = _get_db()
         record_id = str(uuid.uuid4())
-        await db.contacts.insert_one({
-            "id": record_id,
-            **fields,
-            "subject": fields["subject"],
-            "attachment_filename": att_name,
-            "attachment_path": att_path,
-            **_consent_record(consent),
-            "timestamp": datetime.now(timezone.utc).isoformat(),
-            "status": "pending",
-        })
+        champs = {
+            "name": fields["name"], "email": fields["email"], "phone": fields["phone"],
+            "subject": fields["subject"], "message": fields["message"],
+        }
+        with _demande_en_cours("contact", champs) as deja_en_cours:
+            premier = EN_COURS if deja_en_cours else await _demande_deja_recue(db.contacts, champs)
+            if premier:
+                _signaler_doublon("contact", premier)
+                return {"status": "success", "message": MESSAGE_CONTACT_ENVOYE}
+
+            att_path, att_name = (None, None)
+            if attachment and attachment.filename:
+                att_path, att_name = _save_single_upload(attachment)
+
+            await db.contacts.insert_one({
+                "id": record_id,
+                **fields,
+                "subject": fields["subject"],
+                "attachment_filename": att_name,
+                "attachment_path": att_path,
+                **_consent_record(consent),
+                "timestamp": datetime.now(timezone.utc).isoformat(),
+                "status": "pending",
+            })
 
         sent = send_contact_email(
             name=fields["name"], email=fields["email"], phone=fields["phone"],
@@ -218,7 +290,7 @@ async def submit_contact(
         )
         await _mark_email_sent(db.contacts, record_id, sent, "contact")
 
-        return {"status": "success", "message": "Votre message a ete envoye avec succes. Nous vous repondrons dans les plus brefs delais."}
+        return {"status": "success", "message": MESSAGE_CONTACT_ENVOYE}
 
     except ValueError as e:
         logger.warning(f"Validation error (contact): {e}")
@@ -282,20 +354,29 @@ async def submit_recruitment(
         phone = validate_phone(phone)
         message = validate_field("message", message)
 
-        att_paths, att_names = _save_multiple_uploads(attachments)
-
         db = _get_db()
         record_id = str(uuid.uuid4())
-        await db.recruitments.insert_one({
-            "id": record_id,
-            "firstName": firstName, "lastName": lastName,
-            "email": email, "phone": phone, "message": message,
-            "attachment_filenames": att_names,
-            "attachment_paths": att_paths,
-            **_consent_record(consent),
-            "timestamp": datetime.now(timezone.utc).isoformat(),
-            "status": "pending",
-        })
+        champs = {
+            "firstName": firstName, "lastName": lastName, "email": email, "phone": phone, "message": message,
+        }
+        with _demande_en_cours("recrutement", champs) as deja_en_cours:
+            premier = EN_COURS if deja_en_cours else await _demande_deja_recue(db.recruitments, champs)
+            if premier:
+                _signaler_doublon("recrutement", premier)
+                return {"status": "success", "message": MESSAGE_CANDIDATURE_ENVOYEE}
+
+            att_paths, att_names = _save_multiple_uploads(attachments)
+
+            await db.recruitments.insert_one({
+                "id": record_id,
+                "firstName": firstName, "lastName": lastName,
+                "email": email, "phone": phone, "message": message,
+                "attachment_filenames": att_names,
+                "attachment_paths": att_paths,
+                **_consent_record(consent),
+                "timestamp": datetime.now(timezone.utc).isoformat(),
+                "status": "pending",
+            })
 
         sent = send_recruitment_email(
             first_name=firstName, last_name=lastName, email=email,
@@ -303,7 +384,7 @@ async def submit_recruitment(
         )
         await _mark_email_sent(db.recruitments, record_id, sent, "recrutement")
 
-        return {"status": "success", "message": "Votre candidature a ete envoyee avec succes. Nous examinerons votre profil et vous contacterons rapidement."}
+        return {"status": "success", "message": MESSAGE_CANDIDATURE_ENVOYEE}
 
     except ValueError as e:
         logger.warning(f"Validation error (recruitment): {e}")
