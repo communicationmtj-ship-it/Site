@@ -9,12 +9,19 @@ FENETRE_DOUBLON_MINUTES, mail parti ou en cours). Si le mail de la première n'e
 Le visiteur reçoit la même réponse ; les textes affichés restent ceux du site en ligne, mot pour mot.
 Données d'essai fictives (domaine example.com), aucune donnée de visiteur réel.
 """
+import asyncio
 import logging
+import os
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pytest
+
+# database.py lit ces deux variables à l'import du serveur : posées ici aussi (relecture adverse du 22/11/2026 : ce
+# fichier ne devait pas dépendre de l'ordre de la suite). Aucune base n'est jointe : la base est simulée.
+os.environ.setdefault("MONGO_URL", "mongodb://127.0.0.1:1")
+os.environ.setdefault("DB_NAME", "essai_site_double_envoi_22_11")
 
 REPO = Path(__file__).resolve().parents[2]
 SRC = REPO / "frontend" / "src" / "components"
@@ -34,18 +41,9 @@ class _FausseCollection:
                 doc.update(maj.get("$set", {}))
 
     async def find_one(self, filtre, projection=None):
-        def correspond(valeur, condition):
-            if isinstance(condition, dict):
-                inconnus = set(condition) - {"$gte", "$ne"}
-                assert not inconnus, f"opérateur non simulé : {inconnus}"
-                if "$gte" in condition and (valeur is None or valeur < condition["$gte"]):
-                    return False
-                if "$ne" in condition and valeur == condition["$ne"]:
-                    return False
-                return True
-            return valeur == condition
+        from fausse_base_formulaires import correspond
         for doc in reversed(self.docs):
-            if all(correspond(doc.get(k), v) for k, v in filtre.items()):
+            if correspond(doc, filtre):
                 return dict(doc)
         return None
 
@@ -138,6 +136,18 @@ def test_mail_en_cours_d_envoi_compte_comme_parti(site):
     assert len(base.quotes.docs) == 1 and len(envois["devis"]) == 1
 
 
+def test_etat_du_mail_jamais_note_ne_retient_pas_au_dela_du_delai_court(site):
+    """Serveur arrêté entre l'enregistrement et l'état du mail : passé FENETRE_EN_COURS_MINUTES, la demande passe."""
+    client, base, envois, _etat, forms, _tmp = site
+    client.post("/api/quote", data=_devis(), headers=_ip(10))
+    base.quotes.docs[0].pop("email_sent")
+    vieux = datetime.now(timezone.utc) - timedelta(minutes=forms.FENETRE_EN_COURS_MINUTES + 1)
+    base.quotes.docs[0]["timestamp"] = vieux.isoformat()
+    client.post("/api/quote", data=_devis(), headers=_ip(10))
+    assert len(base.quotes.docs) == 2 and len(envois["devis"]) == 2
+    assert forms.FENETRE_EN_COURS_MINUTES < forms.FENETRE_DOUBLON_MINUTES
+
+
 def test_autre_message_ou_autre_service_ce_n_est_pas_un_doublon(site):
     client, base, envois, _etat, _forms, _tmp = site
     client.post("/api/quote", data=_devis(), headers=_ip(4))
@@ -154,6 +164,30 @@ def test_meme_demande_apres_la_fenetre_repart(site):
     base.quotes.docs[0]["timestamp"] = vieux.isoformat()
     client.post("/api/quote", data=_devis(), headers=_ip(5))
     assert len(base.quotes.docs) == 2 and len(envois["devis"]) == 2
+
+
+def test_autre_piece_jointe_ou_piece_ajoutee_ce_n_est_pas_un_doublon(site):
+    """Relecture adverse du 22/11/2026 : une demande complétée d'une pièce n'est jamais jetée."""
+    client, base, envois, _etat, _forms, tmp = site
+    client.post("/api/quote", data=_devis(), headers=_ip(11))
+    client.post("/api/quote", data=_devis(), files={"attachment": ("cahier.pdf", b"%PDF-1.4 a", "application/pdf")},
+                headers=_ip(11))
+    client.post("/api/quote", data=_devis(), files={"attachment": ("plan.pdf", b"%PDF-1.4 b", "application/pdf")},
+                headers=_ip(11))
+    assert len(base.quotes.docs) == 3 and len(envois["devis"]) == 3
+    cv = {"attachments": ("cv.pdf", b"%PDF-1.4 cv", "application/pdf")}
+    carte = {"attachments": ("carte.pdf", b"%PDF-1.4 carte", "application/pdf")}
+    client.post("/api/recrutement", data=_candidature(), files=cv, headers=_ip(12))
+    client.post("/api/recrutement", data=_candidature(), files=carte, headers=_ip(12))
+    assert len(base.recruitments.docs) == 2 and len(envois["recrutement"]) == 2
+
+
+def test_piece_refusee_reste_refusee_meme_apres_une_demande_identique(site):
+    client, base, _envois, _etat, _forms, _tmp = site
+    client.post("/api/contact", data=_contact(), headers=_ip(13))
+    r = client.post("/api/contact", data=_contact(), files={"attachment": ("outil.exe", b"MZ", "application/octet-stream")},
+                    headers=_ip(13)).json()
+    assert r["status"] == "error" and len(base.contacts.docs) == 1
 
 
 def test_la_piece_jointe_du_doublon_n_est_pas_gardee(site):
@@ -179,20 +213,36 @@ def test_contact_et_candidature_une_seule_fois(site):
     assert len(list(Path(tmp).iterdir())) == 1
 
 
-def test_deux_requetes_simultanees_une_seule_passe():
-    """Deux clics presque simultanés : la seconde arrive pendant que la première est enregistrée."""
+def test_deux_requetes_simultanees_la_seconde_attend_la_premiere():
+    """Deux clics presque simultanés : la seconde attend que la première soit enregistrée ou refusée, puis cherche
+    en base ; elle ne répond jamais « envoyée » avant de savoir (relecture adverse du 22/11/2026)."""
     from routers import forms
-    champs = {"email": MAIL, "message": "Besoin fictif"}
-    with forms._demande_en_cours("devis", champs) as premiere:
-        with forms._demande_en_cours("devis", dict(champs)) as seconde:
-            assert premiere is False and seconde is True
-        with forms._demande_en_cours("contact", champs) as autre_formulaire:
-            assert autre_formulaire is False
-    assert not forms._en_cours                     # rien ne reste marqué après la fin
-    with pytest.raises(RuntimeError):
-        with forms._demande_en_cours("devis", champs):
-            raise RuntimeError("panne pendant l'enregistrement")
-    assert not forms._en_cours                     # une panne ne bloque pas les demandes suivantes
+    champs = {"email": MAIL, "message": "Besoin fictif", "attachment_filenames": ["cv.pdf"]}
+    ordre = []
+
+    async def premiere(echoue):
+        async with forms._une_demande_a_la_fois("devis", champs):
+            ordre.append("premiere entre")
+            await asyncio.sleep(0.2)
+            ordre.append("premiere sort")
+            if echoue:
+                raise ValueError("pièce refusée")
+
+    async def seconde():
+        await asyncio.sleep(0.05)
+        async with forms._une_demande_a_la_fois("devis", dict(champs)):
+            ordre.append("seconde entre")
+
+    async def scene(echoue):
+        ordre.clear()
+        r = await asyncio.gather(premiere(echoue), seconde(), return_exceptions=True)
+        return r
+
+    asyncio.run(scene(False))
+    assert ordre == ["premiere entre", "premiere sort", "seconde entre"]
+    r = asyncio.run(scene(True))                   # la première échoue : la seconde passe quand même ensuite
+    assert isinstance(r[0], ValueError) and ordre == ["premiere entre", "premiere sort", "seconde entre"]
+    assert not forms._en_cours                     # rien ne reste marqué, même après une panne
 
 
 def test_journal_du_doublon_sans_donnee_du_visiteur(site, caplog):
@@ -228,5 +278,8 @@ def test_bouton_bloque_pendant_l_envoi(nom, libelle):
     assert ".finally(() => {\n        envoiRef.current = false;\n        setEnvoiEnCours(false);" in texte
     assert "disabled={envoiEnCours}" in texte and "aria-busy={envoiEnCours}" in texte
     assert libelle in texte                        # le texte du bouton ne change pas
-    # le drapeau est posé juste avant l'appel au serveur, après les refus locaux (consentement)
-    assert texte.index("envoiRef.current = true;") < texte.index("axios.post(")
+    # le drapeau est posé juste avant l'appel au serveur, après les refus locaux (consentement), qui ne bloquent rien
+    pose = texte.index("envoiRef.current = true;")
+    assert texte.index("if (envoiRef.current) return;") < pose < texte.index("axios.post(")
+    if "Consentement requis" in texte:
+        assert texte.index("Consentement requis") < pose

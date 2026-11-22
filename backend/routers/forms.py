@@ -2,9 +2,10 @@ from fastapi import APIRouter, UploadFile, File, Form
 from typing import List, Optional
 from pathlib import Path
 from datetime import datetime, timedelta, timezone
+import asyncio
 import uuid
 import logging
-from contextlib import contextmanager
+from contextlib import asynccontextmanager
 
 from email_service import send_quote_email, send_contact_email, send_recruitment_email
 from security import (
@@ -100,32 +101,47 @@ def _validate_base_contact(name: str, email: str, message: str, phone: str | Non
 # passe : l'équipe doit être prévenue. Le visiteur reçoit la même réponse que pour la première.
 
 FENETRE_DOUBLON_MINUTES = 10
-EN_COURS = "en cours d'enregistrement"
+# Mail sans état noté (envoi en cours, ou serveur arrêté avant de noter l'état) : « en cours » pendant ce délai
+# seulement ; au-delà, la demande suivante passe (relecture adverse du 22/11/2026 : un état jamais noté ne doit pas
+# faire jeter la nouvelle demande pendant 10 minutes).
+FENETRE_EN_COURS_MINUTES = 2
+ATTENTE_EN_COURS_SECONDES = 60
 _en_cours: set = set()
 
 
-@contextmanager
-def _demande_en_cours(kind: str, champs: dict):
-    """Rend True si une demande identique est EN TRAIN d'être enregistrée (deux clics presque simultanés : la
-    base ne l'a pas encore), sinon la marque « en cours » jusqu'à la fin du bloc. Pas de await entre le test et
-    la marque : deux requêtes du même serveur ne passent jamais toutes les deux."""
-    cle = (kind,) + tuple(sorted(champs.items()))
-    if cle in _en_cours:
-        yield True
-        return
+def _cle(kind: str, champs: dict) -> tuple:
+    return (kind,) + tuple(sorted((k, tuple(v) if isinstance(v, list) else v) for k, v in champs.items()))
+
+
+@asynccontextmanager
+async def _une_demande_a_la_fois(kind: str, champs: dict):
+    """Deux demandes identiques presque simultanées passent l'une après l'autre : la seconde attend que la première
+    soit enregistrée (ou refusée), puis cherche en base. Elle ne répond jamais « envoyée » avant de savoir
+    (relecture adverse du 22/11/2026). Pas de await entre le test et la marque ; attente bornée."""
+    cle = _cle(kind, champs)
+    attendu = 0.0
+    while cle in _en_cours and attendu < ATTENTE_EN_COURS_SECONDES:
+        await asyncio.sleep(0.05)
+        attendu += 0.05
     _en_cours.add(cle)
     try:
-        yield False
+        yield
     finally:
         _en_cours.discard(cle)
 
 
 async def _demande_deja_recue(collection, champs: dict) -> Optional[str]:
-    """L'identifiant de la même demande reçue il y a moins de FENETRE_DOUBLON_MINUTES (mail parti ou en
-    cours d'envoi), sinon None."""
-    depuis = (datetime.now(timezone.utc) - timedelta(minutes=FENETRE_DOUBLON_MINUTES)).isoformat()
+    """L'identifiant de la même demande (mêmes champs saisis, mêmes pièces jointes) reçue il y a moins de
+    FENETRE_DOUBLON_MINUTES dont le mail est parti, ou sans état noté depuis moins de FENETRE_EN_COURS_MINUTES ;
+    sinon None. Un mail noté « pas parti » ne retient jamais la nouvelle demande."""
+    maintenant = datetime.now(timezone.utc)
+    depuis = (maintenant - timedelta(minutes=FENETRE_DOUBLON_MINUTES)).isoformat()
+    depuis_en_cours = (maintenant - timedelta(minutes=FENETRE_EN_COURS_MINUTES)).isoformat()
     doc = await collection.find_one(
-        {**champs, "timestamp": {"$gte": depuis}, "email_sent": {"$ne": False}},
+        {**champs, "timestamp": {"$gte": depuis}, "$or": [
+            {"email_sent": True},
+            {"email_sent": {"$exists": False}, "timestamp": {"$gte": depuis_en_cours}},
+        ]},
         {"_id": 0, "id": 1},
     )
     return (doc or {}).get("id") or None
@@ -133,9 +149,8 @@ async def _demande_deja_recue(collection, champs: dict) -> Optional[str]:
 
 def _signaler_doublon(kind: str, premier: str) -> None:
     """Au journal, sans donnée du visiteur : la nature de la demande et l'identifiant de la première."""
-    origine = premier if premier == EN_COURS else f"id {premier}"
     logger.info(f"Demande de {kind} reçue une nouvelle fois (même contenu, moins de {FENETRE_DOUBLON_MINUTES} min) : "
-                f"ni enregistrée ni envoyée une seconde fois (première demande : {origine}).")
+                f"ni enregistrée ni envoyée une seconde fois (première demande : id {premier}).")
 
 
 async def _mark_email_sent(collection, record_id: str, sent: bool, kind: str) -> None:
@@ -187,12 +202,16 @@ async def submit_quote(
         # Date de début et urgence (site-104), facultatives, texte court gardé tel quel.
         start_date = (startDate or "").strip()[:40] or None
         urgency_value = (urgency or "").strip()[:40] or None
+        # tout ce que le visiteur a saisi, pièce jointe comprise (nom du fichier) : une demande corrigée ou
+        # complétée n'est jamais prise pour un doublon (relecture adverse du 22/11/2026)
         champs = {
             "name": fields["name"], "email": fields["email"], "phone": fields["phone"],
             "serviceType": fields["serviceType"], "company": fields["company"], "message": fields["message"],
+            "start_date": start_date, "urgency": urgency_value,
+            "attachment_filename": attachment.filename if attachment and attachment.filename else None,
         }
-        with _demande_en_cours("devis", champs) as deja_en_cours:
-            premier = EN_COURS if deja_en_cours else await _demande_deja_recue(db.quotes, champs)
+        async with _une_demande_a_la_fois("devis", champs):
+            premier = await _demande_deja_recue(db.quotes, champs)
             if premier:
                 _signaler_doublon("devis", premier)
                 return {"status": "success", "message": MESSAGE_DEVIS_ENVOYE}
@@ -262,9 +281,10 @@ async def submit_contact(
         champs = {
             "name": fields["name"], "email": fields["email"], "phone": fields["phone"],
             "subject": fields["subject"], "message": fields["message"],
+            "attachment_filename": attachment.filename if attachment and attachment.filename else None,
         }
-        with _demande_en_cours("contact", champs) as deja_en_cours:
-            premier = EN_COURS if deja_en_cours else await _demande_deja_recue(db.contacts, champs)
+        async with _une_demande_a_la_fois("contact", champs):
+            premier = await _demande_deja_recue(db.contacts, champs)
             if premier:
                 _signaler_doublon("contact", premier)
                 return {"status": "success", "message": MESSAGE_CONTACT_ENVOYE}
@@ -358,9 +378,10 @@ async def submit_recruitment(
         record_id = str(uuid.uuid4())
         champs = {
             "firstName": firstName, "lastName": lastName, "email": email, "phone": phone, "message": message,
+            "attachment_filenames": [a.filename for a in attachments if a.filename],
         }
-        with _demande_en_cours("recrutement", champs) as deja_en_cours:
-            premier = EN_COURS if deja_en_cours else await _demande_deja_recue(db.recruitments, champs)
+        async with _une_demande_a_la_fois("recrutement", champs):
+            premier = await _demande_deja_recue(db.recruitments, champs)
             if premier:
                 _signaler_doublon("recrutement", premier)
                 return {"status": "success", "message": MESSAGE_CANDIDATURE_ENVOYEE}
