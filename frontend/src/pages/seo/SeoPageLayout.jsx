@@ -189,9 +189,11 @@ const SeoPageLayout = ({ data }) => {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd({
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
+          // 21/12/2026 (référencement) : une seule entreprise pour Google, la même que l'accueil (index.html).
+          ...(estSocieteDefaut ? { "@id": "https://mtj-securite-privee.fr/#localbusiness" } : {}),
           "name": societe.nom,
           "description": data.metaDescription,
-          "url": `https://mtj-securite-privee.fr${data.slug}`,
+          "url": estSocieteDefaut ? "https://mtj-securite-privee.fr/" : `https://mtj-securite-privee.fr${data.slug}`,
           "telephone": companyInfo.phoneIntl,
           "email": companyInfo.email,
           "address": estSocieteDefaut
@@ -209,10 +211,11 @@ const SeoPageLayout = ({ data }) => {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd({
           "@context": "https://schema.org",
           "@type": "Service",
+          "@id": `https://mtj-securite-privee.fr${data.slug}#service`,
           "name": data.h1,
           "description": data.metaDescription,
           "url": `https://mtj-securite-privee.fr${data.slug}`,
-          "provider": { "@type": "Organization", "name": societe.nom, "url": "https://mtj-securite-privee.fr", "telephone": companyInfo.phoneIntl },
+          "provider": { "@type": "Organization", ...(estSocieteDefaut ? { "@id": "https://mtj-securite-privee.fr/#organization" } : {}), "name": societe.nom, "url": "https://mtj-securite-privee.fr", "telephone": companyInfo.phoneIntl },
           "areaServed": data.areaServed || ZONE_DESSERVIE,
           "serviceType": data.breadcrumbCurrent
         })}} />

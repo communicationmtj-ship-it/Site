@@ -73,6 +73,9 @@ const data = {
     { href: '/securite-cynophile-maitre-chien', label: 'Sécurité cynophile et maître-chien' },
     { href: '/detection-explosifs-cynodex', label: 'Détection d\'explosifs CYNODEX' },
     { href: '/agent-securite-prevention', label: 'Agent de prévention et sécurité' },
+    { href: '/securite-privee-monaco', label: 'Sécurité cynophile autour de Monaco' },
+    { href: '/securite-privee-cannes', label: 'Sécurité cynophile à Cannes' },
+    { href: '/securite-privee-saint-tropez', label: 'Sécurité cynophile à Saint-Tropez' },
   ]
 };
 

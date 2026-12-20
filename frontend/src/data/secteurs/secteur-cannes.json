@@ -1,0 +1,833 @@
+{
+  "secteur": "cannes",
+  "source": "Communes à 20 km ou moins du centre de Cannes (calcul du 21/12/2026). Faits locaux : Wikipédia (extraits lus le 21/12/2026) et lieux publics connus ; aucune mission, aucun client, aucun chiffre de MTJ.",
+  "pages": [
+    {
+      "slug": "/securite-privee-cannes",
+      "role": "secteur",
+      "secteur": "cannes",
+      "nom": "Cannes",
+      "dans": "à Cannes",
+      "fil": "Sécurité privée à Cannes et alentour",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Société de sécurité cynophile à Cannes | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens, agents de sécurité et SSIAP à Cannes : festivals et congrès du Palais, Croisette, ports, villas et chantiers. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Cannes",
+      "zone": ["Cannes", "Le Cannet", "Mougins", "Mandelieu-la-Napoule", "Vallauris", "Antibes", "Valbonne", "Grasse", "Biot", "Villeneuve-Loubet", "Cagnes-sur-Mer", "Saint-Laurent-du-Var", "Théoule-sur-Mer"],
+      "intro": [
+        "Ville phare de la Côte d'Azur, Cannes vit au rythme du Palais des Festivals et des Congrès, sur la Croisette : Festival de Cannes en mai, MIPIM en mars, Festival international des jeux en février, MIPCOM, congrès et salons tout au long de l'année. Autour, le Suquet, le marché Forville, le Vieux-Port, les plages et les palaces de la Croisette reçoivent une clientèle internationale, face aux îles de Lérins.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Cannes et dans toutes les communes situées à vingt kilomètres ou moins, d'Antibes à Mandelieu-la-Napoule et de Grasse à Cagnes-sur-Mer : maîtres-chiens, agents de sécurité, agents SSIAP et équipes pour les événements."
+      ],
+      "lieux": {
+        "h2": "Cannes : congrès, festivals et villégiature",
+        "intro": "Les grands rendez-vous se concentrent sur un périmètre restreint, entre la Croisette et le port.",
+        "items": [
+          {
+            "h3": "Le Palais des Festivals et les salons professionnels",
+            "texte": "Pendant les festivals, les marchés professionnels et les congrès, hôtels, appartements loués, lieux de réception, stands et soirées privées ont besoin d'accueil, de filtrage, de contrôle d'accès et de rondes de nuit. Nos agents SSIAP complètent le dispositif dans les établissements recevant du public."
+          },
+          {
+            "h3": "Les ports et le Yachting Festival",
+            "texte": "Le Vieux-Port et le port Pierre-Canto accueillent chaque année le Cannes Yachting Festival, salon nautique à flot. Bateaux, pontons, stands et parkings y demandent une surveillance continue, de jour comme de nuit."
+          },
+          {
+            "h3": "Villas, résidences et quartiers",
+            "texte": "De la Californie à Super-Cannes, les villas des collines et les résidences de standing demandent une surveillance discrète, en particulier pendant les absences et les périodes de location."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Cannes",
+        "texte": "À Cannes, la sécurité cynophile accompagne d'abord les événements : contrôle périmétrique des lieux de réception, surveillance des parkings et des zones de livraison, rondes de nuit autour des stands. Un maître-chien diplômé CYNODEX peut aussi être engagé pour la détection d'explosifs lorsque l'organisateur l'exige. Le reste de l'année, les binômes maître-chien surveillent villas, chantiers et sites étendus."
+      },
+      "communesTitre": "Les communes de notre secteur de Cannes",
+      "communesIntro": "Toutes les communes situées à vingt kilomètres ou moins du centre de Cannes, à vol d'oiseau, ont leur page :",
+      "communes": [
+        { "nom": "Le Cannet", "texte": "Musée Bonnard, centre commerçant et quartiers résidentiels sur les hauteurs de Cannes." },
+        { "nom": "Vallauris Golfe-Juan", "texte": "Céramique, musée national Pablo Picasso et port de Golfe-Juan." },
+        { "nom": "Mougins", "texte": "Village perché, villas et golfs, aux portes de Sophia Antipolis." },
+        { "nom": "Mandelieu-la-Napoule", "texte": "Aviation d'affaires, ports et château de La Napoule." },
+        { "nom": "Antibes Juan-les-Pins", "texte": "Port Vauban, vieil Antibes, Jazz à Juan et cap d'Antibes." },
+        { "nom": "Valbonne Sophia Antipolis", "texte": "Technopole, campus et village historique." },
+        { "nom": "Biot", "texte": "Village perché, verriers et musée national Fernand-Léger." },
+        { "nom": "Villeneuve-Loubet", "texte": "Marina Baie des Anges, plages et vieux village." },
+        { "nom": "Cagnes-sur-Mer", "texte": "Hippodrome, Haut-de-Cagnes, musée Renoir et centres commerciaux." },
+        { "nom": "Grasse", "texte": "Capitale du parfum, industrie des arômes et vieille ville." },
+        { "nom": "Saint-Laurent-du-Var", "texte": "Cap 3000, port de plaisance et zones d'activités de la vallée du Var." },
+        { "nom": "Estérel et vallée de la Siagne", "texte": "Théoule-sur-Mer, La Roquette-sur-Siagne, Pégomas, Auribeau-sur-Siagne, Tanneron, Les Adrets-de-l'Estérel et Montauroux." },
+        { "nom": "Pays de Grasse", "texte": "Mouans-Sartoux, Châteauneuf-Grasse, Opio, Roquefort-les-Pins, Le Rouret, Peymeinade, Le Tignet, Cabris et Spéracèdes." },
+        { "nom": "Pays de Vence et vallée du Loup", "texte": "Saint-Paul-de-Vence, La Colle-sur-Loup, Tourrettes-sur-Loup, Le Bar-sur-Loup et Gourdon." },
+        { "nom": "Fréjus et Saint-Raphaël", "texte": "Saint-Raphaël, au pied de l'Estérel côté Var, avec sa voisine Fréjus." }
+      ],
+      "faq": [
+        {
+          "q": "Pouvez-vous sécuriser un stand ou une soirée pendant le Festival de Cannes ?",
+          "r": "Oui. Pour un stand, un appartement loué, une villa ou une soirée privée, nous assurons l'accueil, le contrôle des invités, la surveillance des accès et du matériel et, si besoin, une équipe cynophile. La sécurité du Palais lui-même relève de l'organisateur ; nous intervenons pour votre lieu."
+        },
+        {
+          "q": "Couvrez-vous les communes autour de Cannes ?",
+          "r": "Oui : toutes les communes situées à vingt kilomètres ou moins du centre de Cannes, du Cannet à Grasse, d'Antibes à Mandelieu-la-Napoule et Théoule-sur-Mer, jusqu'à Cagnes-sur-Mer et Saint-Laurent-du-Var."
+        }
+      ],
+      "conclusion": "Festivals, salons, villas ou chantiers : à Cannes, nous adaptons le dispositif à chaque lieu et à chaque date. Demandez votre devis gratuit à MTJ Sécurité Privée.",
+      "voisines": ["/securite-privee-frejus-saint-raphael", "/securite-privee-monaco", "/securite-privee-saint-tropez"],
+      "aValider": [
+        "Références d'événements à Cannes (Festival, MIPIM, Yachting Festival) : aucune mission passée publiée sans pièce. À VALIDER PAR THÉO si MTJ Sécurité Privée y a travaillé (avec l'accord du client)."
+      ]
+    },
+    {
+      "slug": "/securite-privee-le-cannet",
+      "role": "commune",
+      "secteur": "cannes",
+      "nom": "Le Cannet",
+      "dans": "au Cannet",
+      "fil": "Sécurité privée au Cannet",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile au Cannet (06) | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité au Cannet : copropriétés, commerces, villas des hauteurs et événements autour de Cannes. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée au Cannet",
+      "intro": [
+        "Collé à Cannes, dont il domine la baie, Le Cannet réunit le vieux village et sa rue Saint-Sauveur, le quartier de Rocheville, de grandes avenues commerçantes et de nombreuses résidences sur les hauteurs. Le peintre Pierre Bonnard y a vécu et peint : le musée qui porte son nom est consacré à son œuvre.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient au Cannet pour les copropriétés, les commerces, les villas et les événements."
+      ],
+      "lieux": {
+        "h2": "Le Cannet : résidences, commerces et patrimoine",
+        "intro": "Une ville résidentielle, dense dans sa partie basse, plus aérée sur les hauteurs.",
+        "items": [
+          {
+            "h3": "Copropriétés et résidences de standing",
+            "texte": "Les résidences avec parc, piscine et parkings souterrains demandent un contrôle d'accès, des rondes de nuit et une présence pendant les périodes d'absence."
+          },
+          {
+            "h3": "Commerces et grandes avenues",
+            "texte": "Le long des avenues et dans le centre, commerces et agences peuvent compter sur des agents aux heures d'ouverture et de fermeture, et sur une surveillance pendant les inventaires ou les travaux."
+          },
+          {
+            "h3": "Musée, fêtes et événements",
+            "texte": "Le musée Bonnard et les manifestations de la ville reçoivent du public : accueil, filtrage et sécurité des abords se prévoient selon la fréquentation."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile au Cannet",
+        "texte": "Sur les hauteurs boisées et dans les grandes résidences, une ronde cynophile de nuit couvre jardins, parkings et locaux techniques ; pendant les grands rendez-vous cannois, elle protège aussi les villas louées des environs."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller une copropriété au Cannet ?",
+          "r": "Oui : contrôle d'accès, rondes à heures variables, surveillance des parkings et ronde cynophile la nuit, avec une main courante de chaque passage."
+        },
+        {
+          "q": "Surveillez-vous des villas du Cannet louées pendant le Festival de Cannes ?",
+          "r": "Oui : surveillance des villas et appartements loués, accueil des invités et sécurité des soirées privées pendant les grands rendez-vous cannois."
+        }
+      ],
+      "conclusion": "Au Cannet, nous protégeons résidences, commerces et événements avec la même exigence. Contactez-nous pour un devis gratuit.",
+      "voisines": ["/securite-privee-mougins", "/securite-privee-vallauris-golfe-juan", "/securite-privee-mandelieu-la-napoule"]
+    },
+    {
+      "slug": "/securite-privee-vallauris-golfe-juan",
+      "role": "commune",
+      "secteur": "cannes",
+      "nom": "Vallauris Golfe-Juan",
+      "dans": "à Vallauris Golfe-Juan",
+      "fil": "Sécurité privée à Vallauris Golfe-Juan",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile Vallauris Golfe-Juan | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Vallauris et Golfe-Juan : port, plages, ateliers de céramique et musée Picasso. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Vallauris Golfe-Juan",
+      "zone": ["Vallauris"],
+      "intro": [
+        "Vallauris s'étend des collines, où le vieux bourg perpétue la tradition de la céramique relancée par Pablo Picasso, jusqu'à la mer, à Golfe-Juan, avec son port de plaisance et ses plages. Le château de la ville abrite le musée national Pablo Picasso, La Guerre et la Paix, et c'est à Golfe-Juan que Napoléon débarqua à son retour de l'île d'Elbe. La commune fait aussi partie de la technopole de Sophia Antipolis.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Vallauris et à Golfe-Juan pour les commerces, le port, les résidences et les événements."
+      ],
+      "lieux": {
+        "h2": "Vallauris Golfe-Juan : port, plages et ateliers",
+        "intro": "Deux pôles : le port et les plages de Golfe-Juan, les ateliers et les galeries de Vallauris.",
+        "items": [
+          {
+            "h3": "Le port de Golfe-Juan",
+            "texte": "Bateaux, pontons, commerces et restaurants du port connaissent l'affluence estivale ; la nuit, rondes et surveillance limitent vols et dégradations."
+          },
+          {
+            "h3": "Plages et front de mer",
+            "texte": "L'été, plages et établissements du bord de mer demandent une présence dissuasive en soirée et un contrôle d'accès pour les soirées privées."
+          },
+          {
+            "h3": "Ateliers, galeries et musée",
+            "texte": "Ateliers de céramistes, galeries et lieux d'exposition reçoivent des visiteurs toute l'année : accueil, surveillance des locaux et sécurité des manifestations."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Vallauris Golfe-Juan",
+        "texte": "Sur les collines boisées de Vallauris et autour des sites d'activité proches de Sophia Antipolis, les binômes maître-chien assurent des rondes de nuit dissuasives ; à Golfe-Juan, ils renforcent la surveillance des parkings et des abords du port."
+      },
+      "faq": [
+        {
+          "q": "Surveillez-vous des bateaux et des commerces sur le port de Golfe-Juan ?",
+          "r": "Oui : rondes de nuit, surveillance des pontons et des parkings, présence en fin de journée pour les commerces, à la demande des propriétaires ou des gestionnaires."
+        },
+        {
+          "q": "Pouvez-vous sécuriser une exposition ou un vernissage ?",
+          "r": "Oui : accueil, contrôle des entrées, surveillance des œuvres pendant l'ouverture et rondes de nuit, avec un maître-chien si le lieu s'y prête."
+        }
+      ],
+      "conclusion": "Du port de Golfe-Juan aux ateliers de Vallauris, nous adaptons la sécurité à chaque lieu. Demandez votre devis gratuit.",
+      "voisines": ["/securite-privee-antibes-juan-les-pins", "/securite-privee-le-cannet", "/securite-privee-mougins"]
+    },
+    {
+      "slug": "/securite-privee-mougins",
+      "role": "commune",
+      "secteur": "cannes",
+      "nom": "Mougins",
+      "dans": "à Mougins",
+      "fil": "Sécurité privée à Mougins",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile à Mougins (06) | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Mougins : villas, domaines de réception, golfs et bureaux proches de Sophia Antipolis. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Mougins",
+      "intro": [
+        "Au-dessus de Cannes, Mougins s'organise autour de son village médiéval perché, connu dans le monde entier pour avoir été le dernier lieu de vie de Pablo Picasso. Longtemps tournée vers la cueillette du jasmin, la commune est aujourd'hui largement résidentielle, avec ses villas, ses golfs et une partie de la technopole de Sophia Antipolis.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Mougins pour les propriétés, les lieux de réception, les bureaux et les chantiers."
+      ],
+      "lieux": {
+        "h2": "Mougins : villas, golfs et activités",
+        "intro": "Une commune étendue et très résidentielle, avec quelques pôles d'activité.",
+        "items": [
+          {
+            "h3": "Villas et domaines",
+            "texte": "Grandes propriétés arborées, accès privés et piscines : rondes de nuit, surveillance pendant les absences et contrôle d'accès des domaines fermés sont les besoins les plus fréquents."
+          },
+          {
+            "h3": "Golfs et lieux de réception",
+            "texte": "Golfs, hôtels et domaines de réception accueillent séminaires, mariages et tournois : accueil, gestion du stationnement et sécurité des abords se prévoient pour chaque événement."
+          },
+          {
+            "h3": "Bureaux et sites d'activité",
+            "texte": "Vers Sophia Antipolis et le long des grands axes, bureaux, laboratoires et entrepôts demandent un contrôle d'accès en journée et des rondes la nuit."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Mougins",
+        "texte": "Sur les terrains boisés des collines de Mougins, la ronde cynophile de nuit répond naturellement aux besoins des grandes propriétés : le chien détecte une présence dans l'obscurité et dissuade sans esclandre."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous sécuriser un mariage dans un domaine à Mougins ?",
+          "r": "Oui : accueil des invités, contrôle des accès, gestion du stationnement, surveillance des cadeaux et du matériel, et ronde de nuit si la fête se prolonge."
+        },
+        {
+          "q": "Surveillez-vous des villas louées pendant les grands événements cannois ?",
+          "r": "Oui : contrôle des arrivées, présence pendant les réceptions et rondes de nuit autour de la propriété."
+        }
+      ],
+      "conclusion": "À Mougins, nous protégeons villas, domaines et sites d'activité avec discrétion. Contactez MTJ Sécurité Privée pour un devis gratuit.",
+      "voisines": ["/securite-privee-le-cannet", "/securite-privee-valbonne-sophia-antipolis", "/securite-privee-pays-de-grasse"]
+    },
+    {
+      "slug": "/securite-privee-mandelieu-la-napoule",
+      "role": "commune",
+      "secteur": "cannes",
+      "nom": "Mandelieu-la-Napoule",
+      "dans": "à Mandelieu-la-Napoule",
+      "fil": "Sécurité privée à Mandelieu-la-Napoule",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile Mandelieu-la-Napoule | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Mandelieu-la-Napoule : abords de l'aéroport, ports, golfs et villas de l'Estérel. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Mandelieu-la-Napoule",
+      "intro": [
+        "Née de la réunion de Mandelieu et de La Napoule, la commune s'étend du massif du Tanneron jusqu'à la mer, au pied de l'Estérel. Elle accueille une partie de l'aéroport de Cannes-Mandelieu, tourné vers l'aviation d'affaires, des ports de plaisance, des golfs et le château de La Napoule, demeure médiévale remaniée au bord de l'eau.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Mandelieu-la-Napoule pour les entreprises, les ports, les résidences et les événements."
+      ],
+      "lieux": {
+        "h2": "Mandelieu-la-Napoule : aéroport, ports et Estérel",
+        "intro": "Des sites très différents, de la zone d'activités à la villa en lisière de forêt.",
+        "items": [
+          {
+            "h3": "Abords de l'aéroport et zones d'activités",
+            "texte": "Aux abords de l'aéroport, entreprises, hôtels et parkings demandent gardiennage, contrôle des accès et rondes de nuit."
+          },
+          {
+            "h3": "Ports et front de mer",
+            "texte": "Les ports de plaisance et le bord de mer de La Napoule connaissent l'affluence estivale : rondes, surveillance des pontons et des parkings, présence en soirée."
+          },
+          {
+            "h3": "Résidences en lisière de massif",
+            "texte": "Entre le Tanneron et l'Estérel, villas et résidences en lisière de forêt gagnent à être surveillées, en particulier pendant les absences et l'été."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Mandelieu-la-Napoule",
+        "texte": "Les terrains boisés au pied de l'Estérel et du Tanneron se prêtent aux rondes cynophiles : le maître-chien couvre des parcelles étendues et des lisières difficiles à surveiller autrement, de nuit comme de jour."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous sécuriser un événement à Mandelieu-la-Napoule ?",
+          "r": "Pour un organisateur, un commerce ou un lieu privé, nous proposons accueil, filtrage, gestion des flux et, si besoin, une équipe cynophile. La sécurité publique relève des autorités ; nous intervenons pour votre site ou votre événement."
+        },
+        {
+          "q": "Surveillez-vous des entreprises près de l'aéroport ?",
+          "r": "Oui : gardiennage, rondes de nuit, contrôle des entrées et sorties et surveillance des parkings pour les entreprises et les hôtels des environs."
+        }
+      ],
+      "conclusion": "De la mer au massif du Tanneron, Mandelieu-la-Napoule demande une sécurité adaptée à des sites très différents. Demandez votre devis gratuit.",
+      "voisines": ["/securite-privee-esterel-siagne", "/securite-privee-le-cannet", "/securite-privee-frejus-saint-raphael"]
+    },
+    {
+      "slug": "/securite-privee-antibes-juan-les-pins",
+      "role": "commune",
+      "secteur": "cannes",
+      "nom": "Antibes Juan-les-Pins",
+      "dans": "à Antibes Juan-les-Pins",
+      "fil": "Sécurité privée à Antibes Juan-les-Pins",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile Antibes Juan-les-Pins | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Antibes et Juan-les-Pins : port Vauban, Jazz à Juan, cap d'Antibes, Sophia Antipolis. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Antibes Juan-les-Pins",
+      "zone": ["Antibes"],
+      "intro": [
+        "Antibes réunit le vieil Antibes et ses remparts, le Fort Carré, le château Grimaldi qui abrite le musée Picasso, le port Vauban, qui reçoit des superyachts, Juan-les-Pins et sa pinède, où se tient chaque été le festival Jazz à Juan, et le cap d'Antibes avec ses grandes propriétés. Une partie de Sophia Antipolis s'étend aussi sur la commune.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Antibes et à Juan-les-Pins pour le port, les propriétés, les commerces, les entreprises et les événements."
+      ],
+      "lieux": {
+        "h2": "Antibes Juan-les-Pins : port, festivals et villas",
+        "intro": "Un port de rang international, une station balnéaire et un cap résidentiel.",
+        "items": [
+          {
+            "h3": "Le port Vauban et les superyachts",
+            "texte": "Le port Vauban accueille des superyachts à côté des bateaux de plaisance. Pontons, parkings, accès à quai et événements nautiques demandent contrôle d'accès et rondes, de jour comme de nuit."
+          },
+          {
+            "h3": "Juan-les-Pins et Jazz à Juan",
+            "texte": "Chaque été, le festival Jazz à Juan et l'animation nocturne de Juan-les-Pins réunissent un public nombreux : hôtels, plages et établissements y renforcent accueil, filtrage et surveillance."
+          },
+          {
+            "h3": "Le cap d'Antibes et ses propriétés",
+            "texte": "Sur le cap, villas et domaines en bord de mer demandent une surveillance discrète et régulière, notamment pendant les absences de leurs propriétaires."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Antibes Juan-les-Pins",
+        "texte": "Sur le cap comme autour des sites d'activité de Sophia Antipolis, les binômes maître-chien assurent des rondes de nuit dissuasives ; pendant les festivals et les événements du port, ils renforcent le contrôle périmétrique. Un maître-chien diplômé CYNODEX peut être engagé pour la détection d'explosifs."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous sécuriser une réception à bord ou à quai au port Vauban ?",
+          "r": "Oui, pour les propriétaires, les équipages ou les organisateurs : contrôle des accès à quai, accueil des invités et rondes de nuit, dans le respect des règles du port."
+        },
+        {
+          "q": "Intervenez-vous dans les villas du cap d'Antibes ?",
+          "r": "Oui : rondes, présence permanente ou surveillance pendant les absences, avec des agents et des binômes maître-chien."
+        }
+      ],
+      "conclusion": "Du port Vauban au cap d'Antibes, nous adaptons la sécurité à chaque lieu et à chaque saison. Contactez MTJ Sécurité Privée pour un devis gratuit.",
+      "voisines": ["/securite-privee-vallauris-golfe-juan", "/securite-privee-biot", "/securite-privee-villeneuve-loubet"]
+    },
+    {
+      "slug": "/securite-privee-valbonne-sophia-antipolis",
+      "role": "commune",
+      "secteur": "cannes",
+      "nom": "Valbonne Sophia Antipolis",
+      "dans": "à Valbonne Sophia Antipolis",
+      "fil": "Sécurité privée à Valbonne Sophia Antipolis",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile Valbonne Sophia Antipolis | MTJ Sécurité",
+      "description": "Agents de sécurité, SSIAP et maîtres-chiens à Valbonne et Sophia Antipolis : bureaux, laboratoires, campus, séminaires, village. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Valbonne Sophia Antipolis",
+      "zone": ["Valbonne"],
+      "intro": [
+        "Valbonne réunit son village historique, au plan en damier et à la place des Arcades, et la majeure partie de la technopole de Sophia Antipolis. Entreprises de technologies, centres de recherche, campus universitaires et hôtels d'affaires s'y répartissent dans un vaste ensemble boisé, autour du parc de la Valmasque.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Valbonne et sur la technopole pour les entreprises, les établissements recevant du public et les événements."
+      ],
+      "lieux": {
+        "h2": "Valbonne Sophia Antipolis : technopole et village",
+        "intro": "Des sites tertiaires et scientifiques étendus, et un village provençal très fréquenté.",
+        "items": [
+          {
+            "h3": "Bureaux, laboratoires et centres de recherche",
+            "texte": "Sur les sites de la technopole, le contrôle des accès, l'accueil des visiteurs, les rondes de nuit et la sécurité incendie assurée par des agents SSIAP protègent locaux et équipements."
+          },
+          {
+            "h3": "Campus, congrès et séminaires",
+            "texte": "Campus, hôtels d'affaires et centres de conférences accueillent séminaires et rencontres professionnelles : accueil, filtrage et gestion des flux se prévoient pour chaque événement."
+          },
+          {
+            "h3": "Le village et ses fêtes",
+            "texte": "Le village de Valbonne, ses commerces et ses manifestations reçoivent un public nombreux le week-end et l'été : présence d'agents et sécurité des abords."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Valbonne Sophia Antipolis",
+        "texte": "Dans les espaces boisés de la technopole, autour des parkings et des bâtiments isolés, la ronde cynophile de nuit est particulièrement efficace : le chien repère une présence dans les zones sombres et dissuade avant toute intrusion."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous assurer le contrôle d'accès d'un site à Sophia Antipolis ?",
+          "r": "Oui : agents d'accueil et de contrôle en journée, rondes et maître-chien la nuit, agents SSIAP selon le classement du bâtiment."
+        },
+        {
+          "q": "Sécurisez-vous des séminaires et des conférences ?",
+          "r": "Oui : accueil et badges, filtrage des accès, surveillance du matériel et sécurité incendie avec des agents SSIAP."
+        }
+      ],
+      "conclusion": "Entre technopole et village provençal, Valbonne demande une sécurité précise et discrète. Demandez votre devis gratuit.",
+      "voisines": ["/securite-privee-biot", "/securite-privee-mougins", "/securite-privee-pays-de-grasse"]
+    },
+    {
+      "slug": "/securite-privee-biot",
+      "role": "commune",
+      "secteur": "cannes",
+      "nom": "Biot",
+      "dans": "à Biot",
+      "fil": "Sécurité privée à Biot",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile à Biot (06) | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Biot : village perché, verriers et galeries, musée Fernand-Léger, sites d'activité. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Biot",
+      "intro": [
+        "Fortement urbanisée dans sa partie basse, Biot a conservé presque intact son village perché, cœur historique de la commune. Elle est connue pour ses verriers et son verre bullé, ses ateliers d'artisans et le musée national Fernand-Léger. Une partie de la technopole de Sophia Antipolis s'étend aussi sur son territoire.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Biot pour les commerces, les ateliers, les résidences et les sites d'activité."
+      ],
+      "lieux": {
+        "h2": "Biot : village perché, artisans et activités",
+        "intro": "Un patrimoine artisanal à protéger et des quartiers récents en contrebas.",
+        "items": [
+          {
+            "h3": "Le village et ses ateliers",
+            "texte": "Ruelles, verriers, galeries et restaurants reçoivent des visiteurs toute l'année ; commerces et ateliers peuvent compter sur des agents aux heures sensibles et sur une surveillance la nuit."
+          },
+          {
+            "h3": "Musée et lieux d'exposition",
+            "texte": "Les lieux d'exposition demandent accueil, surveillance des salles pendant l'ouverture et rondes la nuit."
+          },
+          {
+            "h3": "Quartiers résidentiels et sites d'activité",
+            "texte": "Dans la partie basse, résidences, commerces et sites d'activité proches de Sophia Antipolis ont besoin de contrôle d'accès et de rondes, surtout le soir et le week-end."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Biot",
+        "texte": "Entre les collines boisées et les zones d'activité de la plaine, le binôme maître-chien couvre des surfaces étendues et dissuade efficacement, de nuit comme pendant les jours de fermeture."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller un atelier ou une galerie à Biot ?",
+          "r": "Oui : présence aux horaires d'ouverture, rondes de nuit, contrôle des fermetures et surveillance pendant les expositions ou les vernissages."
+        },
+        {
+          "q": "Intervenez-vous sur les sites d'activité proches de Sophia Antipolis ?",
+          "r": "Oui : contrôle d'accès, rondes avec maître-chien, gardiennage de nuit et sécurité incendie avec des agents SSIAP."
+        }
+      ],
+      "conclusion": "Du village des verriers aux zones d'activité, nous adaptons la sécurité à chaque site de Biot. Contactez-nous pour un devis gratuit.",
+      "voisines": ["/securite-privee-antibes-juan-les-pins", "/securite-privee-valbonne-sophia-antipolis", "/securite-privee-villeneuve-loubet"]
+    },
+    {
+      "slug": "/securite-privee-villeneuve-loubet",
+      "role": "commune",
+      "secteur": "cannes",
+      "nom": "Villeneuve-Loubet",
+      "dans": "à Villeneuve-Loubet",
+      "fil": "Sécurité privée à Villeneuve-Loubet",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile à Villeneuve-Loubet | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Villeneuve-Loubet : Marina Baie des Anges, plages, zones commerciales et vieux village. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Villeneuve-Loubet",
+      "intro": [
+        "Entre Antibes et Cagnes-sur-Mer, Villeneuve-Loubet s'étire du vieux village et de son château, au-dessus du Loup, jusqu'à la mer, où les immeubles en forme de vagues de la Marina Baie des Anges dominent le port.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Villeneuve-Loubet pour les résidences, les commerces, le port et les événements."
+      ],
+      "lieux": {
+        "h2": "Villeneuve-Loubet : marina, plages et village",
+        "intro": "Une commune partagée entre un grand ensemble balnéaire, des zones commerciales et un village perché.",
+        "items": [
+          {
+            "h3": "La Marina Baie des Anges",
+            "texte": "Résidences, port de plaisance, commerces et parkings forment un ensemble dense, très fréquenté l'été : contrôle d'accès, rondes et présence en soirée y répondent aux besoins des gestionnaires et des commerçants."
+          },
+          {
+            "h3": "Plages et bord de mer",
+            "texte": "Les plages et le front de mer reçoivent un public nombreux à la belle saison ; établissements et résidences voisins gagnent à renforcer leur surveillance de nuit."
+          },
+          {
+            "h3": "Le village, le château et les zones commerciales",
+            "texte": "Le village perché et ses fêtes, comme les zones commerciales de la commune, demandent accueil, surveillance des commerces et rondes."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Villeneuve-Loubet",
+        "texte": "Autour des parkings de la marina, des zones commerciales et des propriétés des collines, le binôme maître-chien assure des rondes de nuit qui dissuadent intrusions et vols."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous assurer la sécurité d'une résidence de la Marina Baie des Anges ?",
+          "r": "Oui : contrôle d'accès, rondes à heures variables, surveillance des parkings et ronde cynophile la nuit, selon les besoins du syndic."
+        },
+        {
+          "q": "Surveillez-vous des commerces en zone commerciale ?",
+          "r": "Oui : agents de sécurité pendant l'ouverture, rondes de fermeture, gardiennage de nuit et agents SSIAP pour les établissements recevant du public."
+        }
+      ],
+      "conclusion": "De la marina au vieux village, Villeneuve-Loubet demande une sécurité adaptée à chaque quartier. Demandez votre devis gratuit.",
+      "voisines": ["/securite-privee-cagnes-sur-mer", "/securite-privee-biot", "/securite-privee-pays-de-vence-vallee-du-loup"]
+    },
+    {
+      "slug": "/securite-privee-cagnes-sur-mer",
+      "role": "commune",
+      "secteur": "cannes",
+      "nom": "Cagnes-sur-Mer",
+      "dans": "à Cagnes-sur-Mer",
+      "fil": "Sécurité privée à Cagnes-sur-Mer",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile à Cagnes-sur-Mer | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens, agents de sécurité et SSIAP à Cagnes-sur-Mer : hippodrome, centres commerciaux, Cros-de-Cagnes, Haut-de-Cagnes. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Cagnes-sur-Mer",
+      "intro": [
+        "Membre de la métropole Nice Côte d'Azur, Cagnes-sur-Mer réunit le Haut-de-Cagnes, village perché autour du château-musée Grimaldi, le Cros-de-Cagnes, ancien village de pêcheurs au bord de l'eau, et une ville moderne. On y trouve l'hippodrome de la Côte d'Azur, le domaine des Collettes où vécut Auguste Renoir, devenu musée, et un grand centre commercial.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Cagnes-sur-Mer pour les commerces, les établissements recevant du public, les résidences et les événements."
+      ],
+      "lieux": {
+        "h2": "Cagnes-sur-Mer : hippodrome, commerces et bord de mer",
+        "intro": "Des lieux très fréquentés, de jour comme de nuit.",
+        "items": [
+          {
+            "h3": "L'hippodrome et ses réunions",
+            "texte": "Les réunions de courses et les événements de l'hippodrome attirent un public nombreux : pour les organisateurs, exposants et lieux de réception, accueil, filtrage, surveillance des parkings et sécurité incendie se prévoient à chaque date."
+          },
+          {
+            "h3": "Centres commerciaux et commerces",
+            "texte": "Dans les centres commerciaux et les zones d'activité, agents de sécurité et agents SSIAP assurent la prévention, la surveillance et la sécurité incendie pendant l'ouverture, puis le gardiennage la nuit."
+          },
+          {
+            "h3": "Bord de mer et Haut-de-Cagnes",
+            "texte": "Le Cros-de-Cagnes, ses plages et ses restaurants vivent surtout l'été ; le Haut-de-Cagnes, ses ruelles et ses musées reçoivent des visiteurs toute l'année."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Cagnes-sur-Mer",
+        "texte": "Sur les grands parkings, les zones de livraison et les sites d'activité, la ronde cynophile de nuit est une protection efficace ; lors des événements, le maître-chien renforce le contrôle périmétrique."
+      },
+      "faq": [
+        {
+          "q": "Intervenez-vous lors des événements de l'hippodrome ?",
+          "r": "Pour un organisateur, un exposant ou un lieu de réception, nous proposons accueil, filtrage, surveillance du matériel et des parkings et, si besoin, une équipe cynophile."
+        },
+        {
+          "q": "Proposez-vous des agents SSIAP pour un établissement recevant du public ?",
+          "r": "Oui. Nos agents SSIAP 1, 2 et 3 assurent la prévention et la sécurité incendie selon le classement de l'établissement."
+        }
+      ],
+      "conclusion": "Entre l'hippodrome, le bord de mer et le Haut-de-Cagnes, nous adaptons la sécurité à chaque site. Contactez MTJ Sécurité Privée pour un devis gratuit.",
+      "voisines": ["/securite-privee-villeneuve-loubet", "/securite-privee-saint-laurent-du-var", "/securite-privee-pays-de-vence-vallee-du-loup"]
+    },
+    {
+      "slug": "/securite-privee-grasse",
+      "role": "commune",
+      "secteur": "cannes",
+      "nom": "Grasse",
+      "dans": "à Grasse",
+      "fil": "Sécurité privée à Grasse",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile à Grasse (06) | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens, gardiennage et agents de sécurité à Grasse : sites de la parfumerie, vieille ville, musées et événements. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Grasse",
+      "intro": [
+        "Sous-préfecture des Alpes-Maritimes, Grasse est considérée comme la capitale mondiale du parfum. La vieille ville, autour de la cathédrale Notre-Dame-du-Puy, accueille parfumeries et musée international de la parfumerie, tandis que les entreprises de parfums et d'arômes occupent des sites industriels dans la ville et ses environs.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Grasse pour les sites industriels, les commerces, les établissements recevant du public et les événements."
+      ],
+      "lieux": {
+        "h2": "Grasse : industrie du parfum, vieille ville et fêtes",
+        "intro": "Une ville d'industrie et de patrimoine, aux besoins de sécurité variés.",
+        "items": [
+          {
+            "h3": "Sites industriels des parfums et des arômes",
+            "texte": "Usines, entrepôts et laboratoires de l'industrie du parfum stockent des matières de valeur, parfois inflammables : gardiennage, contrôle des accès, rondes de nuit et prévention incendie."
+          },
+          {
+            "h3": "La vieille ville et ses visiteurs",
+            "texte": "Parfumeries, boutiques et musées reçoivent des visiteurs toute l'année : présence d'agents, surveillance des fermetures et sécurité des manifestations."
+          },
+          {
+            "h3": "Fêtes et événements",
+            "texte": "Les fêtes et les manifestations de la ville réunissent habitants et visiteurs : accueil, filtrage, gestion des flux et sécurité des abords se prévoient pour les organisateurs et les lieux privés."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Grasse",
+        "texte": "Les sites industriels étendus de Grasse et des communes voisines, souvent bordés de collines boisées, se prêtent aux rondes cynophiles de nuit : le chien détecte une présence le long des clôtures et dans les zones de stockage, et dissuade avant toute tentative."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous assurer le gardiennage d'un site industriel à Grasse ?",
+          "r": "Oui : agent sur site, rondes de nuit avec maître-chien, contrôle des entrées et sorties et prévention incendie, adaptés à chaque site."
+        },
+        {
+          "q": "Intervenez-vous lors des fêtes et des événements de Grasse ?",
+          "r": "Pour un organisateur, un commerce ou un lieu privé, oui : accueil, filtrage, surveillance des abords et, si besoin, une équipe cynophile."
+        }
+      ],
+      "conclusion": "De l'industrie du parfum à la vieille ville, Grasse demande une sécurité adaptée à chaque site. Demandez votre devis gratuit à MTJ Sécurité Privée.",
+      "voisines": ["/securite-privee-pays-de-grasse", "/securite-privee-mougins", "/securite-privee-esterel-siagne"]
+    },
+    {
+      "slug": "/securite-privee-saint-laurent-du-var",
+      "role": "commune",
+      "secteur": "cannes",
+      "nom": "Saint-Laurent-du-Var",
+      "dans": "à Saint-Laurent-du-Var",
+      "fil": "Sécurité privée à Saint-Laurent-du-Var",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile Saint-Laurent-du-Var | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens, agents de sécurité et SSIAP à Saint-Laurent-du-Var : Cap 3000, port, zones d'activités de la vallée du Var. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Saint-Laurent-du-Var",
+      "intro": [
+        "Limitrophe de Nice, sur la rive droite du Var, Saint-Laurent-du-Var fait face à l'aéroport de Nice, de l'autre côté du fleuve. La commune accueille le grand centre commercial Cap 3000, un port de plaisance et des zones d'activités le long du Var.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Saint-Laurent-du-Var pour les commerces, les entreprises, le port et les résidences."
+      ],
+      "lieux": {
+        "h2": "Saint-Laurent-du-Var : commerces, port et zones d'activités",
+        "intro": "Une commune commerçante et active, à l'entrée de la vallée du Var.",
+        "items": [
+          {
+            "h3": "Cap 3000 et les commerces",
+            "texte": "Dans un grand centre commercial, agents de sécurité, agents SSIAP et équipes de nuit assurent prévention, surveillance et sécurité incendie ; les commerces voisins ont les mêmes besoins aux heures sensibles."
+          },
+          {
+            "h3": "Le port et le bord de mer",
+            "texte": "Port de plaisance, restaurants et promenade vivent surtout l'été : rondes, surveillance des pontons et des parkings, présence en soirée."
+          },
+          {
+            "h3": "Zones d'activités le long du Var",
+            "texte": "Entrepôts, concessions et entreprises de la basse vallée du Var demandent gardiennage, rondes de nuit et contrôle des accès."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Saint-Laurent-du-Var",
+        "texte": "Sur les zones d'activités et les grands parkings, la ronde cynophile de nuit couvre de vastes surfaces et dissuade les intrusions ; elle complète la surveillance des commerces et du port."
+      },
+      "faq": [
+        {
+          "q": "Proposez-vous des agents pour un commerce ou un centre commercial ?",
+          "r": "Oui : agents de prévention et de sécurité, agents SSIAP 1, 2 et 3, rondes de fermeture et gardiennage de nuit."
+        },
+        {
+          "q": "Intervenez-vous aussi à Nice et dans la vallée du Var ?",
+          "r": "Oui : Nice, Cagnes-sur-Mer, Carros et la basse vallée du Var font partie de notre secteur."
+        }
+      ],
+      "conclusion": "Entre Cap 3000, le port et la vallée du Var, nous protégeons commerces, entreprises et résidences. Contactez-nous pour un devis gratuit.",
+      "voisines": ["/securite-privee-nice", "/securite-privee-cagnes-sur-mer", "/securite-privee-carros"]
+    },
+    {
+      "slug": "/securite-privee-esterel-siagne",
+      "role": "groupe",
+      "secteur": "cannes",
+      "nom": "Estérel et vallée de la Siagne",
+      "dans": "dans l'Estérel et la vallée de la Siagne",
+      "fil": "Sécurité privée dans l'Estérel et la vallée de la Siagne",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile Estérel et Siagne | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Théoule-sur-Mer, Pégomas, La Roquette, Auribeau, Tanneron, Les Adrets et Montauroux. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée dans l'Estérel et la vallée de la Siagne",
+      "zone": ["Théoule-sur-Mer", "La Roquette-sur-Siagne", "Pégomas", "Auribeau-sur-Siagne", "Tanneron", "Les Adrets-de-l'Estérel", "Montauroux"],
+      "intro": [
+        "À l'ouest de Cannes, le massif volcanique de l'Estérel plonge dans la mer à Théoule-sur-Mer, tandis que la vallée de la Siagne remonte vers Pégomas, La Roquette-sur-Siagne et Auribeau-sur-Siagne. Côté Var, Tanneron, Les Adrets-de-l'Estérel et Montauroux bordent le lac de Saint-Cassien et les forêts du Tanneron.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient dans ces communes pour les propriétés, les sites d'activité, les chantiers et les événements."
+      ],
+      "lieux": {
+        "h2": "Estérel et Siagne : littoral, vallée et forêts",
+        "intro": "Trois paysages, trois façons de surveiller.",
+        "items": [
+          {
+            "h3": "Le littoral de Théoule-sur-Mer",
+            "texte": "Criques, corniche et villas face à la baie de Cannes : la commune, aux plages plus sauvages que celles de sa voisine, attire du monde l'été ; rondes et surveillance des propriétés y protègent les résidents."
+          },
+          {
+            "h3": "La vallée de la Siagne",
+            "texte": "Pégomas, La Roquette-sur-Siagne et Auribeau-sur-Siagne mêlent lotissements, terres agricoles et entreprises : surveillance de nuit, rondes et gardiennage des sites d'activité."
+          },
+          {
+            "h3": "Les forêts du Tanneron et le lac de Saint-Cassien",
+            "texte": "Propriétés isolées, bases de loisirs et parkings autour du lac reçoivent du monde l'été et restent vides l'hiver ; la ronde cynophile y est particulièrement adaptée."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile dans l'Estérel et la vallée de la Siagne",
+        "texte": "Entre massif, forêt et lac, beaucoup de sites sont étendus et peu éclairés. Le binôme maître-chien y couvre de grandes surfaces, détecte une présence dans l'obscurité et dissuade sans esclandre."
+      },
+      "communesTitre": "Les communes de l'Estérel et de la vallée de la Siagne",
+      "communesIntro": "Sept communes de notre secteur de Cannes, dans les Alpes-Maritimes et le Var :",
+      "communes": [
+        { "nom": "Théoule-sur-Mer", "texte": "Commune littorale au pied de l'Estérel, à l'ouest de la baie de Cannes, aux côtes et aux plages plus préservées que celles de sa voisine." },
+        { "nom": "La Roquette-sur-Siagne", "texte": "Commune résidentielle de la basse vallée de la Siagne, entre Cannes et Grasse." },
+        { "nom": "Pégomas", "texte": "Commune de la vallée de la Siagne, entre quartiers résidentiels, terres agricoles et entreprises." },
+        { "nom": "Auribeau-sur-Siagne", "texte": "Village perché au-dessus de la Siagne, entouré de quartiers résidentiels." },
+        { "nom": "Tanneron", "texte": "Commune du Var couverte de forêts, en bordure du lac de Saint-Cassien." },
+        { "nom": "Les Adrets-de-l'Estérel", "texte": "Village varois au cœur de l'Estérel, au bord du lac de Saint-Cassien." },
+        { "nom": "Montauroux", "texte": "Village perché du pays de Fayence, qui borde le lac de Saint-Cassien." }
+      ],
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller une villa à Théoule-sur-Mer ?",
+          "r": "Oui : rondes régulières, présence pendant les séjours, surveillance pendant les absences, avec un agent ou un binôme maître-chien."
+        },
+        {
+          "q": "Intervenez-vous côté Var, autour du lac de Saint-Cassien ?",
+          "r": "Oui : Tanneron, Les Adrets-de-l'Estérel et Montauroux font partie de notre secteur, comme tout le Var, où se trouve notre siège."
+        }
+      ],
+      "conclusion": "Du littoral de l'Estérel au lac de Saint-Cassien, nous adaptons la surveillance à des sites étendus et souvent isolés. Demandez votre devis gratuit.",
+      "voisines": ["/securite-privee-mandelieu-la-napoule", "/securite-privee-grasse", "/securite-privee-frejus-saint-raphael"]
+    },
+    {
+      "slug": "/securite-privee-pays-de-grasse",
+      "role": "groupe",
+      "secteur": "cannes",
+      "nom": "Pays de Grasse",
+      "dans": "dans le pays de Grasse",
+      "fil": "Sécurité privée dans le pays de Grasse",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile pays de Grasse | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Mouans-Sartoux, Opio, Châteauneuf-Grasse, Roquefort-les-Pins, Peymeinade, Cabris. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée dans le pays de Grasse",
+      "zone": ["Mouans-Sartoux", "Châteauneuf-Grasse", "Opio", "Roquefort-les-Pins", "Le Rouret", "Peymeinade", "Le Tignet", "Cabris", "Spéracèdes"],
+      "intro": [
+        "Autour de Grasse, les collines du pays grassois accueillent des communes résidentielles et agricoles : Mouans-Sartoux et son festival du livre, Châteauneuf-Grasse, Opio, Roquefort-les-Pins et Le Rouret vers Sophia Antipolis, Peymeinade, Le Tignet, Cabris et Spéracèdes vers l'ouest.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient dans ces communes pour les propriétés, les lieux de réception, les sites d'activité et les chantiers."
+      ],
+      "lieux": {
+        "h2": "Pays de Grasse : villas, oliveraies et activités",
+        "intro": "Des collines habitées, des domaines et quelques pôles d'activité.",
+        "items": [
+          {
+            "h3": "Villas et propriétés des collines",
+            "texte": "Maisons sur de grands terrains, souvent en lisière de bois : rondes de nuit, surveillance pendant les absences et contrôle des accès répondent aux besoins les plus courants."
+          },
+          {
+            "h3": "Événements et lieux de réception",
+            "texte": "Le festival du livre de Mouans-Sartoux, chaque mois d'octobre, les mariages dans les domaines et les fêtes de village réunissent du public : accueil, filtrage, stationnement et sécurité des abords."
+          },
+          {
+            "h3": "Sites d'activité et chantiers",
+            "texte": "Zones artisanales, entrepôts et chantiers de construction demandent une surveillance de nuit et de week-end, avec ou sans chien."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile dans le pays de Grasse",
+        "texte": "Les grandes parcelles boisées du pays de Grasse se surveillent mieux avec un chien : le binôme maître-chien détecte une présence dans l'obscurité et sa seule présence décourage les intrusions."
+      },
+      "communesTitre": "Les communes du pays de Grasse",
+      "communesIntro": "Neuf communes de notre secteur de Cannes :",
+      "communes": [
+        { "nom": "Mouans-Sartoux", "texte": "Ville du festival du livre, organisé chaque année en octobre, et du château de Mouans, entre Grasse et Cannes." },
+        { "nom": "Châteauneuf-Grasse", "texte": "Commune résidentielle des collines entre Grasse et Valbonne." },
+        { "nom": "Opio", "texte": "Village de collines et d'oliveraies, voisin de Valbonne." },
+        { "nom": "Roquefort-les-Pins", "texte": "Commune boisée de la communauté d'agglomération Sophia Antipolis, aux quartiers résidentiels étendus." },
+        { "nom": "Le Rouret", "texte": "Petite commune résidentielle entre Châteauneuf-Grasse et Roquefort-les-Pins." },
+        { "nom": "Peymeinade", "texte": "Commune résidentielle à l'ouest de Grasse." },
+        { "nom": "Le Tignet", "texte": "Commune voisine de Peymeinade, sur les pentes qui dominent la Siagne." },
+        { "nom": "Cabris", "texte": "Village perché à l'ouest de Grasse, aux vues étendues sur la côte." },
+        { "nom": "Spéracèdes", "texte": "Petit village entre Cabris et Peymeinade." }
+      ],
+      "faq": [
+        {
+          "q": "Pouvez-vous sécuriser un mariage dans un domaine du pays de Grasse ?",
+          "r": "Oui : accueil des invités, gestion du stationnement, contrôle des accès, surveillance du matériel et ronde de nuit."
+        },
+        {
+          "q": "Surveillez-vous des chantiers dans le pays de Grasse ?",
+          "r": "Oui : surveillance de nuit et de week-end, rondes avec maître-chien et contrôle des accès."
+        }
+      ],
+      "conclusion": "Des collines de Mouans-Sartoux aux villages perchés de Cabris, nous adaptons la surveillance à chaque propriété et à chaque événement. Demandez votre devis gratuit.",
+      "voisines": ["/securite-privee-grasse", "/securite-privee-valbonne-sophia-antipolis", "/securite-privee-mougins"]
+    },
+    {
+      "slug": "/securite-privee-pays-de-vence-vallee-du-loup",
+      "role": "groupe",
+      "secteur": "cannes",
+      "nom": "Pays de Vence et vallée du Loup",
+      "dans": "dans le pays de Vence et la vallée du Loup",
+      "fil": "Sécurité privée dans le pays de Vence et la vallée du Loup",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile pays de Vence et Loup | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Saint-Paul-de-Vence, La Colle-sur-Loup, Tourrettes-sur-Loup, Le Bar-sur-Loup et Gourdon. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée dans le pays de Vence et la vallée du Loup",
+      "zone": ["Saint-Paul-de-Vence", "La Colle-sur-Loup", "Tourrettes-sur-Loup", "Le Bar-sur-Loup", "Gourdon"],
+      "intro": [
+        "Le long du Loup, fleuve côtier qui rejoint la mer entre Cagnes-sur-Mer et Villeneuve-Loubet, les villages perchés se succèdent : Saint-Paul-de-Vence et la fondation Maeght, La Colle-sur-Loup, Tourrettes-sur-Loup et sa violette, Le Bar-sur-Loup à l'entrée des gorges, et Gourdon, classé parmi les Plus Beaux Villages de France.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient dans ces communes pour les galeries, les propriétés, les lieux de réception et les événements."
+      ],
+      "lieux": {
+        "h2": "Pays de Vence et vallée du Loup : villages d'art et propriétés",
+        "intro": "Des villages très visités et des collines aux grandes propriétés.",
+        "items": [
+          {
+            "h3": "Villages d'art et galeries",
+            "texte": "Galeries, ateliers et lieux d'exposition reçoivent des visiteurs toute l'année : accueil, surveillance pendant l'ouverture et rondes de nuit protègent œuvres et locaux."
+          },
+          {
+            "h3": "Villas et domaines",
+            "texte": "Grandes propriétés, mas et domaines de réception sur les collines demandent rondes, surveillance pendant les absences et sécurité des événements privés."
+          },
+          {
+            "h3": "Fêtes et tourisme",
+            "texte": "Les fêtes de village et l'affluence estivale à Saint-Paul-de-Vence demandent accueil, gestion des flux et du stationnement."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile dans le pays de Vence et la vallée du Loup",
+        "texte": "Dans ces collines boisées, autour de propriétés étendues et peu éclairées, la ronde cynophile de nuit dissuade efficacement ; lors d'une réception, le maître-chien sécurise les abords et les parkings."
+      },
+      "communesTitre": "Les communes du pays de Vence et de la vallée du Loup",
+      "communesIntro": "Cinq communes de notre secteur de Cannes :",
+      "communes": [
+        { "nom": "Saint-Paul-de-Vence", "texte": "Village fortifié sur son éperon, avec la fondation Maeght à proximité, visité toute l'année." },
+        { "nom": "La Colle-sur-Loup", "texte": "Commune de la vallée du Loup, entre Saint-Paul-de-Vence et Villeneuve-Loubet, membre de la communauté d'agglomération Sophia Antipolis." },
+        { "nom": "Tourrettes-sur-Loup", "texte": "Village médiéval sur un éperon rocheux dominant la Méditerranée, connu pour la culture de la violette." },
+        { "nom": "Le Bar-sur-Loup", "texte": "Village perché à l'entrée des gorges du Loup." },
+        { "nom": "Gourdon", "texte": "Village perché classé parmi les Plus Beaux Villages de France, au-dessus des gorges du Loup." }
+      ],
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller une galerie ou une exposition à Saint-Paul-de-Vence ?",
+          "r": "Oui : présence pendant l'ouverture, contrôle des accès lors des vernissages et rondes de nuit."
+        },
+        {
+          "q": "Intervenez-vous dans les gorges du Loup et à Gourdon ?",
+          "r": "Oui : Le Bar-sur-Loup, Gourdon et Tourrettes-sur-Loup font partie de notre secteur, pour la surveillance de propriétés, de chantiers et d'événements."
+        }
+      ],
+      "conclusion": "De Saint-Paul-de-Vence à Gourdon, nous adaptons la sécurité aux villages, aux galeries et aux propriétés de la vallée du Loup. Demandez votre devis gratuit.",
+      "voisines": ["/securite-privee-villeneuve-loubet", "/securite-privee-cagnes-sur-mer", "/securite-privee-pays-de-grasse"]
+    }
+  ]
+}

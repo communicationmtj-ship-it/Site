@@ -1,0 +1,838 @@
+{
+  "secteur": "monaco",
+  "source": "Communes à 20 km ou moins du centre de Monaco (calcul du 21/12/2026). Faits locaux : Wikipédia (extraits lus le 21/12/2026) et lieux publics connus ; aucune mission, aucun client, aucun chiffre de MTJ.",
+  "pages": [
+    {
+      "slug": "/securite-privee-monaco",
+      "role": "secteur",
+      "secteur": "monaco",
+      "nom": "Monaco",
+      "dans": "autour de Monaco",
+      "fil": "Sécurité privée autour de Monaco",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile autour de Monaco | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens, agents de sécurité et SSIAP autour de Monaco : Beausoleil, Cap-d'Ail, Roquebrune-Cap-Martin, La Turbie, Menton, Èze. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée autour de Monaco",
+      "zone": ["Beausoleil", "Cap-d'Ail", "Roquebrune-Cap-Martin", "La Turbie", "Menton", "Èze", "Beaulieu-sur-Mer", "Villefranche-sur-Mer", "Saint-Jean-Cap-Ferrat", "Nice"],
+      "intro": [
+        "La Principauté de Monaco forme une seule commune, serrée entre la mer et les communes françaises de Cap-d'Ail, Beausoleil, Roquebrune-Cap-Martin et La Turbie. De part et d'autre de la frontière, la ville se poursuit sans coupure : rues en pente, immeubles résidentiels, commerces et chantiers se succèdent de Cap-d'Ail jusqu'au cap Martin.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient dans ces communes françaises et sur toute la Riviera, de Menton à Nice : maîtres-chiens pour les rondes de nuit, agents de sécurité pour l'accueil et le contrôle d'accès, agents SSIAP pour les établissements recevant du public, équipes pour les événements."
+      ],
+      "lieux": {
+        "h2": "Autour de la Principauté : ce qu'il faut protéger",
+        "intro": "Le littoral entre Cap-d'Ail et Menton concentre sur quelques kilomètres des résidences de prestige, des hôtels, des ports de plaisance et des rendez-vous suivis dans le monde entier.",
+        "items": [
+          {
+            "h3": "Les communes françaises qui touchent Monaco",
+            "texte": "Beausoleil, Cap-d'Ail, Roquebrune-Cap-Martin et La Turbie bordent la Principauté. Copropriétés de standing, villas sur les hauteurs de la Moyenne et de la Grande Corniche, commerces et chantiers y demandent une présence régulière : rondes, contrôle d'accès des résidences, surveillance de nuit des chantiers et des parkings."
+          },
+          {
+            "h3": "Les grands rendez-vous de la Principauté et de ses abords",
+            "texte": "Le Grand Prix de Monaco, le Rallye Monte-Carlo et le tournoi de tennis de Monte-Carlo, disputé au Monte Carlo Country Club sur la commune de Roquebrune-Cap-Martin, attirent chaque année un public international. Autour de ces dates, les hôtels, les résidences louées, les parkings et les lieux de réception des communes voisines reçoivent beaucoup plus de monde : accueil, filtrage des accès et rondes cynophiles s'organisent en conséquence."
+          },
+          {
+            "h3": "Caps, ports et villas de la Riviera",
+            "texte": "Du cap d'Ail au cap Martin, en passant par Saint-Jean-Cap-Ferrat, Beaulieu-sur-Mer et Villefranche-sur-Mer, les grandes propriétés, les ports de plaisance et les sentiers du littoral demandent une surveillance discrète, souvent de nuit et hors saison, quand les maisons sont fermées."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile autour de Monaco",
+        "texte": "Sur les terrains en restanques des corniches, dans les jardins étendus des villas ou sur les parkings des grands rendez-vous, le binôme maître-chien est particulièrement adapté : le chien perçoit une présence dans l'obscurité, et sa seule présence dissuade. Pour les événements qui l'exigent, un maître-chien diplômé CYNODEX peut être engagé pour la détection d'explosifs."
+      },
+      "communesTitre": "Les communes de notre secteur de Monaco",
+      "communesIntro": "Toutes les communes françaises situées à vingt kilomètres ou moins du centre de Monaco, à vol d'oiseau, ont leur page :",
+      "communes": [
+        { "nom": "Menton", "texte": "Fête du Citron, vieille ville, port de Garavan et jardins remarquables, jusqu'à la frontière italienne." },
+        { "nom": "Roquebrune-Cap-Martin", "texte": "Villas du cap Martin, village perché autour de son château et Monte Carlo Country Club." },
+        { "nom": "Beausoleil", "texte": "Ville dense et commerçante, étroitement imbriquée dans Monaco, au-dessus de Monte-Carlo." },
+        { "nom": "Cap-d'Ail", "texte": "Villas, port de plaisance et plage Mala, à la limite ouest de la Principauté." },
+        { "nom": "La Turbie", "texte": "Villas sur les hauteurs de Monaco, Grande Corniche et Trophée d'Auguste." },
+        { "nom": "Èze", "texte": "Village perché, jardin exotique, villas des corniches et Èze-sur-Mer." },
+        { "nom": "Beaulieu-sur-Mer", "texte": "Villas Belle Époque, port de plaisance, casino et villa Kérylos." },
+        { "nom": "Villefranche-sur-Mer", "texte": "Rade et escales de croisière, citadelle, port de la Darse et vieille ville." },
+        { "nom": "Saint-Jean-Cap-Ferrat", "texte": "Grandes propriétés de la presqu'île, port et villa Ephrussi de Rothschild." },
+        { "nom": "Nice", "texte": "Carnaval, Promenade des Anglais, quartiers d'affaires et plaine du Var." },
+        { "nom": "Carros", "texte": "Zone industrielle de la plaine du Var et village perché." },
+        { "nom": "Haut-pays mentonnais", "texte": "Gorbio, Sainte-Agnès, Castellar, Castillon et Sospel." },
+        { "nom": "Vallée des Paillons", "texte": "De La Trinité et Drap jusqu'à Contes, L'Escarène, Lucéram et Coaraze." },
+        { "nom": "Collines niçoises", "texte": "De Saint-André-de-la-Roche et Falicon jusqu'à Levens et Saint-Martin-du-Var." }
+      ],
+      "faq": [
+        {
+          "q": "Quelles communes couvrez-vous autour de Monaco ?",
+          "r": "Toutes les communes françaises situées à vingt kilomètres ou moins du centre de Monaco : de Menton et du haut-pays mentonnais jusqu'à Nice, en passant par Beausoleil, Cap-d'Ail, Roquebrune-Cap-Martin, La Turbie, Èze, Beaulieu-sur-Mer, Villefranche-sur-Mer, Saint-Jean-Cap-Ferrat, la vallée des Paillons, les collines niçoises et Carros."
+        },
+        {
+          "q": "Pouvez-vous sécuriser une réception dans une villa des corniches ?",
+          "r": "Oui. Pour une réception privée dans une villa de Roquebrune-Cap-Martin, d'Èze ou de La Turbie, nous organisons l'accueil des invités, le contrôle des accès, la surveillance des véhicules et, la nuit, une ronde cynophile autour de la propriété."
+        }
+      ],
+      "conclusion": "Autour de Monaco, la sécurité repose sur la discrétion et la régularité. Pour une villa, une copropriété, un chantier ou un événement dans les communes voisines de la Principauté, demandez votre devis gratuit : nous vous répondons avec une proposition adaptée.",
+      "voisines": ["/securite-privee-cannes", "/securite-privee-saint-tropez"],
+      "aValider": [
+        "Phrase proposée, non publiée : « MTJ Sécurité Privée intervient aussi sur le territoire de la Principauté de Monaco. » À VALIDER PAR THÉO (droit d'y exercer : pièce monégasque ou cadre exact à fournir).",
+        "Références à Monaco, non publiées : aucune mission ni aucun client cités sans pièce. À VALIDER PAR THÉO.",
+        "Page en ligne « Nice & Monaco » : la phrase « intervient à Monaco dans le cadre d'accords transfrontaliers » ne repose sur aucune pièce lue le 21/12/2026. À VALIDER PAR THÉO (garder, préciser ou retirer)."
+      ]
+    },
+    {
+      "slug": "/securite-privee-menton",
+      "role": "commune",
+      "secteur": "monaco",
+      "nom": "Menton",
+      "dans": "à Menton",
+      "fil": "Sécurité privée à Menton",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile à Menton (06) | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Menton : Fête du Citron, vieille ville, port de Garavan, jardins et résidences. MTJ Sécurité Privée, devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Menton",
+      "intro": [
+        "Dernière ville française avant l'Italie, Menton s'étage entre la mer et la montagne, de la vieille ville serrée autour de la basilique Saint-Michel-Archange jusqu'au quartier de Garavan, près de la frontière. Ville de jardins et de villégiature, elle vit au rythme de ses saisons : un hiver doux et fréquenté, puis l'affluence de l'été sur le front de mer.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Menton et dans les villages du haut-pays mentonnais : maîtres-chiens, agents de sécurité, agents SSIAP et équipes pour les événements."
+      ],
+      "lieux": {
+        "h2": "Menton : temps forts et lieux à protéger",
+        "intro": "La ville reçoit l'essentiel de son public pendant la Fête du Citron et pendant l'été.",
+        "items": [
+          {
+            "h3": "La Fête du Citron",
+            "texte": "Chaque fin d'hiver, la Fête du Citron, aussi appelée carnaval de Menton, installe ses motifs d'agrumes dans les jardins Biovès et fait défiler ses corsos sur le front de mer. Une telle affluence demande un accueil, un filtrage des entrées, une surveillance des décors la nuit et des rondes autour des espaces réservés."
+          },
+          {
+            "h3": "Ports, plages et promenade du Soleil",
+            "texte": "Le vieux port, le port de Menton-Garavan et la promenade du Soleil concentrent bateaux, commerces et terrasses. L'été, la fréquentation des plages et des établissements du bord de mer appelle des rondes, une présence dissuasive en soirée et un contrôle d'accès des lieux privés."
+          },
+          {
+            "h3": "Jardins, villas et quartiers résidentiels",
+            "texte": "Les jardins remarquables, comme le Val Rahmeh rattaché au Muséum national d'histoire naturelle, les villas de Garavan et les résidences du centre forment un patrimoine à surveiller, surtout lorsque les propriétaires sont absents."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Menton",
+        "texte": "Sur les terrains en pente qui dominent la ville, autour des villas et des chantiers, un binôme maître-chien assure des rondes de nuit là où l'éclairage manque. Pendant la Fête du Citron, il renforce le contrôle périmétrique des espaces d'exposition et des aires de stationnement."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous renforcer la sécurité d'un lieu pendant la Fête du Citron ?",
+          "r": "Oui. Pour un hôtel, un commerce, une résidence ou un espace privé situé près du parcours, nous proposons des agents d'accueil et de filtrage, des rondes de nuit et, si besoin, une équipe cynophile pendant toute la durée de la fête."
+        },
+        {
+          "q": "Intervenez-vous dans les villages au-dessus de Menton ?",
+          "r": "Oui. Gorbio, Sainte-Agnès, Castellar, Castillon et Sospel font partie de notre secteur : nous y assurons la surveillance de propriétés, de chantiers et de fêtes de village."
+        }
+      ],
+      "conclusion": "De la vieille ville au port de Garavan, Menton demande une sécurité attentive aux saisons. Parlez-nous de votre site ou de votre événement : nous vous proposons un dispositif adapté et un devis gratuit.",
+      "voisines": ["/securite-privee-roquebrune-cap-martin", "/securite-privee-haut-pays-mentonnais", "/securite-privee-beausoleil"]
+    },
+    {
+      "slug": "/securite-privee-roquebrune-cap-martin",
+      "role": "commune",
+      "secteur": "monaco",
+      "nom": "Roquebrune-Cap-Martin",
+      "dans": "à Roquebrune-Cap-Martin",
+      "fil": "Sécurité privée à Roquebrune-Cap-Martin",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile Roquebrune-Cap-Martin | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Roquebrune-Cap-Martin : villas du cap Martin, village perché, abords du Monte Carlo Country Club. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Roquebrune-Cap-Martin",
+      "intro": [
+        "Roquebrune-Cap-Martin réunit trois paysages : le village médiéval perché autour de son château, le cap Martin et ses grandes villas au milieu des pins, et les quartiers du bord de mer qui prolongent Monaco et Menton. La commune accueille aussi le Monte Carlo Country Club, où se dispute chaque printemps le tournoi de tennis de Monte-Carlo.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Roquebrune-Cap-Martin pour la surveillance des propriétés, des résidences, des chantiers et des événements."
+      ],
+      "lieux": {
+        "h2": "Roquebrune-Cap-Martin : ce qu'il faut protéger",
+        "intro": "Ici, la sécurité concerne surtout de grandes propriétés, souvent fermées une partie de l'année.",
+        "items": [
+          {
+            "h3": "Le cap Martin et ses villas",
+            "texte": "Sur le cap, les propriétés sont vastes, boisées et en partie bordées par le sentier du littoral, qui longe notamment la villa E-1027. Rondes de jour et de nuit, contrôle des accès et surveillance pendant l'absence des propriétaires sont les besoins les plus courants."
+          },
+          {
+            "h3": "Le tournoi de tennis et ses abords",
+            "texte": "Pendant le tournoi de Monte-Carlo, le public afflue vers le Country Club et les communes voisines : hôtels, résidences louées et parkings privés ont alors besoin d'un accueil et d'une présence renforcée."
+          },
+          {
+            "h3": "Le village et le bord de mer",
+            "texte": "Le vieux village, ses ruelles voûtées et son château attirent les visiteurs ; plus bas, le long de la mer, résidences, commerces et chantiers gagnent à être surveillés la nuit pour éviter intrusions et vols de matériel."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Roquebrune-Cap-Martin",
+        "texte": "Les jardins en terrasses et les pinèdes du cap offrent beaucoup de recoins à l'abri des regards. Un maître-chien et son chien y détectent une présence dans l'obscurité et dissuadent sans bruit ni éclairage supplémentaire, ce qui convient aux propriétés qui veulent rester discrètes."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller une villa du cap Martin pendant notre absence ?",
+          "r": "Oui. Nous proposons des rondes régulières ou une présence continue, de jour comme de nuit, avec un agent ou un binôme maître-chien, et une main courante de chaque passage."
+        },
+        {
+          "q": "Intervenez-vous pendant le tournoi de Monte-Carlo ?",
+          "r": "Oui, pour les lieux privés de la commune et des environs : résidences, hôtels, parkings ou réceptions. L'organisation du tournoi a ses propres prestataires ; nous intervenons pour votre site."
+        }
+      ],
+      "conclusion": "Du village perché au cap Martin, nous adaptons la surveillance à chaque propriété. Contactez MTJ Sécurité Privée pour un devis gratuit.",
+      "voisines": ["/securite-privee-menton", "/securite-privee-la-turbie", "/securite-privee-beausoleil"]
+    },
+    {
+      "slug": "/securite-privee-beausoleil",
+      "role": "commune",
+      "secteur": "monaco",
+      "nom": "Beausoleil",
+      "dans": "à Beausoleil",
+      "fil": "Sécurité privée à Beausoleil",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile à Beausoleil (06) | MTJ Sécurité Privée",
+      "description": "Agents de sécurité et maîtres-chiens à Beausoleil, au-dessus de Monte-Carlo : copropriétés, commerces, parkings et chantiers en pente. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Beausoleil",
+      "intro": [
+        "Accrochée à la pente au-dessus de Monte-Carlo, Beausoleil est étroitement imbriquée dans Monaco : d'un trottoir à l'autre, on change de pays. Ses immeubles de la Belle Époque, dont l'ancien hôtel Riviera Palace, voisinent avec des constructions récentes, des escaliers et des rues commerçantes.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Beausoleil pour les copropriétés, les commerces, les parkings et les chantiers."
+      ],
+      "lieux": {
+        "h2": "Beausoleil : une ville dense à surveiller",
+        "intro": "La densité de la ville fait des entrées d'immeubles, des parkings et des chantiers les points sensibles.",
+        "items": [
+          {
+            "h3": "Copropriétés et résidences",
+            "texte": "Halls, garages souterrains et accès piétons multiples : dans les résidences de Beausoleil, un contrôle d'accès et des rondes à heures variables réduisent les intrusions et rassurent les occupants."
+          },
+          {
+            "h3": "Commerces et marché",
+            "texte": "Le marché et les rues commerçantes animent le centre. Une présence d'agents aux heures d'ouverture et de fermeture protège les commerçants et leur clientèle."
+          },
+          {
+            "h3": "Chantiers en pente",
+            "texte": "Sur ces terrains escarpés, les chantiers de construction et de rénovation laissent matériel et engins exposés la nuit et le week-end. La surveillance de chantier, avec ou sans chien, évite vols et dégradations."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Beausoleil",
+        "texte": "Dans les parkings souterrains et sur les chantiers, le chien de sécurité détecte une présence cachée avant l'agent et dissuade sans affrontement. Les rondes cynophiles de nuit conviennent aux sites étendus ou difficiles à éclairer."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous assurer le contrôle d'accès d'une résidence à Beausoleil ?",
+          "r": "Oui : agent d'accueil en journée, rondes la nuit, maître-chien pour les garages et les extérieurs, selon la configuration de la résidence et vos horaires."
+        },
+        {
+          "q": "Intervenez-vous dans les communes voisines de Beausoleil ?",
+          "r": "Oui : Cap-d'Ail, La Turbie, Roquebrune-Cap-Martin, Menton, Èze et toute la Riviera jusqu'à Nice font partie de notre secteur."
+        }
+      ],
+      "conclusion": "À Beausoleil, la sécurité se joue au pied des immeubles, dans les parkings et sur les chantiers. Demandez votre devis gratuit à MTJ Sécurité Privée.",
+      "voisines": ["/securite-privee-cap-d-ail", "/securite-privee-la-turbie", "/securite-privee-roquebrune-cap-martin"]
+    },
+    {
+      "slug": "/securite-privee-cap-d-ail",
+      "role": "commune",
+      "secteur": "monaco",
+      "nom": "Cap-d'Ail",
+      "dans": "à Cap-d'Ail",
+      "fil": "Sécurité privée à Cap-d'Ail",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile à Cap-d'Ail (06) | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Cap-d'Ail : villas, port de plaisance, plage Mala et résidences à la limite de Monaco. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Cap-d'Ail",
+      "intro": [
+        "À la limite ouest de Monaco, Cap-d'Ail tient son nom du cap qui avance dans la mer sur son territoire. La commune mêle grandes villas cachées dans la végétation, résidences tournées vers la Principauté, un port de plaisance et des criques comme la plage Mala, reliées par le sentier du littoral.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Cap-d'Ail pour les propriétés, les résidences, le port et les réceptions privées."
+      ],
+      "lieux": {
+        "h2": "Cap-d'Ail : villas, port et littoral",
+        "intro": "Une commune résidentielle où la discrétion compte autant que la vigilance.",
+        "items": [
+          {
+            "h3": "Villas et domaines",
+            "texte": "Les propriétés du cap sont souvent étagées, avec plusieurs accès par la route et parfois par la mer. Rondes, contrôle des entrées et surveillance pendant les absences prolongées s'adaptent à chaque domaine."
+          },
+          {
+            "h3": "Le port de plaisance",
+            "texte": "Au port, bateaux, pontons et parkings demandent une surveillance de nuit, en particulier en saison, quand les escales se multiplient."
+          },
+          {
+            "h3": "Plages et sentier du littoral",
+            "texte": "L'été, la fréquentation des criques et du sentier s'accompagne de vols dans les véhicules et de passages près des propriétés : une présence dissuasive en fin de journée et la nuit protège les riverains."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Cap-d'Ail",
+        "texte": "Sur les terrains boisés et escarpés du cap, le binôme maître-chien couvre des zones que les caméras voient mal. Sa présence suffit souvent à décourager une intrusion, sans bruit ni lumière qui dérangeraient le voisinage."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller une villa à Cap-d'Ail toute l'année ?",
+          "r": "Oui : surveillance continue, rondes à heures variables ou présence renforcée pendant vos séjours, avec un agent ou un binôme maître-chien."
+        },
+        {
+          "q": "Sécurisez-vous des réceptions privées au bord de l'eau ?",
+          "r": "Oui. Pour une réception dans une villa ou au bord de l'eau, nous assurons l'accueil, le contrôle des invités, la surveillance des véhicules et la sécurité des abords."
+        }
+      ],
+      "conclusion": "Entre Monaco et Èze, Cap-d'Ail demande une sécurité discrète et fiable. Contactez-nous pour un devis gratuit.",
+      "voisines": ["/securite-privee-beausoleil", "/securite-privee-eze", "/securite-privee-la-turbie"]
+    },
+    {
+      "slug": "/securite-privee-eze",
+      "role": "commune",
+      "secteur": "monaco",
+      "nom": "Èze",
+      "dans": "à Èze",
+      "fil": "Sécurité privée à Èze",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile à Èze (06) | MTJ Sécurité Privée",
+      "description": "Agents de sécurité et maîtres-chiens à Èze : village perché, jardin exotique, villas des corniches et Èze-sur-Mer. MTJ Sécurité Privée, devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Èze",
+      "intro": [
+        "Èze se partage entre son village perché, dominé par son jardin exotique, et Èze-sur-Mer, au bord de l'eau. Entre les deux, les corniches desservent des villas et des hôtels de prestige, reliés au rivage par des sentiers escarpés.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Èze pour les propriétés, les établissements recevant du public et les événements."
+      ],
+      "lieux": {
+        "h2": "Èze : du village perché au bord de mer",
+        "intro": "Le passage des visiteurs dans le village et l'isolement des propriétés appellent deux formes de vigilance.",
+        "items": [
+          {
+            "h3": "Le village et ses visiteurs",
+            "texte": "Ruelles étroites, boutiques, ateliers et restaurants reçoivent un public nombreux en saison. Les agents assurent l'accueil, la régulation des flux et la sécurité des établissements, notamment à l'ouverture et à la fermeture."
+          },
+          {
+            "h3": "Villas des corniches",
+            "texte": "Le long de la Moyenne et de la Grande Corniche, les propriétés isolées sur les hauteurs demandent des rondes régulières, surtout la nuit et pendant l'absence des propriétaires."
+          },
+          {
+            "h3": "Èze-sur-Mer",
+            "texte": "En bas, la plage et les résidences du bord de mer connaissent l'affluence de l'été : présence dissuasive en soirée et contrôle d'accès des lieux privés."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Èze",
+        "texte": "Sur les terrains escarpés et boisés qui entourent les villas, un maître-chien et son chien repèrent une présence que l'obscurité cache à un agent seul. Pour une réception ou un séminaire dans un hôtel du village, la présence cynophile renforce aussi le contrôle des abords."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous sécuriser un mariage ou une réception à Èze ?",
+          "r": "Oui : accueil des invités, contrôle des accès, gestion du stationnement et ronde de nuit autour du lieu de réception, avec un maître-chien si le site s'y prête."
+        },
+        {
+          "q": "Assurez-vous des missions SSIAP dans les hôtels ?",
+          "r": "Oui. Nos agents SSIAP interviennent dans les établissements recevant du public pour la prévention et la sécurité incendie, en complément des agents de sécurité."
+        }
+      ],
+      "conclusion": "Du village perché à la mer, Èze demande une sécurité adaptée à chaque lieu. Demandez votre devis gratuit à MTJ Sécurité Privée.",
+      "voisines": ["/securite-privee-la-turbie", "/securite-privee-cap-d-ail", "/securite-privee-beaulieu-sur-mer"]
+    },
+    {
+      "slug": "/securite-privee-la-turbie",
+      "role": "commune",
+      "secteur": "monaco",
+      "nom": "La Turbie",
+      "dans": "à La Turbie",
+      "fil": "Sécurité privée à La Turbie",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile à La Turbie (06) | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à La Turbie : villas au-dessus de Monaco, Grande Corniche, abords du Trophée d'Auguste. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à La Turbie",
+      "intro": [
+        "Sur la Grande Corniche, La Turbie domine Monaco depuis les hauteurs. Le village est connu pour le Trophée d'Auguste, monument romain élevé sur l'ancienne voie Julia Augusta et visible de très loin. Autour, villas, résidences et terrains boisés s'étendent sur les pentes qui descendent vers la Principauté.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à La Turbie pour la surveillance de propriétés, de chantiers et d'événements."
+      ],
+      "lieux": {
+        "h2": "La Turbie : sur les hauteurs de Monaco",
+        "intro": "Une commune résidentielle et étendue, aux propriétés éloignées les unes des autres.",
+        "items": [
+          {
+            "h3": "Villas sur les pentes",
+            "texte": "Les maisons construites au-dessus de Monaco profitent de vues dégagées mais restent isolées, parfois en lisière de bois. Les rondes et la surveillance pendant les absences y sont les demandes les plus fréquentes."
+          },
+          {
+            "h3": "Le village et le Trophée",
+            "texte": "Le centre ancien et les abords du monument accueillent des visiteurs toute l'année. Commerces et lieux de réception peuvent compter sur des agents pour l'accueil et la sécurité en soirée."
+          },
+          {
+            "h3": "La Grande Corniche et les grands rendez-vous",
+            "texte": "La route de la Grande Corniche attire touristes et amateurs de belles routes ; les jours de grands événements à Monaco, les lieux privés de la commune voient passer et stationner davantage de monde."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à La Turbie",
+        "texte": "Sur des terrains étendus et peu éclairés, le binôme maître-chien est particulièrement adapté : il couvre les jardins, les restanques et les lisières de bois, détecte une présence et dissuade sans avoir à intervenir."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller un chantier à La Turbie ?",
+          "r": "Oui : surveillance de nuit et de week-end, rondes cynophiles et contrôle des entrées pour protéger le matériel, les engins et les matériaux."
+        },
+        {
+          "q": "Quelles communes voisines couvrez-vous ?",
+          "r": "Èze, Cap-d'Ail, Beausoleil, Roquebrune-Cap-Martin, Peille et toute la Riviera de Menton à Nice."
+        }
+      ],
+      "conclusion": "Au-dessus de Monaco, La Turbie demande une surveillance attentive des propriétés isolées. Contactez MTJ Sécurité Privée pour un devis gratuit.",
+      "voisines": ["/securite-privee-eze", "/securite-privee-beausoleil", "/securite-privee-roquebrune-cap-martin"]
+    },
+    {
+      "slug": "/securite-privee-beaulieu-sur-mer",
+      "role": "commune",
+      "secteur": "monaco",
+      "nom": "Beaulieu-sur-Mer",
+      "dans": "à Beaulieu-sur-Mer",
+      "fil": "Sécurité privée à Beaulieu-sur-Mer",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile à Beaulieu-sur-Mer | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Beaulieu-sur-Mer : villas, port de plaisance, casino et villa Kérylos. MTJ Sécurité Privée, devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Beaulieu-sur-Mer",
+      "intro": [
+        "Depuis le dix-neuvième siècle, Beaulieu-sur-Mer accueille une clientèle internationale fortunée et des résidents étrangers prestigieux. Entre Villefranche-sur-Mer et Èze, la petite ville aligne villas Belle Époque, hôtels, un casino, un port de plaisance et la villa Kérylos, bâtie sur un promontoire rocheux sur le modèle des maisons de la Grèce antique.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Beaulieu-sur-Mer pour les propriétés, les établissements et le port."
+      ],
+      "lieux": {
+        "h2": "Beaulieu-sur-Mer : villas, port et bord de mer",
+        "intro": "Une petite commune où se concentrent des lieux de grande valeur.",
+        "items": [
+          {
+            "h3": "Villas et résidences de prestige",
+            "texte": "Les villas du bord de mer et des hauteurs demandent une surveillance discrète : contrôle des accès, rondes, présence pendant les séjours et surveillance pendant les absences."
+          },
+          {
+            "h3": "Port de plaisance et promenade",
+            "texte": "Au port, bateaux et pontons restent exposés la nuit ; la promenade du bord de mer reçoit un public nombreux l'été. Rondes et présence dissuasive limitent vols et dégradations."
+          },
+          {
+            "h3": "Hôtels, casino et lieux de réception",
+            "texte": "Les établissements recevant du public peuvent compter sur des agents de sécurité et des agents SSIAP pour l'accueil, la prévention et la sécurité incendie."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Beaulieu-sur-Mer",
+        "texte": "Le long de la côte et dans les jardins des villas, un maître-chien assure des rondes de nuit discrètes et dissuasives. Il renforce aussi la surveillance des abords lors d'une réception privée ou d'une soirée."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous sécuriser une réception dans une villa de Beaulieu ?",
+          "r": "Oui : accueil et contrôle des invités, surveillance des véhicules, sécurité des abords et ronde cynophile la nuit."
+        },
+        {
+          "q": "Proposez-vous des rondes sur le port ?",
+          "r": "Oui. Nous assurons des rondes de nuit sur les pontons et les parkings, à la demande des propriétaires ou des gestionnaires, dans le respect des règles du port."
+        }
+      ],
+      "conclusion": "Entre Villefranche-sur-Mer et Èze, Beaulieu-sur-Mer mérite une sécurité discrète et constante. Demandez votre devis gratuit.",
+      "voisines": ["/securite-privee-villefranche-sur-mer", "/securite-privee-saint-jean-cap-ferrat", "/securite-privee-eze"]
+    },
+    {
+      "slug": "/securite-privee-villefranche-sur-mer",
+      "role": "commune",
+      "secteur": "monaco",
+      "nom": "Villefranche-sur-Mer",
+      "dans": "à Villefranche-sur-Mer",
+      "fil": "Sécurité privée à Villefranche-sur-Mer",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile Villefranche-sur-Mer | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Villefranche-sur-Mer : rade, escales de croisière, citadelle, port de la Darse et villas. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Villefranche-sur-Mer",
+      "intro": [
+        "Limitrophe de Nice, Villefranche-sur-Mer s'ouvre sur une rade profonde où mouillent paquebots de croisière et yachts. La vieille ville descend vers la mer autour de la citadelle Saint-Elme, de la chapelle Saint-Pierre décorée par Jean Cocteau et du port de la Darse.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Villefranche-sur-Mer pour les propriétés, les commerces, le port et les événements."
+      ],
+      "lieux": {
+        "h2": "Villefranche-sur-Mer : rade, port et vieille ville",
+        "intro": "La commune vit au rythme des escales et de la saison.",
+        "items": [
+          {
+            "h3": "Les escales de croisière",
+            "texte": "Les jours d'escale, les passagers débarqués par navettes affluent vers le quai et la vieille ville. Commerces, restaurants et lieux de visite gagnent à renforcer l'accueil et la surveillance de leurs accès."
+          },
+          {
+            "h3": "Le port de la Darse",
+            "texte": "Bateaux, ateliers et parkings restent exposés la nuit et hors saison : rondes et surveillance limitent les intrusions et les vols de matériel."
+          },
+          {
+            "h3": "Villas sur les hauteurs",
+            "texte": "Au-dessus de la rade, les villas et les résidences étagées demandent une surveillance régulière, en particulier pendant les absences de leurs propriétaires."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Villefranche-sur-Mer",
+        "texte": "Sur les quais, dans les parkings et autour des propriétés, une ronde cynophile de nuit dissuade et couvre des zones mal éclairées. Pour un événement sur le port ou à la citadelle, le maître-chien renforce le contrôle périmétrique."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous sécuriser un événement dans la vieille ville ?",
+          "r": "Oui. Pour une fête, un festival ou une réception, nous assurons l'accueil, le filtrage, la gestion des flux, la sécurité incendie avec des agents SSIAP et, si besoin, une équipe cynophile."
+        },
+        {
+          "q": "Surveillez-vous des villas hors saison ?",
+          "r": "Oui : rondes à heures variables, contrôle des fermetures et passage d'un binôme maître-chien la nuit."
+        }
+      ],
+      "conclusion": "Entre Nice et le cap Ferrat, Villefranche-sur-Mer conjugue patrimoine, port et villégiature. Contactez-nous pour un devis gratuit.",
+      "voisines": ["/securite-privee-nice", "/securite-privee-saint-jean-cap-ferrat", "/securite-privee-beaulieu-sur-mer"]
+    },
+    {
+      "slug": "/securite-privee-saint-jean-cap-ferrat",
+      "role": "commune",
+      "secteur": "monaco",
+      "nom": "Saint-Jean-Cap-Ferrat",
+      "dans": "à Saint-Jean-Cap-Ferrat",
+      "fil": "Sécurité privée à Saint-Jean-Cap-Ferrat",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile Saint-Jean-Cap-Ferrat | MTJ Sécurité Privée",
+      "description": "Surveillance de villas, maîtres-chiens et agents de sécurité à Saint-Jean-Cap-Ferrat : grandes propriétés, port et réceptions. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Saint-Jean-Cap-Ferrat",
+      "intro": [
+        "La presqu'île du cap Ferrat avance dans la mer entre la rade de Villefranche et Beaulieu-sur-Mer. On y trouve la villa Ephrussi de Rothschild et ses jardins, le port de Saint-Jean, le phare qui signale l'entrée de la rade et, partout, de grandes propriétés cachées par la végétation.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Saint-Jean-Cap-Ferrat pour la surveillance des propriétés, des réceptions et du port."
+      ],
+      "lieux": {
+        "h2": "Saint-Jean-Cap-Ferrat : protéger de grandes propriétés",
+        "intro": "La presqu'île est d'abord résidentielle : les besoins portent surtout sur les domaines privés.",
+        "items": [
+          {
+            "h3": "Grandes propriétés",
+            "texte": "Jardins étendus, accès multiples, bord de mer : chaque domaine demande un dispositif sur mesure, de la ronde régulière à la présence permanente, de jour comme de nuit."
+          },
+          {
+            "h3": "Le port et le village",
+            "texte": "Autour du port de Saint-Jean, restaurants, commerces et bateaux connaissent l'affluence de l'été ; la nuit, les pontons et les parkings restent exposés."
+          },
+          {
+            "h3": "Réceptions et événements privés",
+            "texte": "Mariages, anniversaires et réceptions dans les villas appellent un accueil soigné, un contrôle des invités, la surveillance des véhicules et la sécurité des abords."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Saint-Jean-Cap-Ferrat",
+        "texte": "Pour les grandes propriétés boisées de la presqu'île, la ronde cynophile de nuit est une réponse naturelle : le chien détecte une présence dans les jardins et sa seule vue décourage une intrusion, sans transformer la maison en forteresse."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous assurer une présence permanente dans une villa ?",
+          "r": "Oui. Selon vos besoins, nous proposons une présence continue, de jour comme de nuit, avec des agents qui se relaient et un binôme maître-chien pour les extérieurs."
+        },
+        {
+          "q": "Vos agents savent-ils rester discrets ?",
+          "r": "Oui. Tenue adaptée, communication maîtrisée et respect de la vie privée : nos agents sont formés aux codes de la sécurité de prestige."
+        }
+      ],
+      "conclusion": "Sur la presqu'île du cap Ferrat, nous construisons la surveillance autour de chaque propriété. Demandez votre devis gratuit à MTJ Sécurité Privée.",
+      "voisines": ["/securite-privee-villefranche-sur-mer", "/securite-privee-beaulieu-sur-mer", "/securite-privee-nice"]
+    },
+    {
+      "slug": "/securite-privee-nice",
+      "role": "commune",
+      "secteur": "monaco",
+      "nom": "Nice",
+      "dans": "à Nice",
+      "fil": "Sécurité privée à Nice",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile à Nice (06) | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens, agents de sécurité et SSIAP à Nice : Carnaval, Promenade des Anglais, port Lympia, plaine du Var et palais Nikaïa. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Nice",
+      "intro": [
+        "Préfecture des Alpes-Maritimes, Nice s'étend le long de la baie des Anges, de l'embouchure du Paillon jusqu'au Var. Elle réunit un centre très dense, des collines résidentielles comme Cimiez, le port Lympia et, à l'ouest, la plaine du Var avec ses zones d'activités, le stade Allianz Riviera et le palais Nikaïa.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Nice pour les entreprises, les commerces, les copropriétés, les chantiers et les événements."
+      ],
+      "lieux": {
+        "h2": "Nice : événements, quartiers d'affaires et résidences",
+        "intro": "Les besoins de sécurité suivent le calendrier de la ville et la diversité de ses quartiers.",
+        "items": [
+          {
+            "h3": "Carnaval et grands rendez-vous",
+            "texte": "Chaque février, le Carnaval de Nice occupe la ville pendant deux semaines ; le Nice Jazz Festival, le marathon Nice-Cannes et les concerts du palais Nikaïa rythment le reste de l'année. Pour les hôtels, les lieux privés et les organisateurs, cela suppose accueil, filtrage, contrôle des accès et sécurité incendie."
+          },
+          {
+            "h3": "Commerces, bureaux et copropriétés",
+            "texte": "Du centre aux quartiers de l'ouest, magasins, immeubles de bureaux et résidences demandent un contrôle d'accès, des rondes et une présence aux heures sensibles d'ouverture et de fermeture."
+          },
+          {
+            "h3": "La plaine du Var et ses zones d'activités",
+            "texte": "À l'ouest, entrepôts, sites logistiques et chantiers de la plaine du Var occupent de grandes surfaces, souvent désertes la nuit : la surveillance de site et les rondes cynophiles y sont particulièrement adaptées."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Nice",
+        "texte": "À Nice, la sécurité cynophile sert surtout trois usages : les rondes de nuit sur les sites étendus de la plaine du Var, le contrôle périmétrique des événements et la surveillance des chantiers. Pour les rendez-vous qui l'exigent, un maître-chien diplômé CYNODEX peut assurer la détection d'explosifs."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous sécuriser un lieu privé pendant le Carnaval ?",
+          "r": "Oui. Pour une tribune privée, un hôtel, une réception ou un commerce proche du parcours, nous proposons des agents d'accueil et de filtrage, des rondes et, si besoin, une équipe cynophile."
+        },
+        {
+          "q": "Intervenez-vous sur les sites logistiques de la plaine du Var ?",
+          "r": "Oui : gardiennage, rondes de nuit avec maître-chien, contrôle des entrées de véhicules et surveillance des chantiers."
+        }
+      ],
+      "conclusion": "De la Promenade des Anglais à la plaine du Var, Nice demande une sécurité qui s'adapte à chaque quartier. Contactez MTJ Sécurité Privée pour un devis gratuit.",
+      "voisines": ["/securite-privee-villefranche-sur-mer", "/securite-privee-collines-nicoises", "/securite-privee-saint-laurent-du-var", "/securite-privee-vallee-des-paillons"]
+    },
+    {
+      "slug": "/securite-privee-carros",
+      "role": "commune",
+      "secteur": "monaco",
+      "nom": "Carros",
+      "dans": "à Carros",
+      "fil": "Sécurité privée à Carros",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile à Carros (06) | MTJ Sécurité Privée",
+      "description": "Gardiennage, maîtres-chiens et surveillance de sites à Carros : zone industrielle, entrepôts, chantiers et village perché. Devis gratuit.",
+      "h1": "Sécurité cynophile et gardiennage à Carros",
+      "intro": [
+        "Sur la rive droite du Var, Carros réunit un village perché autour de son château et, dans la plaine, une vaste zone industrielle. Usines, entrepôts, plateformes logistiques et entreprises de services s'y côtoient.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Carros pour le gardiennage des sites industriels, la surveillance des chantiers et les événements."
+      ],
+      "lieux": {
+        "h2": "Carros : la zone industrielle et le village",
+        "intro": "L'essentiel des besoins se trouve dans la plaine, sur des sites étendus.",
+        "items": [
+          {
+            "h3": "Sites industriels et logistiques",
+            "texte": "Bâtiments de production, stocks, parcs de véhicules : les sites de la zone industrielle sont vastes et souvent vides la nuit et le week-end. Gardiennage, rondes et contrôle des entrées et sorties de véhicules limitent vols et intrusions."
+          },
+          {
+            "h3": "Chantiers et terrains",
+            "texte": "Les chantiers d'extension et les terrains en attente d'aménagement exposent engins et matériaux ; une surveillance de nuit, avec ou sans chien, évite vols et dégradations."
+          },
+          {
+            "h3": "Le village et ses événements",
+            "texte": "Dans le village perché, les fêtes et les expositions accueillent du public : accueil, filtrage et sécurité des abords se prévoient selon l'événement."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Carros",
+        "texte": "Sur un site industriel étendu, un binôme maître-chien contrôle en une ronde des surfaces, des recoins de stockage et des clôtures qu'un agent seul surveillerait difficilement de nuit, et sa présence dissuade avant toute tentative."
+      },
+      "faq": [
+        {
+          "q": "Proposez-vous des rondes cynophiles sur un site industriel à Carros ?",
+          "r": "Oui : rondes de nuit et de week-end avec un maître-chien, contrôle des clôtures et des accès, et main courante de chaque passage."
+        },
+        {
+          "q": "Pouvez-vous assurer le gardiennage permanent d'un entrepôt ?",
+          "r": "Oui : agent sur place de jour comme de nuit, contrôle des entrées et sorties, rondes intérieures et extérieures, complétées par un maître-chien si le site s'y prête."
+        }
+      ],
+      "conclusion": "Pour vos sites de la zone industrielle comme pour un événement au village, MTJ Sécurité Privée vous propose un dispositif adapté et un devis gratuit.",
+      "voisines": ["/securite-privee-collines-nicoises", "/securite-privee-nice", "/securite-privee-saint-laurent-du-var"]
+    },
+    {
+      "slug": "/securite-privee-haut-pays-mentonnais",
+      "role": "groupe",
+      "secteur": "monaco",
+      "nom": "Haut-pays mentonnais",
+      "dans": "dans le haut-pays mentonnais",
+      "fil": "Sécurité privée dans le haut-pays mentonnais",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile haut-pays mentonnais | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Gorbio, Sainte-Agnès, Castellar, Castillon et Sospel : propriétés, chantiers, fêtes de village. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée dans le haut-pays mentonnais",
+      "zone": ["Gorbio", "Sainte-Agnès", "Castellar", "Castillon", "Sospel"],
+      "intro": [
+        "Au-dessus de Menton, les villages perchés de Gorbio, Sainte-Agnès, Castellar et Castillon, puis Sospel dans la vallée de la Bévéra, forment un arrière-pays de montagne tout proche de la mer. Les propriétés y sont dispersées, les routes sinueuses et les nuits très sombres.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient dans ces communes pour la surveillance de propriétés, de chantiers et d'événements."
+      ],
+      "lieux": {
+        "h2": "Haut-pays mentonnais : surveiller des sites isolés",
+        "intro": "La dispersion des maisons rend la prévention d'autant plus utile.",
+        "items": [
+          {
+            "h3": "Résidences secondaires et propriétés isolées",
+            "texte": "Certaines maisons ne sont occupées qu'une partie de l'année. Des rondes à heures variables et le contrôle des fermetures découragent les intrusions pendant les absences."
+          },
+          {
+            "h3": "Chantiers en montagne",
+            "texte": "Sur les chantiers difficiles d'accès, le matériel reste sur place la nuit : surveillance de nuit et rondes cynophiles protègent engins et matériaux."
+          },
+          {
+            "h3": "Fêtes de village",
+            "texte": "Fêtes patronales, marchés et festivals d'été réunissent habitants et visiteurs : accueil, gestion du stationnement et sécurité des abords se prévoient selon l'affluence."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile dans le haut-pays mentonnais",
+        "texte": "En montagne, la nuit, le chien perçoit une présence bien avant qu'un agent ne la voie. Le binôme maître-chien convient donc particulièrement aux propriétés étendues et aux chantiers isolés de ces villages."
+      },
+      "communesTitre": "Les communes du haut-pays mentonnais",
+      "communesIntro": "Cinq communes de notre secteur de Monaco :",
+      "communes": [
+        { "nom": "Gorbio", "texte": "Village perché au-dessus de Menton et de Roquebrune-Cap-Martin, entouré d'oliviers et de maisons dispersées sur les pentes." },
+        { "nom": "Sainte-Agnès", "texte": "Village classé parmi les Plus Beaux Villages de France, accroché à la montagne au-dessus de Menton." },
+        { "nom": "Castellar", "texte": "Petit village proche de Menton et de la frontière italienne, aux maisons serrées sur une crête." },
+        { "nom": "Castillon", "texte": "Village d'art aux nombreux ateliers et galeries, sur la route qui relie Menton à Sospel." },
+        { "nom": "Sospel", "texte": "Bourg de la vallée de la Bévéra, au nord de Menton, avec son pont médiéval." }
+      ],
+      "faq": [
+        {
+          "q": "Intervenez-vous dans les villages au-dessus de Menton ?",
+          "r": "Oui : Gorbio, Sainte-Agnès, Castellar, Castillon et Sospel font partie de notre secteur, pour des rondes, de la surveillance de chantier ou la sécurité d'une fête."
+        },
+        {
+          "q": "Pouvez-vous surveiller une résidence secondaire inoccupée ?",
+          "r": "Oui : rondes à heures variables, contrôle des portes et des volets, passage d'un binôme maître-chien la nuit et main courante de chaque visite."
+        }
+      ],
+      "conclusion": "Dans le haut-pays mentonnais, nous adaptons la surveillance à des sites isolés et étendus. Contactez MTJ Sécurité Privée pour un devis gratuit.",
+      "voisines": ["/securite-privee-menton", "/securite-privee-roquebrune-cap-martin"]
+    },
+    {
+      "slug": "/securite-privee-vallee-des-paillons",
+      "role": "groupe",
+      "secteur": "monaco",
+      "nom": "Vallée des Paillons",
+      "dans": "dans la vallée des Paillons",
+      "fil": "Sécurité privée dans la vallée des Paillons",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile vallée des Paillons | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité de La Trinité à Lucéram : Drap, Contes, Peille, Peillon, L'Escarène, Coaraze et leurs villages. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée dans la vallée des Paillons",
+      "zone": ["La Trinité", "Drap", "Cantaron", "Blausasc", "Peillon", "Peille", "Contes", "Châteauneuf-Villevieille", "Bendejun", "Berre-les-Alpes", "Coaraze", "L'Escarène", "Touët-de-l'Escarène", "Lucéram"],
+      "intro": [
+        "Au nord-est de Nice, les vallées des Paillons remontent de La Trinité et Drap vers Contes, L'Escarène et Lucéram. Les bourgs du fond de vallée réunissent zones d'activités, commerces et services, tandis que des villages perchés comme Peillon, Peille ou Coaraze dominent des pentes boisées.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient dans toutes ces communes pour le gardiennage, la surveillance de chantiers et la sécurité d'événements."
+      ],
+      "lieux": {
+        "h2": "Vallée des Paillons : zones d'activités et villages",
+        "intro": "Deux visages : des fonds de vallée actifs et des villages perchés plus isolés.",
+        "items": [
+          {
+            "h3": "Les zones d'activités du fond de vallée",
+            "texte": "Entre La Trinité, Drap et Contes, entrepôts, artisans, commerces et sites techniques longent la vallée. Gardiennage, rondes de nuit et contrôle des entrées protègent ces sites souvent fermés le soir et le week-end."
+          },
+          {
+            "h3": "Les villages perchés",
+            "texte": "À Peillon, Peille, Coaraze ou Berre-les-Alpes, maisons anciennes et résidences secondaires appellent des rondes régulières, notamment pendant l'hiver."
+          },
+          {
+            "h3": "La route du sel et la route du Baroque",
+            "texte": "L'Escarène et Lucéram jalonnent l'ancienne route du sel et la route du Baroque niçois : églises, chapelles et fêtes de village reçoivent des visiteurs, en particulier l'été et pendant les fêtes de fin d'année."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile dans la vallée des Paillons",
+        "texte": "Dans les fonds de vallée, les sites d'activité étendus se prêtent aux rondes cynophiles de nuit ; sur les hauteurs, le maître-chien couvre les propriétés boisées où l'éclairage est rare."
+      },
+      "communesTitre": "Les communes de la vallée des Paillons",
+      "communesIntro": "Quatorze communes de notre secteur de Monaco :",
+      "communes": [
+        { "nom": "La Trinité", "texte": "Commune limitrophe de Nice, urbaine, avec ses commerces et ses entreprises le long du Paillon." },
+        { "nom": "Drap", "texte": "Bourg du Paillon entre La Trinité et Cantaron, où se mêlent habitations, commerces et petites zones d'activités." },
+        { "nom": "Cantaron", "texte": "Commune résidentielle du bas de la vallée, entre le Paillon et les collines." },
+        { "nom": "Blausasc", "texte": "Commune étendue entre la vallée et les hauteurs, aux hameaux dispersés." },
+        { "nom": "Peillon", "texte": "Village perché sur un éperon rocheux au-dessus du Paillon." },
+        { "nom": "Peille", "texte": "Village perché au territoire très étendu, de la vallée du Paillon jusqu'aux hauteurs proches de La Turbie." },
+        { "nom": "Contes", "texte": "Bourg structurant de la vallée du Paillon de Contes, avec ses services, ses commerces et ses entreprises." },
+        { "nom": "Châteauneuf-Villevieille", "texte": "Commune des collines, avec les ruines de son ancien village fortifié sur la crête." },
+        { "nom": "Bendejun", "texte": "Petite commune résidentielle des hauteurs, voisine de Châteauneuf-Villevieille." },
+        { "nom": "Berre-les-Alpes", "texte": "Village perché au-dessus de la vallée, aux vues ouvertes jusqu'à la mer." },
+        { "nom": "Coaraze", "texte": "Village classé parmi les Plus Beaux Villages de France, en amont de Contes." },
+        { "nom": "L'Escarène", "texte": "Ancien relais de la route du sel vers le Piémont, au pied du col de Braus." },
+        { "nom": "Touët-de-l'Escarène", "texte": "Petit village de la vallée, voisin de L'Escarène." },
+        { "nom": "Lucéram", "texte": "Village de la route du Baroque et de l'ancienne route du sel, dont dépend Peïra-Cava." }
+      ],
+      "faq": [
+        {
+          "q": "Intervenez-vous dans les zones d'activités de Drap, La Trinité et Contes ?",
+          "r": "Oui : gardiennage, rondes cynophiles de nuit, surveillance de chantier et contrôle des accès pour les entreprises et les sites techniques de la vallée."
+        },
+        {
+          "q": "Pouvez-vous sécuriser une fête de village ?",
+          "r": "Oui : accueil, filtrage, gestion du stationnement, sécurité des abords et, si besoin, agents SSIAP pour un lieu recevant du public."
+        }
+      ],
+      "conclusion": "De La Trinité à Lucéram, nous intervenons dans toute la vallée des Paillons. Contactez MTJ Sécurité Privée pour un devis gratuit.",
+      "voisines": ["/securite-privee-nice", "/securite-privee-collines-nicoises", "/securite-privee-la-turbie"]
+    },
+    {
+      "slug": "/securite-privee-collines-nicoises",
+      "role": "groupe",
+      "secteur": "monaco",
+      "nom": "Collines niçoises",
+      "dans": "sur les collines niçoises",
+      "fil": "Sécurité privée sur les collines niçoises",
+      "departement": "Alpes-Maritimes",
+      "code": "06",
+      "titre": "Sécurité cynophile collines niçoises | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Falicon, Aspremont, Tourrette-Levens, Levens, Colomars, Castagniers et vallée du Var. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée sur les collines niçoises",
+      "zone": ["Saint-André-de-la-Roche", "Falicon", "Aspremont", "Tourrette-Levens", "Colomars", "Castagniers", "Saint-Blaise", "Levens", "Saint-Martin-du-Var"],
+      "intro": [
+        "Au nord et à l'ouest de Nice, les collines et la basse vallée du Var accueillent des communes surtout résidentielles : Saint-André-de-la-Roche, Falicon, Aspremont et Tourrette-Levens au-dessus de la ville, Colomars, Castagniers et Saint-Blaise vers le Var, Levens et Saint-Martin-du-Var plus au nord.",
+        "MTJ Sécurité Privée, dont le siège est à Toulon, y intervient pour les propriétés, les chantiers, les sites d'activité et les événements."
+      ],
+      "lieux": {
+        "h2": "Collines niçoises : villas, lotissements et vallée du Var",
+        "intro": "Un territoire de maisons individuelles, de lotissements et de sites d'activité le long du Var.",
+        "items": [
+          {
+            "h3": "Villas et lotissements",
+            "texte": "Maisons isolées dans la pinède, lotissements en lisière de bois : rondes de nuit, surveillance pendant les vacances et contrôle d'accès des résidences fermées répondent aux besoins les plus courants."
+          },
+          {
+            "h3": "La basse vallée du Var",
+            "texte": "Le long du Var, entre Saint-Martin-du-Var, Castagniers et Colomars, entreprises, entrepôts et chantiers occupent de grandes parcelles qui se surveillent mieux avec une ronde cynophile."
+          },
+          {
+            "h3": "Villages et événements",
+            "texte": "Les villages perchés comme Castagniers, Aspremont ou Levens organisent fêtes et manifestations : accueil, filtrage et sécurité des abords sont à prévoir selon l'affluence."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile sur les collines niçoises",
+        "texte": "Sur ces collines boisées, la nuit tombe vite sur des terrains étendus et peu éclairés. Le binôme maître-chien y assure des rondes efficaces autour des villas, des lotissements et des sites d'activité."
+      },
+      "communesTitre": "Les communes des collines niçoises",
+      "communesIntro": "Neuf communes de notre secteur de Monaco :",
+      "communes": [
+        { "nom": "Saint-André-de-la-Roche", "texte": "Commune limitrophe de Nice, entre ville et collines." },
+        { "nom": "Falicon", "texte": "Village perché au-dessus de Nice, aux quartiers résidentiels étagés sur la colline." },
+        { "nom": "Aspremont", "texte": "Village perché entre Nice et la vallée du Var, entouré de quartiers résidentiels." },
+        { "nom": "Tourrette-Levens", "texte": "Commune résidentielle dominée par son château, sur la route de Levens et de la Vésubie." },
+        { "nom": "Colomars", "texte": "Commune du Pays niçois, entre les collines et la plaine du Var, aux quartiers résidentiels." },
+        { "nom": "Castagniers", "texte": "Village perché au-dessus de la vallée du Var, tourné vers les collines boisées." },
+        { "nom": "Saint-Blaise", "texte": "Petite commune des coteaux de la vallée du Var, aux maisons dispersées." },
+        { "nom": "Levens", "texte": "Gros village perché à l'entrée de la Vésubie, qui offre commerces et services aux communes voisines." },
+        { "nom": "Saint-Martin-du-Var", "texte": "Commune de la basse vallée du Var, avec ses zones d'activités et ses routes vers l'arrière-pays." }
+      ],
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller une villa sur les collines de Nice pendant les vacances ?",
+          "r": "Oui : rondes à heures variables, contrôle des fermetures et ronde cynophile de nuit, avec une main courante de chaque passage."
+        },
+        {
+          "q": "Intervenez-vous sur les chantiers de la vallée du Var ?",
+          "r": "Oui : surveillance de nuit et de week-end, contrôle des accès et rondes avec maître-chien pour protéger le matériel et les engins."
+        }
+      ],
+      "conclusion": "Des hauteurs de Nice à la vallée du Var, nous adaptons la surveillance aux maisons, aux chantiers et aux sites d'activité. Demandez votre devis gratuit.",
+      "voisines": ["/securite-privee-nice", "/securite-privee-carros", "/securite-privee-vallee-des-paillons"]
+    }
+  ]
+}

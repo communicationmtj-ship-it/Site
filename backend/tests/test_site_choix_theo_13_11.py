@@ -840,6 +840,14 @@ def test_chaque_page_publique_a_son_seohead_et_sa_propre_adresse():
         if chemin == "/":
             assert 'path="/"' in app.split("const HomePage")[1].split("};")[0]
             continue
+        # 21/12/2026 (référencement, secteurs Monaco, Cannes, Saint-Tropez) : un seul composant pour toutes les
+        # pages de secteur, qui reçoit SON chemin ; la page de données porte la même adresse.
+        secteur = re.search(r'<Route path="%s" element=\{<SecteurLocalPage slug="%s" />\} />'
+                            % (re.escape(chemin), re.escape(chemin)), app)
+        if secteur:
+            donnees = "".join(_lire(p) for p in sorted((SRC / "data" / "secteurs").glob("secteur-*.json")))
+            assert f'"slug": "{chemin}"' in donnees, chemin
+            continue
         m = re.search(r'<Route path="%s" element=\{<(\w+) />\} />' % re.escape(chemin), app)
         assert m, chemin
         nom = m.group(1)

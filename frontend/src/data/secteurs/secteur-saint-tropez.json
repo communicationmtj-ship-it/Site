@@ -1,0 +1,546 @@
+{
+  "secteur": "saint-tropez",
+  "source": "Communes à 20 km ou moins du centre de Saint-Tropez (calcul du 21/12/2026), plus Fréjus et Saint-Raphaël, voisines du secteur. Faits locaux : Wikipédia (extraits lus le 21/12/2026) ; aucune mission, aucun client, aucun chiffre de MTJ.",
+  "pages": [
+    {
+      "slug": "/securite-privee-saint-tropez",
+      "role": "secteur",
+      "secteur": "saint-tropez",
+      "nom": "Saint-Tropez",
+      "dans": "à Saint-Tropez",
+      "fil": "Sécurité privée à Saint-Tropez et dans le golfe",
+      "departement": "Var",
+      "code": "83",
+      "titre": "Sécurité cynophile à Saint-Tropez (83) | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens, agents de sécurité et SSIAP à Saint-Tropez et dans le golfe : villas, port, Voiles de Saint-Tropez, Pampelonne. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Saint-Tropez",
+      "zone": ["Saint-Tropez", "Gassin", "Ramatuelle", "Grimaud", "Cogolin", "Sainte-Maxime", "La Croix-Valmer", "Cavalaire-sur-Mer", "Roquebrune-sur-Argens"],
+      "intro": [
+        "Ancienne cité corsaire dominée par sa citadelle, qui abrite aujourd'hui un musée d'histoire maritime, Saint-Tropez est devenue une station balnéaire de renommée mondiale à partir des années cinquante. Elle fut aussi la première ville libérée lors du débarquement de Provence. Autour d'elle, le golfe réunit Gassin, Ramatuelle, Grimaud et Port Grimaud, Cogolin, Sainte-Maxime, La Croix-Valmer et Cavalaire-sur-Mer, adossés au massif des Maures.",
+        "MTJ Sécurité Privée a son siège dans le Var, à Toulon. Elle intervient à Saint-Tropez et dans toutes les communes situées à vingt kilomètres ou moins : maîtres-chiens, agents de sécurité, agents SSIAP et équipes pour les événements."
+      ],
+      "lieux": {
+        "h2": "Saint-Tropez et son golfe : ce qu'il faut protéger",
+        "intro": "Une saison intense, des propriétés de grande valeur et des maisons fermées une partie de l'année.",
+        "items": [
+          {
+            "h3": "Villas et domaines du golfe",
+            "texte": "Des collines de Gassin et de Ramatuelle aux caps de La Croix-Valmer, les grandes propriétés demandent une surveillance continue : présence pendant les séjours, rondes régulières, et vigilance renforcée l'hiver, quand beaucoup de maisons sont fermées."
+          },
+          {
+            "h3": "Le port, la vieille ville et les grands rendez-vous",
+            "texte": "La Bravade, chaque mois de mai, et les Voiles de Saint-Tropez, de la fin septembre au début octobre, rythment l'année ; l'été, le port, la place des Lices et les quais voient passer une foule considérable. Hôtels, boutiques, galeries et lieux de réception ont alors besoin d'accueil, de filtrage et de rondes de nuit."
+          },
+          {
+            "h3": "Plages, établissements et soirées privées",
+            "texte": "De la plage de Pampelonne aux criques du golfe, établissements de plage, restaurants et soirées privées demandent contrôle d'accès, gestion du stationnement et sécurité des abords, souvent jusque tard dans la nuit."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Saint-Tropez",
+        "texte": "Sur les terrains étendus et boisés des villas du golfe, autour des vignes et en lisière des Maures, le binôme maître-chien est la réponse la plus adaptée aux rondes de nuit : le chien perçoit une présence dans l'obscurité et sa seule présence décourage les intrusions. Pour une réception ou un événement qui l'exige, un maître-chien diplômé CYNODEX peut assurer la détection d'explosifs."
+      },
+      "communesTitre": "Les communes de notre secteur de Saint-Tropez",
+      "communesIntro": "Toutes les communes situées à vingt kilomètres ou moins du centre de Saint-Tropez, à vol d'oiseau, ont leur page :",
+      "communes": [
+        { "nom": "Sainte-Maxime", "texte": "Plus grande ville du golfe, face à Saint-Tropez, avec son port, ses plages et le golf de Beauvallon tout proche." },
+        { "nom": "Cogolin", "texte": "Cœur du golfe et siège de la communauté de communes, entre commerces, entreprises et marines." },
+        { "nom": "Grimaud et Port Grimaud", "texte": "Village perché autour de son château et cité lacustre bâtie à partir des années soixante." },
+        { "nom": "Ramatuelle", "texte": "Plage de Pampelonne, caps Camarat et Taillat, festival d'été au théâtre de verdure." },
+        { "nom": "La Croix-Valmer", "texte": "Cap Lardier, plages et domaines, entre Ramatuelle et Cavalaire-sur-Mer." },
+        { "nom": "Cavalaire-sur-Mer", "texte": "Station balnéaire, port de plaisance et longue plage au pied des Maures." },
+        { "nom": "Roquebrune-sur-Argens", "texte": "Village, rocher de Roquebrune, quartier de la Bouverie et station des Issambres." },
+        { "nom": "Gassin et l'arrière-pays du golfe", "texte": "Gassin, La Môle, Le Plan-de-la-Tour, La Garde-Freinet et Rayol-Canadel-sur-Mer." },
+        { "nom": "Fréjus et Saint-Raphaël", "texte": "Ville d'art et d'histoire à l'embouchure de l'Argens, et station balnéaire au pied de l'Estérel." }
+      ],
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller une villa du golfe de Saint-Tropez toute l'année ?",
+          "r": "Oui : présence continue pendant vos séjours, rondes à heures variables le reste de l'année, binôme maître-chien la nuit et main courante de chaque passage."
+        },
+        {
+          "q": "Sécurisez-vous des soirées privées pendant l'été ?",
+          "r": "Oui. Pour une villa, un établissement ou un lieu de réception, nous organisons l'accueil, le contrôle des invités, la gestion du stationnement, la sécurité des abords et, si besoin, une équipe cynophile."
+        }
+      ],
+      "conclusion": "Le Var est notre département : de Saint-Tropez à Sainte-Maxime et de Cavalaire-sur-Mer à Roquebrune-sur-Argens, nous adaptons la sécurité à chaque propriété, chaque établissement et chaque événement. Demandez votre devis gratuit à MTJ Sécurité Privée.",
+      "voisines": ["/securite-privee-cannes", "/securite-privee-monaco"],
+      "aValider": [
+        "Références d'événements dans le golfe (Voiles de Saint-Tropez, soirées d'été) : aucune mission passée publiée sans pièce. À VALIDER PAR THÉO si MTJ Sécurité Privée y a travaillé (avec l'accord du client).",
+        "Délai de mobilisation depuis Toulon vers le golfe : aucun délai publié. À VALIDER PAR THÉO."
+      ]
+    },
+    {
+      "slug": "/securite-privee-sainte-maxime",
+      "role": "commune",
+      "secteur": "saint-tropez",
+      "nom": "Sainte-Maxime",
+      "dans": "à Sainte-Maxime",
+      "fil": "Sécurité privée à Sainte-Maxime",
+      "departement": "Var",
+      "code": "83",
+      "titre": "Sécurité cynophile à Sainte-Maxime (83) | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Sainte-Maxime : port, front de mer, résidences, villas des collines et golf. MTJ Sécurité Privée, devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Sainte-Maxime",
+      "intro": [
+        "Plus grande ville du golfe de Saint-Tropez, Sainte-Maxime fait face à Saint-Tropez de l'autre côté de l'eau. Son port, son front de mer et son centre commerçant animent la ville toute l'année, tandis que les collines boisées accueillent villas et résidences, jusqu'au golf de Beauvallon, situé sur la commune voisine de Grimaud.",
+        "MTJ Sécurité Privée, dont le siège est dans le Var, à Toulon, intervient à Sainte-Maxime pour les résidences, les commerces, le port et les événements."
+      ],
+      "lieux": {
+        "h2": "Sainte-Maxime : port, front de mer et collines",
+        "intro": "Une ville vivante toute l'année, très fréquentée l'été.",
+        "items": [
+          {
+            "h3": "Le port et le front de mer",
+            "texte": "Bateaux, navettes vers Saint-Tropez, commerces et terrasses : le port et la promenade concentrent le public. Rondes en soirée, surveillance des pontons et des parkings la nuit limitent vols et dégradations."
+          },
+          {
+            "h3": "Résidences de vacances et copropriétés",
+            "texte": "Les résidences de bord de mer et des collines alternent occupation intense l'été et longues absences l'hiver : contrôle d'accès, rondes à heures variables et surveillance des parkings."
+          },
+          {
+            "h3": "Commerces et événements",
+            "texte": "Le centre-ville, ses marchés et les manifestations de la saison reçoivent un public nombreux : accueil, filtrage et sécurité des abords se prévoient selon l'affluence."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Sainte-Maxime",
+        "texte": "Sur les collines boisées qui dominent la ville, autour des villas et des domaines, la ronde cynophile de nuit dissuade efficacement ; elle convient aussi aux parkings et aux chantiers étendus."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller une résidence de vacances à Sainte-Maxime hors saison ?",
+          "r": "Oui : rondes régulières, contrôle des fermetures, surveillance des parkings et passage d'un binôme maître-chien la nuit."
+        },
+        {
+          "q": "Intervenez-vous aussi dans les communes voisines ?",
+          "r": "Oui : Saint-Tropez, Grimaud, Le Plan-de-la-Tour, Roquebrune-sur-Argens et tout le golfe font partie de notre secteur."
+        }
+      ],
+      "conclusion": "Du port aux collines, Sainte-Maxime demande une sécurité adaptée aux saisons. Demandez votre devis gratuit à MTJ Sécurité Privée.",
+      "voisines": ["/securite-privee-grimaud-port-grimaud", "/securite-privee-roquebrune-sur-argens", "/securite-privee-golfe-de-saint-tropez-arriere-pays"]
+    },
+    {
+      "slug": "/securite-privee-cogolin",
+      "role": "commune",
+      "secteur": "saint-tropez",
+      "nom": "Cogolin",
+      "dans": "à Cogolin",
+      "fil": "Sécurité privée à Cogolin",
+      "departement": "Var",
+      "code": "83",
+      "titre": "Sécurité cynophile à Cogolin (83) | MTJ Sécurité Privée",
+      "description": "Gardiennage, maîtres-chiens et agents de sécurité à Cogolin : zones d'activités, commerces, marines, chantiers du golfe de Saint-Tropez. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Cogolin",
+      "intro": [
+        "Au cœur du golfe de Saint-Tropez, Cogolin accueille le siège de la communauté de communes. Entre le vieux village, les marines au bord de l'eau et les zones d'activités qui servent tout le golfe, la commune concentre commerces, artisans, entrepôts et entreprises du bâtiment.",
+        "MTJ Sécurité Privée, dont le siège est dans le Var, à Toulon, intervient à Cogolin pour les entreprises, les commerces, les chantiers et les résidences."
+      ],
+      "lieux": {
+        "h2": "Cogolin : le centre actif du golfe",
+        "intro": "C'est ici que se trouvent une grande partie des sites d'activité du golfe.",
+        "items": [
+          {
+            "h3": "Zones d'activités et entrepôts",
+            "texte": "Artisans, négoces de matériaux, entrepôts et ateliers nautiques ferment le soir et le week-end : gardiennage, rondes de nuit et contrôle des accès protègent stocks et engins."
+          },
+          {
+            "h3": "Chantiers de construction et de rénovation",
+            "texte": "Les nombreux chantiers de villas du golfe laissent matériel et matériaux sur place ; la surveillance de chantier, avec ou sans chien, évite vols et dégradations."
+          },
+          {
+            "h3": "Commerces, marines et centre-ville",
+            "texte": "Commerces du centre, grandes surfaces et marines au bord de l'eau demandent une présence aux heures sensibles et des rondes de fermeture."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Cogolin",
+        "texte": "Sur les sites d'activité et les chantiers étendus, la ronde cynophile de nuit couvre clôtures, zones de stockage et parkings : le chien détecte une présence cachée et dissuade avant toute tentative."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller un chantier de villa dans le golfe ?",
+          "r": "Oui : surveillance de nuit et de week-end, rondes avec maître-chien, contrôle des accès et main courante de chaque passage."
+        },
+        {
+          "q": "Proposez-vous du gardiennage pour un entrepôt à Cogolin ?",
+          "r": "Oui : agent sur site, rondes intérieures et extérieures, contrôle des entrées et sorties, complétés par un maître-chien la nuit."
+        }
+      ],
+      "conclusion": "Au centre du golfe, Cogolin demande une protection solide des sites d'activité et des chantiers. Contactez MTJ Sécurité Privée pour un devis gratuit.",
+      "voisines": ["/securite-privee-grimaud-port-grimaud", "/securite-privee-la-croix-valmer", "/securite-privee-golfe-de-saint-tropez-arriere-pays"]
+    },
+    {
+      "slug": "/securite-privee-grimaud-port-grimaud",
+      "role": "commune",
+      "secteur": "saint-tropez",
+      "nom": "Grimaud",
+      "dans": "à Grimaud et Port Grimaud",
+      "fil": "Sécurité privée à Grimaud et Port Grimaud",
+      "departement": "Var",
+      "code": "83",
+      "titre": "Sécurité cynophile Grimaud et Port Grimaud | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Grimaud et Port Grimaud : cité lacustre, résidences, village perché, golf de Beauvallon. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Grimaud et Port Grimaud",
+      "zone": ["Grimaud"],
+      "intro": [
+        "Grimaud réunit deux visages : le village perché, ses ruelles et les ruines de son château, qui dominent le golfe, et Port Grimaud, cité lacustre construite à partir des années soixante, où les maisons ont chacune leur amarrage. La commune compte aussi le golf de Beauvallon, à l'ouest de Sainte-Maxime, et de nombreuses villas dans les collines.",
+        "MTJ Sécurité Privée, dont le siège est dans le Var, à Toulon, intervient à Grimaud et à Port Grimaud pour les résidences, les commerces et les événements."
+      ],
+      "lieux": {
+        "h2": "Grimaud et Port Grimaud : canaux, village et collines",
+        "intro": "Des lieux très différents, tous très fréquentés l'été.",
+        "items": [
+          {
+            "h3": "Port Grimaud et ses canaux",
+            "texte": "Maisons au bord de l'eau, bateaux amarrés, places et commerces : la cité lacustre attire un public nombreux en saison et reste calme l'hiver. Rondes, surveillance des accès et présence de nuit protègent résidents et propriétaires absents."
+          },
+          {
+            "h3": "Le village perché",
+            "texte": "Ruelles, restaurants et commerces du vieux village reçoivent les visiteurs ; les fêtes d'été demandent accueil, gestion du stationnement et sécurité des abords."
+          },
+          {
+            "h3": "Villas, domaines et golf",
+            "texte": "Dans les collines et autour du golf de Beauvallon, les grandes propriétés demandent rondes, contrôle d'accès et surveillance pendant les absences."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Grimaud",
+        "texte": "Sur les collines boisées de Grimaud, autour des domaines et des vignes, le binôme maître-chien assure des rondes de nuit efficaces ; à Port Grimaud, il renforce la surveillance des parkings et des abords."
+      },
+      "faq": [
+        {
+          "q": "Surveillez-vous des maisons à Port Grimaud pendant l'hiver ?",
+          "r": "Oui : rondes à heures variables, contrôle des fermetures et des amarrages, et passage d'un binôme maître-chien la nuit, à la demande des propriétaires ou des gestionnaires."
+        },
+        {
+          "q": "Pouvez-vous sécuriser une réception dans un domaine à Grimaud ?",
+          "r": "Oui : accueil des invités, contrôle des accès, gestion du stationnement et ronde de nuit autour du domaine."
+        }
+      ],
+      "conclusion": "Des canaux de Port Grimaud au village perché, nous adaptons la sécurité à chaque lieu. Demandez votre devis gratuit.",
+      "voisines": ["/securite-privee-sainte-maxime", "/securite-privee-cogolin", "/securite-privee-golfe-de-saint-tropez-arriere-pays"]
+    },
+    {
+      "slug": "/securite-privee-ramatuelle",
+      "role": "commune",
+      "secteur": "saint-tropez",
+      "nom": "Ramatuelle",
+      "dans": "à Ramatuelle",
+      "fil": "Sécurité privée à Ramatuelle",
+      "departement": "Var",
+      "code": "83",
+      "titre": "Sécurité cynophile à Ramatuelle (83) | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Ramatuelle : villas, domaines viticoles, plage de Pampelonne, festival d'été. MTJ Sécurité Privée, devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Ramatuelle",
+      "intro": [
+        "Ramatuelle s'étend du village perché, enroulé autour de sa colline, jusqu'à la plage de Pampelonne et aux caps Camarat et Taillat. Le phare du cap Camarat domine la presqu'île ; vignes, domaines et villas occupent les collines. Chaque mois d'août, le festival de Ramatuelle réunit son public au théâtre de verdure.",
+        "MTJ Sécurité Privée, dont le siège est dans le Var, à Toulon, intervient à Ramatuelle pour les propriétés, les établissements de plage et les événements."
+      ],
+      "lieux": {
+        "h2": "Ramatuelle : Pampelonne, domaines et villas",
+        "intro": "Une commune de grands espaces, où la surveillance doit couvrir des terrains étendus.",
+        "items": [
+          {
+            "h3": "La plage de Pampelonne",
+            "texte": "Établissements de plage, restaurants et parkings reçoivent une foule considérable l'été ; soirées privées et fermetures tardives demandent contrôle d'accès, gestion du stationnement et rondes de nuit."
+          },
+          {
+            "h3": "Villas et domaines viticoles",
+            "texte": "Grandes propriétés isolées dans les vignes et les pinèdes : présence pendant les séjours, rondes régulières et surveillance pendant les absences."
+          },
+          {
+            "h3": "Le village et son festival",
+            "texte": "Le village perché et le festival d'été reçoivent du public chaque soir : accueil, filtrage et sécurité des abords pour les organisateurs et les lieux privés voisins."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Ramatuelle",
+        "texte": "Entre vignes, pinèdes et caps, la nuit est très sombre et les terrains très vastes : le binôme maître-chien est la réponse la plus efficace pour surveiller une propriété de Ramatuelle sans la transformer en forteresse."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous sécuriser une soirée privée près de Pampelonne ?",
+          "r": "Oui : accueil et contrôle des invités, gestion des véhicules, sécurité des abords et, si besoin, une équipe cynophile jusqu'à la fin de la soirée."
+        },
+        {
+          "q": "Surveillez-vous des domaines viticoles ?",
+          "r": "Oui : rondes de nuit avec maître-chien, surveillance des chais et du matériel, contrôle des accès pendant les vendanges et les réceptions."
+        }
+      ],
+      "conclusion": "De Pampelonne aux collines, Ramatuelle demande une surveillance de grands espaces. Contactez MTJ Sécurité Privée pour un devis gratuit.",
+      "voisines": ["/securite-privee-la-croix-valmer", "/securite-privee-golfe-de-saint-tropez-arriere-pays", "/securite-privee-saint-tropez"]
+    },
+    {
+      "slug": "/securite-privee-la-croix-valmer",
+      "role": "commune",
+      "secteur": "saint-tropez",
+      "nom": "La Croix-Valmer",
+      "dans": "à La Croix-Valmer",
+      "fil": "Sécurité privée à La Croix-Valmer",
+      "departement": "Var",
+      "code": "83",
+      "titre": "Sécurité cynophile à La Croix-Valmer | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à La Croix-Valmer : villas, domaines, plages et cap Lardier, entre Ramatuelle et Cavalaire. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à La Croix-Valmer",
+      "intro": [
+        "Détachée de Gassin dans l'entre-deux-guerres, La Croix-Valmer s'étend entre Ramatuelle et Cavalaire-sur-Mer, des collines couvertes de vignes et de pinèdes jusqu'aux plages et au cap Lardier, espace naturel protégé du littoral.",
+        "MTJ Sécurité Privée, dont le siège est dans le Var, à Toulon, intervient à La Croix-Valmer pour les villas, les domaines, les résidences et les événements."
+      ],
+      "lieux": {
+        "h2": "La Croix-Valmer : villas, plages et cap Lardier",
+        "intro": "Une commune résidentielle et préservée, très occupée l'été.",
+        "items": [
+          {
+            "h3": "Villas et domaines",
+            "texte": "Maisons isolées dans les pinèdes et domaines viticoles demandent rondes régulières, contrôle des accès et surveillance pendant les longues absences de l'hiver."
+          },
+          {
+            "h3": "Plages et résidences de vacances",
+            "texte": "L'été, les plages et les résidences de vacances accueillent de nombreux estivants : présence dissuasive en soirée et surveillance des parkings."
+          },
+          {
+            "h3": "Le village et ses commerces",
+            "texte": "Le centre du village et ses commerces vivent surtout à la belle saison : rondes de fermeture et présence lors des fêtes."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à La Croix-Valmer",
+        "texte": "Sur des terrains boisés, étendus et peu éclairés, la ronde cynophile de nuit est la protection la plus efficace des villas et des domaines de la commune."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller une villa à La Croix-Valmer pendant l'hiver ?",
+          "r": "Oui : rondes à heures variables, contrôle des fermetures et passage d'un binôme maître-chien la nuit, avec une main courante de chaque visite."
+        },
+        {
+          "q": "Intervenez-vous à Cavalaire-sur-Mer et à Ramatuelle ?",
+          "r": "Oui : tout le golfe de Saint-Tropez et la corniche des Maures font partie de notre secteur."
+        }
+      ],
+      "conclusion": "Entre vignes et mer, La Croix-Valmer mérite une surveillance discrète et régulière. Demandez votre devis gratuit.",
+      "voisines": ["/securite-privee-ramatuelle", "/securite-privee-cavalaire-sur-mer", "/securite-privee-cogolin"]
+    },
+    {
+      "slug": "/securite-privee-cavalaire-sur-mer",
+      "role": "commune",
+      "secteur": "saint-tropez",
+      "nom": "Cavalaire-sur-Mer",
+      "dans": "à Cavalaire-sur-Mer",
+      "fil": "Sécurité privée à Cavalaire-sur-Mer",
+      "departement": "Var",
+      "code": "83",
+      "titre": "Sécurité cynophile à Cavalaire-sur-Mer | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Cavalaire-sur-Mer : port de plaisance, plage, résidences de vacances et villas des Maures. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Cavalaire-sur-Mer",
+      "intro": [
+        "Au fond de sa baie, au pied du massif des Maures, Cavalaire-sur-Mer est une station balnéaire tournée vers son port de plaisance et sa longue plage. Résidences de vacances, villas sur les pentes boisées et commerces du front de mer composent la ville, très peuplée l'été et beaucoup plus calme l'hiver.",
+        "MTJ Sécurité Privée, dont le siège est dans le Var, à Toulon, intervient à Cavalaire-sur-Mer pour les résidences, le port, les commerces et les événements."
+      ],
+      "lieux": {
+        "h2": "Cavalaire-sur-Mer : port, plage et résidences",
+        "intro": "Une ville dont la population change complètement d'une saison à l'autre.",
+        "items": [
+          {
+            "h3": "Le port de plaisance",
+            "texte": "Bateaux, pontons, ateliers et parkings du port restent exposés la nuit et hors saison : rondes et surveillance limitent vols et intrusions."
+          },
+          {
+            "h3": "Résidences de vacances",
+            "texte": "Copropriétés et résidences fermées l'hiver demandent contrôle d'accès en saison et rondes régulières le reste de l'année."
+          },
+          {
+            "h3": "Front de mer et animations d'été",
+            "texte": "Commerces, restaurants et animations du front de mer reçoivent un public nombreux l'été : présence dissuasive en soirée et sécurité des événements."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Cavalaire-sur-Mer",
+        "texte": "Sur les pentes boisées des Maures, autour des villas et des résidences fermées, le binôme maître-chien assure des rondes de nuit dissuasives, particulièrement utiles hors saison."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller une copropriété de vacances hors saison ?",
+          "r": "Oui : rondes à heures variables, contrôle des accès et des parkings, ronde cynophile la nuit et compte rendu au syndic."
+        },
+        {
+          "q": "Intervenez-vous sur la corniche des Maures ?",
+          "r": "Oui : Rayol-Canadel-sur-Mer, La Croix-Valmer et tout le golfe de Saint-Tropez font partie de notre secteur."
+        }
+      ],
+      "conclusion": "Été comme hiver, nous adaptons la surveillance de Cavalaire-sur-Mer à la saison. Contactez MTJ Sécurité Privée pour un devis gratuit.",
+      "voisines": ["/securite-privee-la-croix-valmer", "/securite-privee-golfe-de-saint-tropez-arriere-pays", "/securite-privee-ramatuelle"]
+    },
+    {
+      "slug": "/securite-privee-roquebrune-sur-argens",
+      "role": "commune",
+      "secteur": "saint-tropez",
+      "nom": "Roquebrune-sur-Argens",
+      "dans": "à Roquebrune-sur-Argens",
+      "fil": "Sécurité privée à Roquebrune-sur-Argens",
+      "departement": "Var",
+      "code": "83",
+      "titre": "Sécurité cynophile Roquebrune-sur-Argens | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Roquebrune-sur-Argens : village, la Bouverie, Les Issambres, campings et zones d'activités. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Roquebrune-sur-Argens",
+      "intro": [
+        "Commune étendue de la basse vallée de l'Argens, Roquebrune-sur-Argens réunit le vieux village au pied du rocher de Roquebrune, le quartier de la Bouverie et, au bord de la mer, la station des Issambres, entre Sainte-Maxime et Fréjus.",
+        "MTJ Sécurité Privée, dont le siège est dans le Var, à Toulon, intervient à Roquebrune-sur-Argens pour les résidences, les hébergements touristiques, les entreprises et les événements."
+      ],
+      "lieux": {
+        "h2": "Roquebrune-sur-Argens : du rocher à la mer",
+        "intro": "Trois quartiers éloignés les uns des autres, aux besoins différents.",
+        "items": [
+          {
+            "h3": "Les Issambres et le littoral",
+            "texte": "Villas, résidences et criques du littoral connaissent l'affluence de l'été et les absences de l'hiver : rondes, contrôle d'accès et surveillance des propriétés."
+          },
+          {
+            "h3": "Hébergements touristiques et campings",
+            "texte": "Campings, résidences de tourisme et parcs de loisirs reçoivent un public nombreux en saison : accueil, rondes de nuit, contrôle des entrées et sécurité incendie avec des agents SSIAP."
+          },
+          {
+            "h3": "Le village, la plaine et les zones d'activités",
+            "texte": "Le vieux village, les domaines de la plaine de l'Argens et les zones d'activités demandent gardiennage, rondes et surveillance des chantiers."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Roquebrune-sur-Argens",
+        "texte": "Sur un territoire aussi vaste, entre forêt, plaine agricole et littoral, la ronde cynophile couvre de grandes surfaces la nuit : campings, domaines et sites d'activité sont surveillés plus efficacement avec un chien."
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous assurer la sécurité de nuit d'un camping ?",
+          "r": "Oui : rondes de nuit, contrôle des entrées, présence d'un binôme maître-chien et agents SSIAP selon le classement de l'établissement."
+        },
+        {
+          "q": "Intervenez-vous aux Issambres ?",
+          "r": "Oui : la station des Issambres, la Bouverie et le village font partie de notre secteur, comme Sainte-Maxime et Fréjus."
+        }
+      ],
+      "conclusion": "Du rocher de Roquebrune aux Issambres, nous adaptons la sécurité à chaque quartier. Demandez votre devis gratuit à MTJ Sécurité Privée.",
+      "voisines": ["/securite-privee-sainte-maxime", "/securite-privee-frejus-saint-raphael", "/securite-privee-golfe-de-saint-tropez-arriere-pays"]
+    },
+    {
+      "slug": "/securite-privee-golfe-de-saint-tropez-arriere-pays",
+      "role": "groupe",
+      "secteur": "saint-tropez",
+      "nom": "Arrière-pays du golfe de Saint-Tropez",
+      "dans": "dans l'arrière-pays du golfe de Saint-Tropez",
+      "fil": "Sécurité privée dans l'arrière-pays du golfe",
+      "departement": "Var",
+      "code": "83",
+      "titre": "Sécurité cynophile golfe de Saint-Tropez | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens et agents de sécurité à Gassin, La Môle, Le Plan-de-la-Tour, La Garde-Freinet et Rayol-Canadel-sur-Mer. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée dans l'arrière-pays du golfe de Saint-Tropez",
+      "zone": ["Gassin", "La Môle", "Le Plan-de-la-Tour", "La Garde-Freinet", "Rayol-Canadel-sur-Mer"],
+      "intro": [
+        "Derrière les plages du golfe, le massif des Maures abrite des villages et des domaines plus discrets : Gassin, perché au-dessus de la presqu'île, La Môle et l'aéroport du golfe de Saint-Tropez, Le Plan-de-la-Tour et La Garde-Freinet dans la forêt, et Rayol-Canadel-sur-Mer sur la corniche des Maures.",
+        "MTJ Sécurité Privée, dont le siège est dans le Var, à Toulon, intervient dans ces communes pour les propriétés, les domaines, les chantiers et les événements."
+      ],
+      "lieux": {
+        "h2": "Arrière-pays du golfe : domaines, forêts et villages",
+        "intro": "Des propriétés isolées, souvent en pleine nature.",
+        "items": [
+          {
+            "h3": "Domaines et propriétés isolées",
+            "texte": "Domaines viticoles, mas et villas au milieu des chênes-lièges et des châtaigniers demandent des rondes régulières et une surveillance pendant les absences."
+          },
+          {
+            "h3": "Chantiers en forêt",
+            "texte": "Les chantiers éloignés des villages laissent engins et matériaux sans surveillance la nuit : rondes de nuit et surveillance cynophile évitent vols et dégradations."
+          },
+          {
+            "h3": "Villages et fêtes d'été",
+            "texte": "Les villages des Maures et de la corniche organisent fêtes et marchés l'été : accueil, gestion du stationnement et sécurité des abords."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile dans l'arrière-pays du golfe",
+        "texte": "En pleine forêt des Maures, la nuit est totale et les propriétés étendues : le chien perçoit une présence bien avant l'agent. Le binôme maître-chien est la réponse naturelle pour surveiller ces domaines."
+      },
+      "communesTitre": "Les communes de l'arrière-pays du golfe",
+      "communesIntro": "Cinq communes de notre secteur de Saint-Tropez :",
+      "communes": [
+        { "nom": "Gassin", "texte": "Village perché classé parmi les Plus Beaux Villages de France, au-dessus du golfe, entouré de vignes et de domaines." },
+        { "nom": "La Môle", "texte": "Commune des Maures où se trouve l'aéroport du golfe de Saint-Tropez, aux grands domaines boisés." },
+        { "nom": "Le Plan-de-la-Tour", "texte": "Village de la vallée, au nord de Sainte-Maxime, entouré de forêts et de domaines." },
+        { "nom": "La Garde-Freinet", "texte": "Village des Maures, au cœur des forêts de chênes-lièges et de châtaigniers." },
+        { "nom": "Rayol-Canadel-sur-Mer", "texte": "Commune de la corniche des Maures, formée du Rayol, du Canadel et de Pramousquier, avec le domaine du Rayol." }
+      ],
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller un domaine isolé dans les Maures ?",
+          "r": "Oui : rondes de nuit avec maître-chien, contrôle des accès et surveillance pendant les absences, avec une main courante de chaque passage."
+        },
+        {
+          "q": "Intervenez-vous près de l'aéroport du golfe de Saint-Tropez ?",
+          "r": "Pour les entreprises, les propriétés et les événements privés de La Môle et des environs, oui : accueil, contrôle des accès et rondes. La sûreté de l'aéroport relève de son exploitant."
+        }
+      ],
+      "conclusion": "Dans l'arrière-pays du golfe, nous surveillons des propriétés isolées avec des moyens adaptés à la forêt et à la nuit. Demandez votre devis gratuit.",
+      "voisines": ["/securite-privee-cogolin", "/securite-privee-grimaud-port-grimaud", "/securite-privee-cavalaire-sur-mer"]
+    },
+    {
+      "slug": "/securite-privee-frejus-saint-raphael",
+      "role": "commune",
+      "secteur": "saint-tropez",
+      "nom": "Fréjus et Saint-Raphaël",
+      "dans": "à Fréjus et Saint-Raphaël",
+      "fil": "Sécurité privée à Fréjus et Saint-Raphaël",
+      "departement": "Var",
+      "code": "83",
+      "titre": "Sécurité cynophile Fréjus et Saint-Raphaël | MTJ Sécurité Privée",
+      "description": "Maîtres-chiens, agents de sécurité et SSIAP à Fréjus et Saint-Raphaël : ports, plages, zones d'activités, villas de l'Estérel. Devis gratuit.",
+      "h1": "Sécurité cynophile et sécurité privée à Fréjus et Saint-Raphaël",
+      "zone": ["Fréjus", "Saint-Raphaël"],
+      "intro": [
+        "À l'est du Var, Fréjus et Saint-Raphaël forment une même agglomération entre l'embouchure de l'Argens et le massif volcanique de l'Estérel. Fréjus, ville d'art et d'histoire, conserve un riche patrimoine antique ; Saint-Raphaël, station balnéaire, s'étend jusqu'aux calanques rouges de l'Estérel, d'Agay à Anthéor.",
+        "MTJ Sécurité Privée, dont le siège est dans le Var, à Toulon, intervient à Fréjus et à Saint-Raphaël pour les entreprises, les commerces, les ports, les résidences et les événements."
+      ],
+      "lieux": {
+        "h2": "Fréjus et Saint-Raphaël : ports, plages et activités",
+        "intro": "Une agglomération active toute l'année, très fréquentée l'été.",
+        "items": [
+          {
+            "h3": "Ports et front de mer",
+            "texte": "Ports de plaisance, promenades et plages concentrent bateaux, commerces et public : rondes en soirée, surveillance des pontons et des parkings la nuit."
+          },
+          {
+            "h3": "Zones d'activités et commerces",
+            "texte": "Entre l'Argens et l'autoroute, zones commerciales, entrepôts et entreprises demandent gardiennage, rondes de nuit, contrôle des accès et agents SSIAP pour les établissements recevant du public."
+          },
+          {
+            "h3": "Villas de l'Estérel et hébergements touristiques",
+            "texte": "Villas en lisière du massif, résidences de vacances et campings appellent rondes, surveillance pendant les absences et sécurité de nuit en saison."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile à Fréjus et Saint-Raphaël",
+        "texte": "Sur les zones d'activités étendues de la plaine comme autour des villas en lisière de l'Estérel, la ronde cynophile de nuit couvre de grandes surfaces et dissuade les intrusions avant qu'elles ne commencent."
+      },
+      "faq": [
+        {
+          "q": "Proposez-vous des agents pour un établissement recevant du public à Fréjus ?",
+          "r": "Oui : agents de prévention et de sécurité, agents SSIAP 1, 2 et 3, rondes de fermeture et gardiennage de nuit."
+        },
+        {
+          "q": "Pouvez-vous surveiller une villa à Agay ou à Anthéor ?",
+          "r": "Oui : rondes régulières, présence pendant les séjours et ronde cynophile la nuit, en particulier pendant les absences."
+        }
+      ],
+      "conclusion": "De l'Argens à l'Estérel, Fréjus et Saint-Raphaël demandent une sécurité adaptée à des sites très variés. Contactez MTJ Sécurité Privée pour un devis gratuit.",
+      "voisines": ["/securite-privee-roquebrune-sur-argens", "/securite-privee-esterel-siagne", "/securite-privee-mandelieu-la-napoule"]
+    }
+  ]
+}

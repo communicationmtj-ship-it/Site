@@ -52,11 +52,14 @@ const AvignonPage = lazy(() => import("./pages/seo/AvignonPage"));
 const LyonPage = lazy(() => import("./pages/seo/LyonPage"));
 const GrenoblePage = lazy(() => import("./pages/seo/GrenoblePage"));
 const AnnecyPage = lazy(() => import("./pages/seo/AnnecyPage"));
+// Pages locales des secteurs Monaco, Cannes et Saint-Tropez (lot 1 du référencement, 21/12/2026).
+const SecteurLocalPage = lazy(() => import("./pages/seo/SecteurLocalPage"));
 
 const homeSchema = [
   {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://mtj-securite-privee.fr/#organization",
     "name": "MTJ Sécurité Privée",
     "url": "https://mtj-securite-privee.fr",
     "logo": "https://mtj-securite-privee.fr/images/logo-mtj.png",
@@ -224,6 +227,47 @@ export function AppContenu() {
           <Route path="/securite-privee-lyon" element={<LyonPage />} />
           <Route path="/securite-privee-grenoble" element={<GrenoblePage />} />
           <Route path="/securite-privee-annecy" element={<AnnecyPage />} />
+          {/* SEO - Secteurs Monaco, Cannes, Saint-Tropez (data/secteurs/*.json, pages/seo/secteurLocal.js) */}
+          <Route path="/securite-privee-monaco" element={<SecteurLocalPage slug="/securite-privee-monaco" />} />
+          <Route path="/securite-privee-menton" element={<SecteurLocalPage slug="/securite-privee-menton" />} />
+          <Route path="/securite-privee-roquebrune-cap-martin" element={<SecteurLocalPage slug="/securite-privee-roquebrune-cap-martin" />} />
+          <Route path="/securite-privee-beausoleil" element={<SecteurLocalPage slug="/securite-privee-beausoleil" />} />
+          <Route path="/securite-privee-cap-d-ail" element={<SecteurLocalPage slug="/securite-privee-cap-d-ail" />} />
+          <Route path="/securite-privee-eze" element={<SecteurLocalPage slug="/securite-privee-eze" />} />
+          <Route path="/securite-privee-la-turbie" element={<SecteurLocalPage slug="/securite-privee-la-turbie" />} />
+          <Route path="/securite-privee-beaulieu-sur-mer" element={<SecteurLocalPage slug="/securite-privee-beaulieu-sur-mer" />} />
+          <Route path="/securite-privee-villefranche-sur-mer" element={<SecteurLocalPage slug="/securite-privee-villefranche-sur-mer" />} />
+          <Route path="/securite-privee-saint-jean-cap-ferrat" element={<SecteurLocalPage slug="/securite-privee-saint-jean-cap-ferrat" />} />
+          <Route path="/securite-privee-nice" element={<SecteurLocalPage slug="/securite-privee-nice" />} />
+          <Route path="/securite-privee-carros" element={<SecteurLocalPage slug="/securite-privee-carros" />} />
+          <Route path="/securite-privee-haut-pays-mentonnais" element={<SecteurLocalPage slug="/securite-privee-haut-pays-mentonnais" />} />
+          <Route path="/securite-privee-vallee-des-paillons" element={<SecteurLocalPage slug="/securite-privee-vallee-des-paillons" />} />
+          <Route path="/securite-privee-collines-nicoises" element={<SecteurLocalPage slug="/securite-privee-collines-nicoises" />} />
+          <Route path="/securite-privee-cannes" element={<SecteurLocalPage slug="/securite-privee-cannes" />} />
+          <Route path="/securite-privee-le-cannet" element={<SecteurLocalPage slug="/securite-privee-le-cannet" />} />
+          <Route path="/securite-privee-vallauris-golfe-juan" element={<SecteurLocalPage slug="/securite-privee-vallauris-golfe-juan" />} />
+          <Route path="/securite-privee-mougins" element={<SecteurLocalPage slug="/securite-privee-mougins" />} />
+          <Route path="/securite-privee-mandelieu-la-napoule" element={<SecteurLocalPage slug="/securite-privee-mandelieu-la-napoule" />} />
+          <Route path="/securite-privee-antibes-juan-les-pins" element={<SecteurLocalPage slug="/securite-privee-antibes-juan-les-pins" />} />
+          <Route path="/securite-privee-valbonne-sophia-antipolis" element={<SecteurLocalPage slug="/securite-privee-valbonne-sophia-antipolis" />} />
+          <Route path="/securite-privee-biot" element={<SecteurLocalPage slug="/securite-privee-biot" />} />
+          <Route path="/securite-privee-villeneuve-loubet" element={<SecteurLocalPage slug="/securite-privee-villeneuve-loubet" />} />
+          <Route path="/securite-privee-cagnes-sur-mer" element={<SecteurLocalPage slug="/securite-privee-cagnes-sur-mer" />} />
+          <Route path="/securite-privee-grasse" element={<SecteurLocalPage slug="/securite-privee-grasse" />} />
+          <Route path="/securite-privee-saint-laurent-du-var" element={<SecteurLocalPage slug="/securite-privee-saint-laurent-du-var" />} />
+          <Route path="/securite-privee-esterel-siagne" element={<SecteurLocalPage slug="/securite-privee-esterel-siagne" />} />
+          <Route path="/securite-privee-pays-de-grasse" element={<SecteurLocalPage slug="/securite-privee-pays-de-grasse" />} />
+          <Route path="/securite-privee-pays-de-vence-vallee-du-loup" element={<SecteurLocalPage slug="/securite-privee-pays-de-vence-vallee-du-loup" />} />
+          <Route path="/securite-privee-saint-tropez" element={<SecteurLocalPage slug="/securite-privee-saint-tropez" />} />
+          <Route path="/securite-privee-sainte-maxime" element={<SecteurLocalPage slug="/securite-privee-sainte-maxime" />} />
+          <Route path="/securite-privee-cogolin" element={<SecteurLocalPage slug="/securite-privee-cogolin" />} />
+          <Route path="/securite-privee-grimaud-port-grimaud" element={<SecteurLocalPage slug="/securite-privee-grimaud-port-grimaud" />} />
+          <Route path="/securite-privee-ramatuelle" element={<SecteurLocalPage slug="/securite-privee-ramatuelle" />} />
+          <Route path="/securite-privee-la-croix-valmer" element={<SecteurLocalPage slug="/securite-privee-la-croix-valmer" />} />
+          <Route path="/securite-privee-cavalaire-sur-mer" element={<SecteurLocalPage slug="/securite-privee-cavalaire-sur-mer" />} />
+          <Route path="/securite-privee-roquebrune-sur-argens" element={<SecteurLocalPage slug="/securite-privee-roquebrune-sur-argens" />} />
+          <Route path="/securite-privee-golfe-de-saint-tropez-arriere-pays" element={<SecteurLocalPage slug="/securite-privee-golfe-de-saint-tropez-arriere-pays" />} />
+          <Route path="/securite-privee-frejus-saint-raphael" element={<SecteurLocalPage slug="/securite-privee-frejus-saint-raphael" />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
         </Suspense>
