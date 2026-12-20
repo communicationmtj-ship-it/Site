@@ -87,6 +87,8 @@ const data = {
     { href: '/securite-cynophile-maitre-chien', label: 'Sécurité cynophile et maître-chien' },
     { href: '/securite-evenementielle', label: 'Sécurité événementielle' },
     { href: '/ssiap-securite-incendie', label: 'SSIAP — Sécurité incendie' },
+    { href: '/securite-privee-var', label: 'Sécurité privée dans tout le Var' },
+    { href: '/securite-privee-saint-tropez', label: 'Sécurité cynophile à Saint-Tropez' },
   ]
 };
 
