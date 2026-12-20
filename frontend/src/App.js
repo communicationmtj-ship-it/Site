@@ -268,6 +268,7 @@ export function AppContenu() {
           <Route path="/securite-privee-roquebrune-sur-argens" element={<SecteurLocalPage slug="/securite-privee-roquebrune-sur-argens" />} />
           <Route path="/securite-privee-golfe-de-saint-tropez-arriere-pays" element={<SecteurLocalPage slug="/securite-privee-golfe-de-saint-tropez-arriere-pays" />} />
           <Route path="/securite-privee-frejus-saint-raphael" element={<SecteurLocalPage slug="/securite-privee-frejus-saint-raphael" />} />
+          <Route path="/securite-privee-var" element={<SecteurLocalPage slug="/securite-privee-var" />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
         </Suspense>

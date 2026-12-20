@@ -1,4 +1,4 @@
-// Pages locales des secteurs de Monaco, Cannes et Saint-Tropez (lot 1 du référencement, 21/12/2026).
+// Pages locales des secteurs de Monaco, Cannes et Saint-Tropez, et page du Var (lot 1 du référencement, 21/12/2026).
 // Décision de Théo du 19/12/2026 vers 23:10 (n° 245) : « Je veux que tu mettes le paquet en référencement que
 // ce soit sur Monaco, Cannes, Saint-Tropez et toutes les villes dans un secteur de 20 kilomètres autour de ces
 // villes. » Communes retenues : 20 km ou moins à vol d'oiseau du centre de Monaco, de Cannes ou de Saint-Tropez
@@ -16,9 +16,10 @@
 import monaco from '../../data/secteurs/secteur-monaco.json';
 import cannes from '../../data/secteurs/secteur-cannes.json';
 import saintTropez from '../../data/secteurs/secteur-saint-tropez.json';
+import varDepartement from '../../data/secteurs/secteur-var.json';
 import { companyInfo, cnapsCompanies } from '../../data/mock';
 
-export const PAGES_SECTEURS = [...monaco.pages, ...cannes.pages, ...saintTropez.pages];
+export const PAGES_SECTEURS = [...monaco.pages, ...cannes.pages, ...saintTropez.pages, ...varDepartement.pages];
 
 const PAR_SLUG = Object.fromEntries(PAGES_SECTEURS.map((p) => [p.slug, p]));
 const PAGE_DU_SECTEUR = Object.fromEntries(

@@ -1,0 +1,71 @@
+{
+  "secteur": "var",
+  "source": "Page du département du Var (lot 1 du référencement, 21/12/2026), demandée par Théo le 18/12/2026 : « Quand on tape sécurité 83, […] il faut qu'on sorte partout dans mon secteur ». Faits publics sur le département ; aucune mission, aucun client, aucun chiffre de MTJ.",
+  "pages": [
+    {
+      "slug": "/securite-privee-var",
+      "role": "secteur",
+      "secteur": "var",
+      "nom": "Var",
+      "dans": "dans le Var",
+      "fil": "Sécurité privée dans le Var",
+      "departement": "Var",
+      "code": "83",
+      "titre": "Société de sécurité dans le Var (83) | MTJ Sécurité Privée",
+      "description": "Société de sécurité privée du Var, siège à Toulon : maîtres-chiens, agents de sécurité, SSIAP, sécurité d'événements, de Bandol à Saint-Raphaël.",
+      "h1": "Société de sécurité privée et cynophile dans le Var",
+      "zone": ["Toulon", "La Seyne-sur-Mer", "Hyères", "Six-Fours-les-Plages", "Sanary-sur-Mer", "Bandol", "La Valette-du-Var", "La Garde", "Draguignan", "Brignoles", "Fréjus", "Saint-Raphaël", "Sainte-Maxime", "Saint-Tropez"],
+      "intro": [
+        "Le Var est notre département : MTJ Sécurité Privée a son siège à Toulon, préfecture du Var, au bord de la rade. De là, nos équipes rayonnent sur tout le département, du littoral de Bandol et Sanary-sur-Mer jusqu'à l'Estérel, et de la côte jusqu'aux villes de l'intérieur comme Brignoles et Draguignan.",
+        "Agents de prévention et de sécurité, maîtres-chiens, détection d'explosifs par un maître-chien diplômé CYNODEX, agents SSIAP et équipes pour les événements : toute la gamme de nos métiers est disponible dans le Var."
+      ],
+      "lieux": {
+        "h2": "Le Var : des besoins de sécurité très différents d'une côte à l'autre",
+        "intro": "Un département maritime, touristique et industriel, dont la population change avec les saisons.",
+        "items": [
+          {
+            "h3": "L'aire toulonnaise",
+            "texte": "Autour de la rade de Toulon, de La Seyne-sur-Mer à La Valette-du-Var et La Garde, se concentrent entreprises, zones commerciales, sites industriels et portuaires, établissements recevant du public et chantiers : gardiennage, rondes, contrôle d'accès et sécurité incendie y sont demandés toute l'année."
+          },
+          {
+            "h3": "Le littoral et les îles",
+            "texte": "De Bandol à Hyères et ses îles d'Or, puis du golfe de Saint-Tropez à Saint-Raphaël, ports de plaisance, plages, résidences de vacances et villas vivent au rythme de l'été : contrôle d'accès en saison, surveillance des propriétés fermées l'hiver."
+          },
+          {
+            "h3": "L'intérieur du département",
+            "texte": "Autour de Brignoles, de Draguignan et dans la Provence verte, domaines viticoles, zones d'activités, sites isolés et fêtes de village demandent rondes de nuit, gardiennage et sécurité des événements."
+          }
+        ]
+      },
+      "cyno": {
+        "h2": "Maître-chien et sécurité cynophile dans le Var",
+        "texte": "Notre unité cynophile est basée à Toulon. Dans un département couvert de collines boisées, de vignes et de massifs comme les Maures, beaucoup de sites sont étendus et peu éclairés la nuit : le binôme maître-chien y est la réponse la plus efficace, sur les sites industriels comme autour des villas et des domaines."
+      },
+      "communesTitre": "Nos pages pour les villes du Var",
+      "communesIntro": "Le département est couvert en entier ; plusieurs villes et secteurs ont leur page :",
+      "communes": [
+        { "nom": "Toulon", "texte": "Notre siège : entreprises, commerces, port et établissements recevant du public de l'aire toulonnaise." },
+        { "nom": "Golfe de Saint-Tropez", "texte": "Saint-Tropez, Sainte-Maxime, Cogolin, Grimaud et Port Grimaud, Ramatuelle, La Croix-Valmer, Cavalaire-sur-Mer et l'arrière-pays du golfe." },
+        { "nom": "Fréjus et Saint-Raphaël", "texte": "L'est du Var, entre l'embouchure de l'Argens et le massif de l'Estérel." },
+        { "nom": "Roquebrune-sur-Argens", "texte": "Le village, la Bouverie et la station des Issambres." },
+        { "nom": "Estérel varois et lac de Saint-Cassien", "texte": "Tanneron, Les Adrets-de-l'Estérel et Montauroux, avec la vallée de la Siagne voisine." }
+      ],
+      "faq": [
+        {
+          "q": "Intervenez-vous dans tout le Var ?",
+          "r": "Oui. Notre siège est à Toulon et nous intervenons dans tout le département : aire toulonnaise, littoral de Bandol à Saint-Raphaël, golfe de Saint-Tropez, Hyères, Brignoles, Draguignan et l'arrière-pays."
+        },
+        {
+          "q": "Proposez-vous des maîtres-chiens dans le Var ?",
+          "r": "Oui. Notre unité cynophile est basée à Toulon : patrouilles cynophiles de jour comme de nuit, surveillance de sites et de chantiers, sécurité cynophile des événements et, si besoin, détection d'explosifs par un maître-chien diplômé CYNODEX."
+        }
+      ],
+      "conclusion": "Entreprise varoise, MTJ Sécurité Privée connaît le département, de la rade de Toulon aux villages de l'intérieur. Pour un site, un chantier, une propriété ou un événement dans le Var, demandez votre devis gratuit.",
+      "voisines": ["/securite-privee-saint-tropez", "/securite-privee-frejus-saint-raphael", "/securite-privee-roquebrune-sur-argens", "/securite-privee-sainte-maxime"],
+      "aValider": [
+        "Délai d'intervention dans le Var depuis Toulon : aucun délai publié. À VALIDER PAR THÉO.",
+        "Code postal du siège : 83000 sur la décision du CNAPS du 23/05/2024 et sur le site ; la fiche Google porterait 83200. À VALIDER PAR THÉO."
+      ]
+    }
+  ]
+}

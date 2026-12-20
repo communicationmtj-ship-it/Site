@@ -85,6 +85,7 @@ const PAGES = [
   ["/securite-privee-roquebrune-sur-argens", "0.8", "monthly"],
   ["/securite-privee-golfe-de-saint-tropez-arriere-pays", "0.8", "monthly"],
   ["/securite-privee-frejus-saint-raphael", "0.8", "monthly"],
+  ["/securite-privee-var", "0.9", "monthly"],
 ];
 
 // Chemins qui répondent mais ne sont ni pré-rendus ni au plan du site.

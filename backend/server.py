@@ -258,6 +258,7 @@ async def sitemap():
         {"loc": "/securite-privee-roquebrune-sur-argens", "priority": "0.8", "changefreq": "monthly"},
         {"loc": "/securite-privee-golfe-de-saint-tropez-arriere-pays", "priority": "0.8", "changefreq": "monthly"},
         {"loc": "/securite-privee-frejus-saint-raphael", "priority": "0.8", "changefreq": "monthly"},
+        {"loc": "/securite-privee-var", "priority": "0.9", "changefreq": "monthly"},
     ]
     # 13/11/2026 : la date venait d'un nom inexistant (« lastmod ») et faisait tomber la
     # page en erreur ; la liste suit celle du plan du site public (frontend/scripts/pages-publiques.js,

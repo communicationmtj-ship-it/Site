@@ -18,7 +18,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 FRONT = REPO / "frontend"
 SECTEURS = FRONT / "src" / "data" / "secteurs"
-FICHIERS = ["secteur-monaco.json", "secteur-cannes.json", "secteur-saint-tropez.json"]
+FICHIERS = ["secteur-monaco.json", "secteur-cannes.json", "secteur-saint-tropez.json", "secteur-var.json"]
 
 
 def _pages():
@@ -45,11 +45,11 @@ def _tout_affiche(p) -> str:
     return " ".join(_textes(p) + [p["titre"], p["description"], p["h1"], p["fil"]])
 
 
-def test_quarante_pages_et_trois_secteurs():
+def test_quarante_et_une_pages_et_quatre_secteurs():
     pages = _pages()
-    assert len(pages) == 40
+    assert len(pages) == 41
     assert sorted(p["slug"] for p in pages if p["role"] == "secteur") == [
-        "/securite-privee-cannes", "/securite-privee-monaco", "/securite-privee-saint-tropez"]
+        "/securite-privee-cannes", "/securite-privee-monaco", "/securite-privee-saint-tropez", "/securite-privee-var"]
     assert len({p["slug"] for p in pages}) == len(pages)
 
 

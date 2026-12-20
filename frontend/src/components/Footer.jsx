@@ -126,6 +126,7 @@ const Footer = () => {
               <li><Link to="/securite-privee-monaco" className="text-gray-400 hover:text-amber-400 transition-colors">Autour de Monaco</Link></li>
               <li><Link to="/securite-privee-cannes" className="text-gray-400 hover:text-amber-400 transition-colors">Cannes (06)</Link></li>
               <li><Link to="/securite-privee-saint-tropez" className="text-gray-400 hover:text-amber-400 transition-colors">Saint-Tropez (83)</Link></li>
+              <li><Link to="/securite-privee-var" className="text-gray-400 hover:text-amber-400 transition-colors">Tout le Var (83)</Link></li>
               {VILLES_AJOUTEES.map((ville) => (
                 <li key={ville.slug}><Link to={ville.slug} className="text-gray-400 hover:text-amber-400 transition-colors">{ville.libelle}</Link></li>
               ))}
