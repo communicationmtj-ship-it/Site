@@ -1,0 +1,302 @@
+{
+  "region": {
+    "slug": "/securite-privee-region-bretagne",
+    "nom": "Bretagne",
+    "dans": "en Bretagne",
+    "description": "Sécurité privée en Bretagne : maîtres-chiens, agents, SSIAP et sécurité des festivals à Rennes, Brest, Lorient, Vannes, Saint-Malo et Quimper.",
+    "intro": [
+      "La Bretagne vit de la mer et de la terre : ports de pêche et de commerce, arsenaux de Brest et de Lorient, chantiers navals, et une agriculture puissante, avec les élevages, les abattoirs et les usines agroalimentaires du centre. Rennes porte le numérique, l'automobile et les universités ; Saint-Malo, Vannes et le golfe du Morbihan accueillent les visiteurs ; les grands festivals de musique et de culture celte rassemblent des foules chaque été.",
+      "Nos équipes y interviennent en grand déplacement depuis Toulon. MTJ Sécurité Privée a déjà travaillé en Ille-et-Vilaine. Les grands festivals bretons demandent des équipes nombreuses, de l'accueil du public à la garde des campings la nuit."
+    ],
+    "sites": [
+      [
+        "Festivals et grands rassemblements",
+        "Scènes, campings, parkings et matériel : accueil, filtrage, garde de nuit."
+      ],
+      [
+        "Agroalimentaire et élevage",
+        "Abattoirs, laiteries, entrepôts frigorifiques : rondes cynophiles et contrôle des accès."
+      ],
+      [
+        "Ports et chantiers navals",
+        "Quais, ateliers et zones portuaires, en dehors des zones classées : rondes de nuit."
+      ]
+    ],
+    "metiers": {
+      "evenementiel": "Festivals de musique, fêtes maritimes et grands rassemblements.",
+      "cyno": "Rondes de nuit sur les sites agroalimentaires et portuaires.",
+      "industrie": "Usines agroalimentaires, automobile et numérique.",
+      "residence": "Villas et résidences secondaires du littoral."
+    },
+    "faq": [
+      [
+        "Intervenez-vous dans toute la Bretagne ?",
+        "Oui, en grand déplacement, de Rennes à Brest, transport et hébergement organisés par nos soins."
+      ],
+      [
+        "Pouvez-vous sécuriser un grand festival breton ?",
+        "Oui : accueil, palpation, filtrage, contrôle des campings et garde du matériel la nuit, en lien avec l'organisation."
+      ]
+    ],
+    "liens": [
+      [
+        "/maitre-chien-rennes",
+        "Maître-chien à Rennes"
+      ],
+      [
+        "/maitre-chien-brest",
+        "Maître-chien à Brest"
+      ],
+      [
+        "/maitre-chien-nantes",
+        "Maître-chien à Nantes"
+      ]
+    ]
+  },
+  "departements": [
+    {
+      "slug": "/securite-privee-departement-cotes-d-armor",
+      "nom": "Côtes-d'Armor",
+      "code": "22",
+      "dans": "dans les Côtes-d'Armor",
+      "description": "Sécurité privée dans les Côtes-d'Armor : Saint-Brieuc, Lannion, Dinan, Paimpol, côte de granit rose. Maîtres-chiens, agents et festivals.",
+      "intro": [
+        "Les Côtes-d'Armor vont de la côte de granit rose, autour de Perros-Guirec et de Ploumanac'h, à la côte d'Émeraude et au cap Fréhel. Saint-Brieuc, sa préfecture, vit de l'agroalimentaire et du commerce ; Lannion des télécommunications et de l'optique ; Dinan et Paimpol du tourisme, du port et de la pêche à la coquille Saint-Jacques.",
+        "L'été, les grands festivals de musique et les fêtes maritimes attirent des foules ; le reste de l'année, ce sont les usines, les élevages et les maisons de bord de mer qu'il faut protéger. Les résidences secondaires de la côte restent souvent fermées de l'automne au printemps."
+      ],
+      "sites": [
+        [
+          "Festivals d'été",
+          "Scènes, campings et parkings : accueil, filtrage et garde de nuit."
+        ],
+        [
+          "Usines et élevages",
+          "Agroalimentaire, aliments pour animaux, entrepôts : rondes cynophiles."
+        ],
+        [
+          "Maisons de la côte",
+          "Villas et résidences fermées hors saison : rondes discrètes."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Festivals de musique et fêtes maritimes.",
+        "cyno": "Rondes de nuit autour des usines et des entrepôts.",
+        "residence": "Villas de la côte de granit rose et de la côte d'Émeraude."
+      },
+      "villes": [
+        "Saint-Brieuc",
+        "Lannion",
+        "Dinan",
+        "Paimpol",
+        "Perros-Guirec",
+        "Lamballe"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller une maison de bord de mer l'hiver ?",
+          "Oui : rondes de nuit à la fréquence convenue avec vous, et compte rendu après chaque passage."
+        ],
+        [
+          "Venez-vous jusque dans les Côtes-d'Armor ?",
+          "Oui, en grand déplacement, comme pour nos missions de Rennes et de Brest."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-rennes",
+          "Maître-chien à Rennes"
+        ],
+        [
+          "/maitre-chien-brest",
+          "Maître-chien à Brest"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-finistere",
+      "nom": "Finistère",
+      "code": "29",
+      "dans": "dans le Finistère",
+      "description": "Sécurité privée dans le Finistère : Brest, Quimper, Morlaix, Concarneau, festivals d'été et ports. Maîtres-chiens, agents et événementiel.",
+      "intro": [
+        "Au bout de la Bretagne, le Finistère vit de la mer : le port et l'arsenal de Brest, les ports de pêche de Concarneau, du Guilvinec et de Douarnenez, les fêtes maritimes de Brest, la presqu'île de Crozon et les îles d'Ouessant et de Molène. Quimper et son festival de Cornouaille, Morlaix et Landerneau, et les grands festivals de musique de Carhaix et de Landivisiau font vivre le département l'été.",
+        "Grands rassemblements, ports et usines agroalimentaires : les besoins de sécurité y changent avec les saisons. Les fêtes maritimes de Brest attirent des centaines de bateaux et un public immense. Hors saison, les phares, les enclos paroissiaux et les maisons de pêcheurs retrouvent leur calme, mais les résidences secondaires de la côte restent à surveiller."
+      ],
+      "sites": [
+        [
+          "Festivals et fêtes maritimes",
+          "Quais, scènes, campings et parkings : accueil, filtrage, garde de nuit."
+        ],
+        [
+          "Ports de pêche et criées",
+          "Quais, chambres froides et ateliers : rondes de nuit."
+        ],
+        [
+          "Industrie agroalimentaire",
+          "Conserveries, laiteries, abattoirs : rondes cynophiles et contrôle des accès."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Festivals de musique et fêtes maritimes.",
+        "cynodex": "Contrôle des espaces avant les grands rassemblements.",
+        "cyno": "Rondes autour des criées et des usines.",
+        "industrie": "Conserveries et sites agroalimentaires."
+      },
+      "villes": [
+        "Brest",
+        "Quimper",
+        "Morlaix",
+        "Concarneau",
+        "Landerneau",
+        "Douarnenez",
+        "Carhaix-Plouguer"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous sécuriser des fêtes maritimes à Brest ?",
+          "Oui : accueil, contrôle des accès, gestion des flux sur les quais et garde du matériel la nuit."
+        ],
+        [
+          "Venez-vous jusque dans le Finistère ?",
+          "Oui, en grand déplacement, transport et hébergement organisés par nos soins."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-brest",
+          "Maître-chien à Brest"
+        ],
+        [
+          "/maitre-chien-rennes",
+          "Maître-chien à Rennes"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-ille-et-vilaine",
+      "nom": "Ille-et-Vilaine",
+      "code": "35",
+      "dans": "en Ille-et-Vilaine",
+      "description": "Sécurité privée en Ille-et-Vilaine : Rennes, Saint-Malo, Vitré, Fougères, Argentré-du-Plessis. Maîtres-chiens, agents, SSIAP et événementiel.",
+      "intro": [
+        "Autour de Rennes, capitale bretonne, ville d'universités, du numérique, de l'automobile et de grands festivals de musique, l'Ille-et-Vilaine s'étend jusqu'à Saint-Malo et sa cité corsaire, Cancale et ses huîtres, et le pays de Vitré et de Fougères, tourné vers l'agroalimentaire, la logistique et l'industrie.",
+        "MTJ Sécurité Privée a déjà travaillé dans le département, à Argentré-du-Plessis, dans le pays de Vitré. Les zones d'activités le long des routes vers Paris et vers Nantes accueillent de nombreux entrepôts. Saint-Malo, ses courses au large et ses festivals attirent des foules chaque année."
+      ],
+      "sites": [
+        [
+          "Zones d'activités du pays de Vitré",
+          "Entrepôts, usines agroalimentaires et transporteurs : rondes cynophiles de nuit."
+        ],
+        [
+          "Rennes et ses grands rendez-vous",
+          "Festivals, concerts, matchs et salons : accueil, filtrage, sécurité incendie."
+        ],
+        [
+          "Saint-Malo et la côte",
+          "Courses au large, festivals, villas et résidences : accueil, rondes et surveillance hors saison."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes de nuit sur les zones d'activités de l'est du département.",
+        "evenementiel": "Festivals, matchs et départs de course.",
+        "ssiap": "Sécurité incendie des salles, des universités et des hôtels.",
+        "industrie": "Usines agroalimentaires et automobile."
+      },
+      "villes": [
+        "Rennes",
+        "Saint-Malo",
+        "Vitré",
+        "Fougères",
+        "Cancale",
+        "Argentré-du-Plessis"
+      ],
+      "deja": [
+        "Argentré-du-Plessis"
+      ],
+      "faq": [
+        [
+          "Avez-vous déjà travaillé en Ille-et-Vilaine ?",
+          "Oui : MTJ Sécurité Privée y a déjà travaillé, à Argentré-du-Plessis."
+        ],
+        [
+          "Pouvez-vous sécuriser un festival à Rennes ?",
+          "Oui : accueil, palpation, filtrage, contrôle des abords et garde du matériel, en lien avec l'organisation."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-rennes",
+          "Maître-chien à Rennes"
+        ],
+        [
+          "/maitre-chien-le-mans",
+          "Maître-chien au Mans"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-morbihan",
+      "nom": "Morbihan",
+      "code": "56",
+      "dans": "dans le Morbihan",
+      "description": "Sécurité privée dans le Morbihan : Vannes, Lorient, Carnac, golfe du Morbihan, Quiberon. Maîtres-chiens, agents, villas et festivals.",
+      "intro": [
+        "Le Morbihan entoure son golfe et ses îles, de Vannes à Arradon et à l'île aux Moines. Lorient, son port de pêche, sa base de sous-marins devenue pôle de course au large et son grand festival interceltique, Carnac et ses alignements, la presqu'île de Quiberon et Belle-Île attirent visiteurs et propriétaires de résidences secondaires.",
+        "Grand festival, villas du golfe et chantiers nautiques : la sécurité y suit le rythme des saisons et des marées. Les entreprises agroalimentaires de Pontivy et du centre du département travaillent toute l'année. La forêt de Brocéliande voisine et les landes de Lanvaux complètent ce territoire."
+      ],
+      "sites": [
+        [
+          "Festival interceltique et grands rassemblements",
+          "Scènes, quais, campings et parkings : accueil, filtrage et garde de nuit."
+        ],
+        [
+          "Villas du golfe et des îles",
+          "Propriétés fermées hors saison : rondes discrètes et surveillance pendant les absences."
+        ],
+        [
+          "Chantiers nautiques",
+          "Bateaux, ateliers et matériel : rondes de nuit."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Festival interceltique et fêtes d'été.",
+        "residence": "Villas du golfe du Morbihan et de la presqu'île.",
+        "cyno": "Rondes autour des chantiers nautiques et des usines.",
+        "chantier": "Garde des chantiers de construction du littoral."
+      },
+      "villes": [
+        "Vannes",
+        "Lorient",
+        "Lanester",
+        "Pontivy",
+        "Carnac",
+        "Quiberon",
+        "Auray"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller une villa du golfe l'hiver ?",
+          "Oui : rondes de nuit à la fréquence convenue avec vous."
+        ],
+        [
+          "Pouvez-vous sécuriser un grand festival à Lorient ?",
+          "Oui : accueil, filtrage, gestion des flux et garde du matériel, en lien avec l'organisation."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-rennes",
+          "Maître-chien à Rennes"
+        ],
+        [
+          "/maitre-chien-brest",
+          "Maître-chien à Brest"
+        ],
+        [
+          "/maitre-chien-nantes",
+          "Maître-chien à Nantes"
+        ]
+      ]
+    }
+  ]
+}

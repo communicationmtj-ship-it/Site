@@ -1,0 +1,428 @@
+{
+  "region": {
+    "slug": "/securite-privee-region-pays-de-la-loire",
+    "nom": "Pays de la Loire",
+    "dans": "dans les Pays de la Loire",
+    "description": "Sécurité privée dans les Pays de la Loire : maîtres-chiens, agents, SSIAP et événementiel à Nantes, Angers, Le Mans, Saint-Nazaire et en Vendée.",
+    "intro": [
+      "Les Pays de la Loire suivent le fleuve jusqu'à l'Atlantique : Nantes, sa métropole et ses grands événements culturels, Saint-Nazaire et ses chantiers navals, Angers et son végétal, Le Mans et son circuit automobile, la Vendée et ses parcs de loisirs, ses plages et ses entreprises familiales. La région compte parmi les plus industrielles de France, avec l'aéronautique, la construction navale et l'agroalimentaire.",
+      "Nos équipes y interviennent en grand déplacement depuis Toulon, avec leur équipement et, pour les maîtres-chiens, leur chien ; transport et hébergement sont organisés par nos soins."
+    ],
+    "sites": [
+      [
+        "Chantiers navals et estuaire",
+        "Bases vie, engins, matériaux et zones portuaires : rondes de nuit, selon les règles d'accès des sites."
+      ],
+      [
+        "Courses, festivals et parcs de loisirs",
+        "Grandes courses du circuit du Mans, festivals nantais, parcs vendéens : accueil, filtrage, contrôle des abords."
+      ],
+      [
+        "Industrie et agroalimentaire",
+        "Ateliers, abattoirs, entrepôts frigorifiques : rondes cynophiles autour des bâtiments."
+      ]
+    ],
+    "metiers": {
+      "evenementiel": "Courses automobiles, festivals et grands rassemblements.",
+      "cyno": "Rondes de nuit sur les sites industriels et logistiques.",
+      "chantier": "Garde des chantiers de l'estuaire et des grands projets urbains.",
+      "ssiap": "Sécurité incendie des salles, des hôtels et des centres commerciaux."
+    },
+    "faq": [
+      [
+        "Intervenez-vous dans toute la région ?",
+        "Oui : nos équipes partent en grand déplacement vers chaque département, de Nantes au Mans et à la Vendée."
+      ],
+      [
+        "Pouvez-vous sécuriser une grande course automobile ?",
+        "Oui : accueil, contrôle des accès, des parkings et des zones techniques, garde du matériel la nuit, en lien avec l'organisateur."
+      ]
+    ],
+    "liens": [
+      [
+        "/maitre-chien-nantes",
+        "Maître-chien à Nantes"
+      ],
+      [
+        "/maitre-chien-angers",
+        "Maître-chien à Angers"
+      ],
+      [
+        "/maitre-chien-le-mans",
+        "Maître-chien au Mans"
+      ]
+    ]
+  },
+  "departements": [
+    {
+      "slug": "/securite-privee-departement-loire-atlantique",
+      "nom": "Loire-Atlantique",
+      "code": "44",
+      "dans": "en Loire-Atlantique",
+      "description": "Sécurité privée en Loire-Atlantique : estuaire de la Loire, Saint-Nazaire, La Baule, Ancenis, pays de Retz. Maîtres-chiens, agents, chantiers.",
+      "intro": [
+        "Autour de Nantes, la Loire-Atlantique suit l'estuaire jusqu'à Saint-Nazaire, ses chantiers de paquebots, son port et ses usines aéronautiques, puis la côte, de La Baule au Croisic et au pays de Retz. Le port de Donges et ses installations pétrolières, les marais salants de Guérande et le vignoble du muscadet complètent le département.",
+        "Une côte très fréquentée l'été, un estuaire très industriel et des campagnes agricoles : les besoins y sont nombreux. Les villas de la presqu'île guérandaise restent souvent fermées l'hiver. Les grands chantiers navals font venir de très nombreux ouvriers et sous-traitants."
+      ],
+      "sites": [
+        [
+          "Estuaire et Saint-Nazaire",
+          "Chantiers, ateliers, zones portuaires, en dehors des zones classées : rondes de nuit et contrôle des accès."
+        ],
+        [
+          "Côte de La Baule et du Croisic",
+          "Villas, résidences, hôtels et ports : surveillance l'été et pendant la fermeture."
+        ],
+        [
+          "Vignoble et zones d'activités",
+          "Caves, matériel et entrepôts autour d'Ancenis et de Clisson : rondes cynophiles."
+        ]
+      ],
+      "metiers": {
+        "chantier": "Garde des chantiers navals et des bases vie.",
+        "residence": "Villas de la presqu'île guérandaise.",
+        "cyno": "Rondes de nuit sur les zones d'activités de l'estuaire.",
+        "evenementiel": "Festivals d'été de la côte et du vignoble."
+      },
+      "villes": [
+        "Nantes",
+        "Saint-Nazaire",
+        "La Baule-Escoublac",
+        "Guérande",
+        "Ancenis",
+        "Clisson",
+        "Pornic"
+      ],
+      "deja": [
+        "Nantes"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller une villa de La Baule hors saison ?",
+          "Oui : rondes discrètes la nuit, à la fréquence convenue avec vous."
+        ],
+        [
+          "Intervenez-vous sur les chantiers de Saint-Nazaire ?",
+          "Oui, aux abords et sur les bases vie, selon les règles d'accès des sites."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-nantes",
+          "Maître-chien à Nantes"
+        ],
+        [
+          "/maitre-chien-rennes",
+          "Maître-chien à Rennes"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-maine-et-loire",
+      "nom": "Maine-et-Loire",
+      "code": "49",
+      "dans": "en Maine-et-Loire",
+      "description": "Sécurité privée en Maine-et-Loire : Angers, Cholet, Saumur et ses caves, vignobles de Loire, végétal. Maîtres-chiens, agents et événementiel.",
+      "intro": [
+        "Le Maine-et-Loire est le pays du végétal : pépinières, horticulture et semences autour d'Angers, qui accueille aussi électronique, universités et grands festivals. Saumur, son château, ses caves troglodytiques et l'École nationale d'équitation, les vignobles de l'Anjou et du Saumurois, et Cholet, avec son industrie du textile, de la chaussure et de l'agroalimentaire, complètent le département.",
+        "Caves, serres, entrepôts et lieux de spectacle : les sites sont variés, souvent étendus, et nombreux à rester vides la nuit. Les vendanges et les grands salons du végétal demandent des renforts ponctuels."
+      ],
+      "sites": [
+        [
+          "Caves et domaines viticoles",
+          "Stocks de vins et de crémants, galeries et chais : rondes de nuit et contrôle des fermetures."
+        ],
+        [
+          "Serres et pépinières",
+          "Plants, matériel d'irrigation et engins : rondes cynophiles sur de grandes surfaces."
+        ],
+        [
+          "Festivals et salons",
+          "Concerts, salons du végétal et carrousels équestres : accueil et filtrage."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes de nuit autour des serres et des caves.",
+        "evenementiel": "Festivals, salons et spectacles équestres.",
+        "industrie": "Sites de l'électronique et de l'agroalimentaire."
+      },
+      "villes": [
+        "Angers",
+        "Cholet",
+        "Saumur",
+        "Trélazé",
+        "Avrillé",
+        "Segré"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller des serres la nuit ?",
+          "Oui : rondes cynophiles le long des serres et des clôtures, là où un agent seul ne voit pas tout."
+        ],
+        [
+          "Venez-vous jusqu'à Angers ?",
+          "Oui, en grand déplacement depuis Toulon, transport et hébergement organisés par nos soins."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-angers",
+          "Maître-chien à Angers"
+        ],
+        [
+          "/maitre-chien-nantes",
+          "Maître-chien à Nantes"
+        ],
+        [
+          "/maitre-chien-tours",
+          "Maître-chien à Tours"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-mayenne",
+      "nom": "Mayenne",
+      "code": "53",
+      "dans": "en Mayenne",
+      "description": "Sécurité privée en Mayenne : maîtres-chiens et agents pour Laval, Château-Gontier, Mayenne et les sites agroalimentaires du bocage.",
+      "intro": [
+        "La Mayenne est un département de bocage et d'élevage, où l'agroalimentaire, le lait, la viande et les aliments pour animaux, tient une grande place. Laval, sa préfecture, accueille une technopole spécialisée dans la réalité virtuelle et un salon international de ces technologies ; Château-Gontier et Mayenne vivent de l'industrie et des services.",
+        "Laiteries, abattoirs, entrepôts frigorifiques et exploitations : des sites qui tournent jour et nuit ou qui restent seuls le week-end. La rivière Mayenne, ses écluses et ses chemins de halage attirent les promeneurs l'été. Les foires, les fêtes de village et les festivals de musique, comme celui des Trois Éléphants à Laval, rythment la belle saison."
+      ],
+      "sites": [
+        [
+          "Sites agroalimentaires",
+          "Laiteries, abattoirs et entrepôts frigorifiques : rondes de nuit et contrôle des accès."
+        ],
+        [
+          "Exploitations du bocage",
+          "Matériel, carburant et bâtiments agricoles : rondes cynophiles."
+        ],
+        [
+          "Salons et événements de Laval",
+          "Salons, concerts et festivals : accueil et filtrage."
+        ]
+      ],
+      "metiers": {
+        "industrie": "Sites agroalimentaires et entrepôts frigorifiques.",
+        "cyno": "Rondes autour des exploitations et des entrepôts isolés.",
+        "evenementiel": "Salons et festivals lavallois."
+      },
+      "villes": [
+        "Laval",
+        "Château-Gontier-sur-Mayenne",
+        "Mayenne",
+        "Évron",
+        "Ernée",
+        "Craon"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller un site agroalimentaire le week-end ?",
+          "Oui : rondes de nuit et de week-end, contrôle des portes et des quais."
+        ],
+        [
+          "Venez-vous jusqu'en Mayenne ?",
+          "Oui, en grand déplacement, comme pour nos missions du Mans et de Rennes."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-le-mans",
+          "Maître-chien au Mans"
+        ],
+        [
+          "/maitre-chien-rennes",
+          "Maître-chien à Rennes"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-sarthe",
+      "nom": "Sarthe",
+      "code": "72",
+      "dans": "dans la Sarthe",
+      "description": "Sécurité privée dans la Sarthe : Le Mans, son circuit et ses grandes courses, La Flèche, Sablé. Maîtres-chiens, agents et sécurité événementielle.",
+      "intro": [
+        "La Sarthe vit autour du Mans, de son circuit automobile et de ses grandes courses d'endurance, qui rassemblent chaque année un public venu du monde entier. La ville accueille aussi assurances, industrie automobile et agroalimentaire ; La Flèche et son zoo, Sablé-sur-Sarthe et ses biscuits, et les forêts de Bercé et de Sillé complètent le département.",
+        "MTJ Sécurité Privée a déjà travaillé au Mans. Les grandes courses demandent des dispositifs importants, de l'accueil du public à la garde des paddocks la nuit. Le reste de l'année, ce sont les sites industriels et les entrepôts qui demandent une présence régulière. Les festivals de musique, les fêtes médiévales et le marché de Noël complètent un calendrier déjà bien rempli."
+      ],
+      "sites": [
+        [
+          "Circuit et grandes courses",
+          "Paddocks, tribunes, campings et parkings : accueil, filtrage, contrôle des accès et garde de nuit."
+        ],
+        [
+          "Industrie automobile et agroalimentaire",
+          "Ateliers, entrepôts et parkings : rondes cynophiles."
+        ],
+        [
+          "Parc zoologique et sites de loisirs",
+          "Accueil des visiteurs et surveillance de nuit."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Grandes courses automobiles et motos, concerts et salons.",
+        "cyno": "Rondes de nuit autour des paddocks, des campings et des entrepôts.",
+        "industrie": "Sites de l'automobile et de l'agroalimentaire."
+      },
+      "villes": [
+        "Le Mans",
+        "La Flèche",
+        "Sablé-sur-Sarthe",
+        "Allonnes",
+        "Coulaines",
+        "Mamers"
+      ],
+      "deja": [
+        "Le Mans"
+      ],
+      "faq": [
+        [
+          "Avez-vous déjà travaillé au Mans ?",
+          "Oui : MTJ Sécurité Privée y a déjà travaillé, et ses équipes connaissent bien les grands rendez-vous du circuit."
+        ],
+        [
+          "Pouvez-vous garder un paddock la nuit ?",
+          "Oui : rondes cynophiles et contrôle des accès, de la fermeture au lendemain matin."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-le-mans",
+          "Maître-chien au Mans"
+        ],
+        [
+          "/maitre-chien-tours",
+          "Maître-chien à Tours"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-vendee",
+      "nom": "Vendée",
+      "code": "85",
+      "dans": "en Vendée",
+      "description": "Sécurité privée en Vendée : Puy du Fou, Les Sables-d'Olonne, La Roche-sur-Yon, îles et côte de lumière. Maîtres-chiens, agents, événementiel.",
+      "intro": [
+        "La Vendée est un département d'entrepreneurs : construction de bateaux de plaisance, de mobil-homes, agroalimentaire et mécanique se répartissent dans le bocage. La côte, des Sables-d'Olonne, port de départ d'une célèbre course à la voile autour du monde, à Saint-Jean-de-Monts et aux îles de Noirmoutier et d'Yeu, accueille des foules l'été, et le Puy du Fou attire des visiteurs de toute l'Europe.",
+        "Grands rassemblements, campings, entreprises de campagne : la sécurité doit suivre le rythme des saisons."
+      ],
+      "sites": [
+        [
+          "Grands rassemblements et départs de course",
+          "Villages de course, pontons, parkings : accueil, filtrage et garde de nuit."
+        ],
+        [
+          "Côte et campings",
+          "Résidences, campings, ports et plages : surveillance l'été et pendant la fermeture."
+        ],
+        [
+          "Entreprises du bocage",
+          "Ateliers nautiques, usines de mobil-homes, entrepôts : rondes cynophiles."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Départs de course, fêtes et grands spectacles.",
+        "cyno": "Rondes de nuit autour des ateliers et des campings fermés.",
+        "residence": "Villas et résidences du littoral et des îles.",
+        "industrie": "Ateliers nautiques et sites agroalimentaires."
+      },
+      "villes": [
+        "La Roche-sur-Yon",
+        "Les Sables-d'Olonne",
+        "Challans",
+        "Les Herbiers",
+        "Fontenay-le-Comte",
+        "Saint-Jean-de-Monts"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous sécuriser un village de course aux Sables-d'Olonne ?",
+          "Oui : accueil, contrôle des accès, gestion des flux et garde du matériel la nuit."
+        ],
+        [
+          "Pouvez-vous surveiller un camping fermé l'hiver ?",
+          "Oui : rondes de nuit autour des mobil-homes et des bâtiments, jusqu'à la réouverture."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-nantes",
+          "Maître-chien à Nantes"
+        ],
+        [
+          "/maitre-chien-la-rochelle",
+          "Maître-chien à La Rochelle"
+        ]
+      ]
+    }
+  ],
+  "villes": [
+    {
+      "slug": "/securite-privee-nantes",
+      "nom": "Nantes",
+      "code": "44",
+      "dans": "à Nantes",
+      "titre": "Sécurité privée à Nantes (44) | MTJ Sécurité Privée",
+      "description": "Sécurité privée à Nantes : agents, maîtres-chiens, SSIAP et sécurité événementielle pour la métropole, l'île de Nantes et ses zones d'activités.",
+      "intro": [
+        "Sixième ville de France, Nantes est une métropole de culture, d'enseignement et d'entreprises. L'île de Nantes et ses machines, le quartier d'affaires d'Euronantes, le stade de la Beaujoire, le parc des expositions et la Cité des congrès accueillent toute l'année festivals, matchs et salons ; l'aéroport, le marché d'intérêt national et les zones d'activités de Carquefou, d'Orvault et de Saint-Herblain font vivre l'agglomération la nuit comme le jour.",
+        "MTJ Sécurité Privée a déjà travaillé à Nantes, et y intervient en grand déplacement depuis Toulon. La métropole demande à la fois des agents d'accueil, des agents SSIAP pour les grands immeubles et des maîtres-chiens pour les sites logistiques et les chantiers."
+      ],
+      "sites": [
+        [
+          "Stade, salles et congrès",
+          "Matchs, concerts, salons et congrès : accueil, palpation, filtrage, sécurité incendie."
+        ],
+        [
+          "Chantiers de la métropole",
+          "Quartiers neufs, ponts et lignes de transport : garde des engins et des matériaux la nuit."
+        ],
+        [
+          "Zones d'activités et marché d'intérêt national",
+          "Entrepôts, quais et chambres froides : rondes cynophiles de nuit."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Matchs, concerts, festivals et salons nantais.",
+        "ssiap": "Sécurité incendie des tours de bureaux, des hôtels et des centres commerciaux.",
+        "cyno": "Rondes de nuit sur les zones logistiques et les chantiers.",
+        "chantier": "Garde des grands chantiers urbains.",
+        "securite": "Accueil, contrôle des accès et rondes des sites d'entreprises."
+      },
+      "villes": [
+        "Île de Nantes",
+        "Centre-ville",
+        "Euronantes",
+        "Saint-Herblain",
+        "Rezé",
+        "Carquefou",
+        "Orvault"
+      ],
+      "deja": [
+        "Nantes"
+      ],
+      "faq": [
+        [
+          "Avez-vous déjà travaillé à Nantes ?",
+          "Oui : MTJ Sécurité Privée y a déjà travaillé, et ses équipes y reviennent en grand déplacement selon les missions."
+        ],
+        [
+          "Pouvez-vous fournir des agents pour un salon au parc des expositions ?",
+          "Oui : accueil, contrôle des badges, rondes et garde des stands la nuit, du montage au démontage."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-nantes",
+          "Maître-chien à Nantes"
+        ],
+        [
+          "/securite-privee-departement-loire-atlantique",
+          "Sécurité privée en Loire-Atlantique (44)"
+        ]
+      ]
+    }
+  ]
+}

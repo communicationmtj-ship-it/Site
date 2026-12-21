@@ -1,0 +1,735 @@
+{
+  "region": {
+    "slug": "/securite-privee-region-grand-est",
+    "nom": "Grand Est",
+    "dans": "dans le Grand Est",
+    "description": "Sécurité privée dans le Grand Est : maîtres-chiens, agents, SSIAP et événementiel à Strasbourg, Metz, Nancy, Reims, Mulhouse et en Champagne.",
+    "intro": [
+      "Frontalier de la Belgique, du Luxembourg, de l'Allemagne et de la Suisse, le Grand Est réunit l'Alsace, la Lorraine et la Champagne-Ardenne. Strasbourg et ses institutions européennes, Metz et Nancy, Reims et ses maisons de champagne, Mulhouse et son industrie, les marchés de Noël, les plateformes logistiques du sillon lorrain et les friches de la sidérurgie composent une région très variée.",
+      "Nos équipes y interviennent en grand déplacement depuis Toulon. MTJ Sécurité Privée a déjà travaillé dans la région, notamment à Strasbourg et à Amnéville."
+    ],
+    "sites": [
+      [
+        "Marchés de Noël et grands rassemblements",
+        "Chalets, places, parkings et matériel : accueil, filtrage et garde de nuit pendant toute la saison."
+      ],
+      [
+        "Maisons de champagne et vignobles",
+        "Caves, crayères et stocks de bouteilles : rondes de nuit et contrôle des fermetures."
+      ],
+      [
+        "Logistique et friches industrielles",
+        "Plateformes du sillon lorrain et sites en reconversion : rondes cynophiles contre les intrusions."
+      ]
+    ],
+    "metiers": {
+      "evenementiel": "Marchés de Noël, concerts, salons et grandes fêtes.",
+      "cynodex": "Contrôle des espaces avant les grands rassemblements.",
+      "cyno": "Rondes de nuit sur les plateformes et dans les friches.",
+      "chantier": "Garde des chantiers de reconversion et des grands projets urbains."
+    },
+    "faq": [
+      [
+        "Intervenez-vous dans tout le Grand Est ?",
+        "Oui, en grand déplacement : le binôme arrive avec son chien et son équipement, transport et hébergement organisés par nos soins."
+      ],
+      [
+        "Pouvez-vous renforcer la sécurité d'un marché de Noël ?",
+        "Oui : agents et maîtres-chiens pour l'accueil, le contrôle des accès et la garde des chalets la nuit."
+      ]
+    ],
+    "liens": [
+      [
+        "/maitre-chien-strasbourg",
+        "Maître-chien à Strasbourg"
+      ],
+      [
+        "/maitre-chien-metz",
+        "Maître-chien à Metz et Amnéville"
+      ],
+      [
+        "/maitre-chien-nancy",
+        "Maître-chien à Nancy"
+      ],
+      [
+        "/maitre-chien-reims",
+        "Maître-chien à Reims"
+      ],
+      [
+        "/maitre-chien-mulhouse",
+        "Maître-chien à Mulhouse"
+      ]
+    ]
+  },
+  "departements": [
+    {
+      "slug": "/securite-privee-departement-ardennes",
+      "nom": "Ardennes",
+      "code": "08",
+      "dans": "dans les Ardennes",
+      "description": "Sécurité privée dans les Ardennes : maîtres-chiens et agents pour Charleville-Mézières, Sedan, la vallée de la Meuse et les festivals.",
+      "intro": [
+        "Au nord de la Champagne, les Ardennes suivent la vallée de la Meuse, de Sedan et son château fort à Charleville-Mézières, capitale de la marionnette, jusqu'à la pointe de Givet. La fonderie, la métallurgie et la forge ont façonné le département, aujourd'hui tourné aussi vers la forêt, le tourisme vert et de grands festivals de musique en plein air.",
+        "Usines en activité ou à l'arrêt, forêts profondes et villages isolés : la surveillance y demande des rondes longues et attentives. MTJ Sécurité Privée a déjà travaillé dans le département. Les grands festivals d'été y attirent un public venu de France et de Belgique."
+      ],
+      "sites": [
+        [
+          "Fonderies et ateliers de la vallée",
+          "Ateliers, stocks de métaux et parkings : rondes de nuit contre les vols."
+        ],
+        [
+          "Festivals en plein air",
+          "Scènes, campings et parkings : accueil, filtrage et garde du matériel."
+        ],
+        [
+          "Sites isolés et friches",
+          "Bâtiments vides et terrains clos : rondes cynophiles contre les intrusions."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des ateliers et des friches de la vallée.",
+        "evenementiel": "Festivals de musique et fêtes de la marionnette.",
+        "industrie": "Fonderies et sites métallurgiques."
+      },
+      "villes": [
+        "Charleville-Mézières",
+        "Sedan",
+        "Rethel",
+        "Givet",
+        "Revin",
+        "Haulmé"
+      ],
+      "deja": [
+        "Haulmé"
+      ],
+      "faq": [
+        [
+          "Avez-vous déjà travaillé dans les Ardennes ?",
+          "Oui : MTJ Sécurité Privée y a déjà travaillé, à Haulmé, dans la vallée de la Semoy."
+        ],
+        [
+          "Pouvez-vous sécuriser un festival en plein air ?",
+          "Oui : accueil, filtrage, contrôle des abords et des campings, garde du matériel la nuit."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-reims",
+          "Maître-chien à Reims"
+        ],
+        [
+          "/maitre-chien-metz",
+          "Maître-chien à Metz et Amnéville"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-aube",
+      "nom": "Aube",
+      "code": "10",
+      "dans": "dans l'Aube",
+      "description": "Sécurité privée dans l'Aube : maîtres-chiens et agents pour Troyes, ses magasins d'usine, la Côte des Bar, les lacs et les zones d'activités.",
+      "intro": [
+        "L'Aube vit autour de Troyes, ville médiévale aux maisons à pans de bois, capitale de la maille et de ses magasins d'usine, qui attirent des visiteurs de toute la France. Au sud, la Côte des Bar produit une grande part du champagne ; à l'est, les grands lacs de la forêt d'Orient accueillent baigneurs et oiseaux migrateurs ; au nord, Nogent-sur-Seine et sa vallée accueillent industrie et énergie.",
+        "Magasins, entrepôts, caves et sites de loisirs : les besoins changent selon la saison. Les vendanges et les fêtes du champagne demandent des renforts ponctuels."
+      ],
+      "sites": [
+        [
+          "Magasins d'usine et zones commerciales",
+          "Accueil, prévention des vols et rondes de nuit autour des bâtiments."
+        ],
+        [
+          "Caves de la Côte des Bar",
+          "Stocks de bouteilles et matériel : rondes et contrôle des fermetures."
+        ],
+        [
+          "Lacs et bases de loisirs",
+          "Plages, ports et campings : surveillance l'été et pendant la fermeture."
+        ]
+      ],
+      "metiers": {
+        "securite": "Prévention des vols et accueil dans les zones commerciales.",
+        "cyno": "Rondes de nuit autour des caves et des entrepôts.",
+        "evenementiel": "Fêtes du champagne et festivals d'été."
+      },
+      "villes": [
+        "Troyes",
+        "Romilly-sur-Seine",
+        "La Chapelle-Saint-Luc",
+        "Bar-sur-Aube",
+        "Nogent-sur-Seine",
+        "Les Riceys"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous fournir des agents pour un magasin d'usine ?",
+          "Oui : agents de prévention et de sécurité pour l'accueil, la surveillance des rayons et la fermeture."
+        ],
+        [
+          "Venez-vous jusque dans l'Aube ?",
+          "Oui, en grand déplacement, comme pour nos missions de Reims et de Dijon."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-reims",
+          "Maître-chien à Reims"
+        ],
+        [
+          "/maitre-chien-dijon",
+          "Maître-chien à Dijon"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-marne",
+      "nom": "Marne",
+      "code": "51",
+      "dans": "dans la Marne",
+      "description": "Sécurité privée dans la Marne : Reims, Épernay, Châlons-en-Champagne, maisons de champagne et crayères. Maîtres-chiens, agents, événementiel.",
+      "intro": [
+        "La Marne est le cœur de la Champagne : les grandes maisons de Reims et d'Épernay, leurs crayères et leurs kilomètres de caves, les vignobles de la Montagne de Reims et de la Côte des Blancs. Reims accueille aussi sa cathédrale des sacres, des salles de concert, un stade et des salons ; Châlons-en-Champagne, l'administration et les sites militaires.",
+        "Des stocks de très grande valeur sous terre, des réceptions prestigieuses et des foules lors des fêtes : la sécurité y est un métier de précision. Les plaines agricoles et les sucreries complètent ce paysage. Les fêtes johanniques de Reims, les marchés de Noël et les grands salons attirent aussi un public nombreux, à l'abri des caves comme en plein air."
+      ],
+      "sites": [
+        [
+          "Crayères et caves",
+          "Stocks de bouteilles, galeries et accès : rondes de nuit et contrôle des fermetures."
+        ],
+        [
+          "Réceptions et événements des maisons",
+          "Accueil des invités, contrôle des accès et des parkings."
+        ],
+        [
+          "Stade, salles et salons de Reims",
+          "Matchs, concerts et salons : accueil, filtrage et sécurité incendie."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des caves et des chais.",
+        "evenementiel": "Réceptions, fêtes, matchs et concerts.",
+        "ssiap": "Sécurité incendie des salles et des hôtels.",
+        "industrie": "Sucreries et sites agroalimentaires."
+      },
+      "villes": [
+        "Reims",
+        "Châlons-en-Champagne",
+        "Épernay",
+        "Vitry-le-François",
+        "Tinqueux",
+        "Ay-Champagne"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous sécuriser une réception dans une maison de champagne ?",
+          "Oui : accueil des invités, contrôle des accès, surveillance du parking et garde de nuit."
+        ],
+        [
+          "Venez-vous jusqu'à Reims ?",
+          "Oui, en grand déplacement, transport et hébergement organisés par nos soins."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-reims",
+          "Maître-chien à Reims"
+        ],
+        [
+          "/maitre-chien-paris",
+          "Maître-chien à Paris"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-haute-marne",
+      "nom": "Haute-Marne",
+      "code": "52",
+      "dans": "en Haute-Marne",
+      "description": "Sécurité privée en Haute-Marne : maîtres-chiens et agents pour Chaumont, Saint-Dizier, Langres, la métallurgie et les sites isolés.",
+      "intro": [
+        "La Haute-Marne est un département de forêts, de métallurgie et de patrimoine. Saint-Dizier garde ses fonderies et sa base aérienne ; Chaumont est connue pour son viaduc et son festival international de l'affiche ; Langres, ville fortifiée, domine le plateau, et la coutellerie de Nogent perpétue un savoir-faire ancien.",
+        "Peu peuplé, le département compte beaucoup d'ateliers, d'entrepôts et de bâtiments isolés. Le lac du Der et ses oiseaux migrateurs attirent les visiteurs au printemps et à l'automne. Les grands chantiers liés à la recherche souterraine ont aussi renforcé l'activité dans le nord du département."
+      ],
+      "sites": [
+        [
+          "Fonderies et ateliers",
+          "Stocks de métaux, machines et parkings : rondes de nuit contre les vols."
+        ],
+        [
+          "Lac du Der et sites de loisirs",
+          "Ports, campings et plages : surveillance pendant les saisons et la fermeture."
+        ],
+        [
+          "Chantiers et sites isolés",
+          "Engins, bases vie et matériaux : garde de nuit."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des ateliers et des sites isolés.",
+        "industrie": "Fonderies, coutellerie et métallurgie.",
+        "chantier": "Garde des chantiers et des bases vie."
+      },
+      "villes": [
+        "Chaumont",
+        "Saint-Dizier",
+        "Langres",
+        "Joinville",
+        "Nogent",
+        "Bourbonne-les-Bains"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous garder une fonderie à l'arrêt ?",
+          "Oui : rondes cynophiles de nuit et de week-end, contrôle des accès et des stocks."
+        ],
+        [
+          "Venez-vous jusqu'en Haute-Marne ?",
+          "Oui, en grand déplacement, comme pour nos missions de Dijon et de Nancy."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-dijon",
+          "Maître-chien à Dijon"
+        ],
+        [
+          "/maitre-chien-nancy",
+          "Maître-chien à Nancy"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-meurthe-et-moselle",
+      "nom": "Meurthe-et-Moselle",
+      "code": "54",
+      "dans": "en Meurthe-et-Moselle",
+      "titre": "Sécurité privée Meurthe-et-Moselle (54) | MTJ Sécurité Privée",
+      "description": "Sécurité privée en Meurthe-et-Moselle : Nancy, Lunéville, Longwy, Pont-à-Mousson. Maîtres-chiens, agents, SSIAP et événementiel en Lorraine.",
+      "intro": [
+        "Autour de Nancy, sa place Stanislas, ses universités, ses hôpitaux et son art nouveau, la Meurthe-et-Moselle s'étend du bassin de Longwy, au contact du Luxembourg et de la Belgique, jusqu'à Lunéville et son château. Pont-à-Mousson et sa fonderie, le Pays-Haut et ses anciennes mines de fer, et la vallée de la Moselle composent un département marqué par l'industrie.",
+        "Grands événements nancéiens, plateformes de la Moselle et friches industrielles : les besoins sont variés. Le nord du département, tourné vers le Luxembourg, connaît aussi de grands chantiers de logement et de transport."
+      ],
+      "sites": [
+        [
+          "Nancy et ses grands événements",
+          "Concerts, salons, fêtes de Saint-Nicolas et matchs : accueil, filtrage et sécurité incendie."
+        ],
+        [
+          "Pays-Haut et bassin de Longwy",
+          "Friches, sites en reconversion et zones d'activités : rondes cynophiles."
+        ],
+        [
+          "Vallée de la Moselle",
+          "Fonderies, entrepôts et ports fluviaux : rondes de nuit autour des bâtiments."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Fêtes, concerts et salons de l'agglomération nancéienne.",
+        "ssiap": "Sécurité incendie des hôpitaux, des universités et des salles.",
+        "cyno": "Rondes dans les friches et les zones d'activités.",
+        "chantier": "Garde des chantiers du nord du département."
+      },
+      "villes": [
+        "Nancy",
+        "Vandœuvre-lès-Nancy",
+        "Lunéville",
+        "Toul",
+        "Pont-à-Mousson",
+        "Longwy"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous sécuriser les fêtes de Saint-Nicolas à Nancy ?",
+          "Oui : agents et maîtres-chiens pour l'accueil, le contrôle des abords et la garde du matériel."
+        ],
+        [
+          "Venez-vous jusqu'à Nancy ?",
+          "Oui, en grand déplacement, transport et hébergement organisés par nos soins."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-nancy",
+          "Maître-chien à Nancy"
+        ],
+        [
+          "/maitre-chien-metz",
+          "Maître-chien à Metz et Amnéville"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-meuse",
+      "nom": "Meuse",
+      "code": "55",
+      "dans": "dans la Meuse",
+      "description": "Sécurité privée dans la Meuse : maîtres-chiens et agents pour Verdun, Bar-le-Duc, Commercy, les sites de mémoire et les zones isolées.",
+      "intro": [
+        "La Meuse porte la mémoire de la Grande Guerre : Verdun, ses forts, son ossuaire et ses champs de bataille accueillent visiteurs et cérémonies tout au long de l'année. Bar-le-Duc, Commercy et ses madeleines, Saint-Mihiel, et de grandes forêts complètent un département rural, peu peuplé, traversé par la vallée de la Meuse.",
+        "Cérémonies, grands spectacles en plein air et sites isolés : la sécurité y demande discrétion et sens de l'organisation. Les exploitations agricoles et forestières, éloignées des bourgs, restent souvent sans personne la nuit."
+      ],
+      "sites": [
+        [
+          "Sites de mémoire et cérémonies",
+          "Accueil du public, contrôle des accès et des parkings."
+        ],
+        [
+          "Spectacles en plein air",
+          "Tribunes, scènes et matériel : accueil, filtrage et garde de nuit."
+        ],
+        [
+          "Exploitations et scieries",
+          "Matériel, carburant et stocks de bois : rondes cynophiles."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Cérémonies et grands spectacles historiques.",
+        "cyno": "Rondes autour des exploitations et des scieries isolées.",
+        "erp": "Accueil et sécurité des lieux de visite."
+      },
+      "villes": [
+        "Verdun",
+        "Bar-le-Duc",
+        "Commercy",
+        "Saint-Mihiel",
+        "Ligny-en-Barrois",
+        "Stenay"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous sécuriser une cérémonie à Verdun ?",
+          "Oui : accueil, contrôle des accès, gestion des flux et des parkings, en lien avec l'organisation."
+        ],
+        [
+          "Venez-vous jusque dans la Meuse ?",
+          "Oui, en grand déplacement, comme pour nos missions de Metz et de Nancy."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-metz",
+          "Maître-chien à Metz et Amnéville"
+        ],
+        [
+          "/maitre-chien-nancy",
+          "Maître-chien à Nancy"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-moselle",
+      "nom": "Moselle",
+      "code": "57",
+      "dans": "en Moselle",
+      "description": "Sécurité privée en Moselle : maîtres-chiens, agents et sécurité événementielle à Metz, Amnéville, Thionville et Forbach. Devis gratuit.",
+      "intro": [
+        "Au carrefour de la France, du Luxembourg et de l'Allemagne, la Moselle garde la trace de la sidérurgie et des mines, dans les vallées de l'Orne et de la Fensch, autour de Thionville et dans le bassin houiller de Forbach. Les plateformes logistiques suivent l'autoroute de Metz à Thionville, et Amnéville rassemble thermes, parc zoologique, piste de ski couverte et une grande salle de spectacles.",
+        "Nos équipes y interviennent en grand déplacement depuis Toulon. MTJ Sécurité Privée a déjà travaillé à Amnéville. Les grands concerts et salons du département demandent des équipes rodées, de l'accueil du public à la garde du matériel la nuit."
+      ],
+      "sites": [
+        [
+          "Plateformes du sillon mosellan",
+          "Entrepôts, remorques et parkings de transporteurs."
+        ],
+        [
+          "Friches sidérurgiques et minières",
+          "Bâtiments vides en attente de travaux, contre les intrusions et les vols de métaux."
+        ],
+        [
+          "Spectacles et loisirs",
+          "Concerts et grands rassemblements à Amnéville et à Metz."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes de nuit sur les plateformes et dans les friches.",
+        "evenementiel": "Abords, parkings et zones techniques des salles de spectacles.",
+        "cynodex": "Contrôle d'une salle avant un concert ou un grand rassemblement.",
+        "chantier": "Reconversion des anciens sites industriels.",
+        "ssiap": "Établissements recevant du public, hôtels et lieux de loisirs.",
+        "securite": "Commerces, entrepôts, sites d'entreprises."
+      },
+      "villes": [
+        "Metz",
+        "Thionville",
+        "Amnéville",
+        "Forbach",
+        "Sarreguemines",
+        "Sarrebourg"
+      ],
+      "deja": [
+        "Amnéville"
+      ],
+      "faq": [
+        [
+          "Intervenez-vous à Amnéville ?",
+          "Oui : MTJ Sécurité Privée y a déjà travaillé."
+        ],
+        [
+          "Pouvez-vous garder une friche industrielle ?",
+          "Oui : le chien repère une présence dans les grands bâtiments vides, et le binôme dissuade les intrusions à chaque ronde."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-metz",
+          "Maître-chien à Metz et Amnéville"
+        ],
+        [
+          "/maitre-chien-strasbourg",
+          "Maître-chien à Strasbourg"
+        ],
+        [
+          "/maitre-chien-nancy",
+          "Maître-chien à Nancy"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-bas-rhin",
+      "nom": "Bas-Rhin",
+      "code": "67",
+      "dans": "dans le Bas-Rhin",
+      "description": "Sécurité privée dans le Bas-Rhin : Haguenau, Sélestat, Saverne, Obernai, route des vins et port rhénan. Maîtres-chiens, agents, marchés de Noël.",
+      "intro": [
+        "Autour de Strasbourg, le Bas-Rhin suit le Rhin, son port fluvial et ses zones industrielles, et la route des vins d'Alsace, d'Obernai à Sélestat. Haguenau et sa forêt, Saverne et son col, les villages des Vosges du Nord et les marchés de Noël de chaque bourg composent un département dense, actif et très visité en fin d'année.",
+        "MTJ Sécurité Privée a déjà travaillé à Strasbourg, qui a sa propre page. Hors de la ville, les besoins vont des caves viticoles aux usines de la plaine, en passant par les fêtes de village. Les marchés de Noël font venir des visiteurs de toute l'Europe."
+      ],
+      "sites": [
+        [
+          "Marchés de Noël des bourgs",
+          "Chalets, places et matériel : accueil, rondes et garde de nuit."
+        ],
+        [
+          "Caves de la route des vins",
+          "Stocks, matériel et caveaux : rondes et contrôle des fermetures."
+        ],
+        [
+          "Port rhénan et zones industrielles",
+          "Entrepôts, quais et parkings : rondes cynophiles de nuit."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Marchés de Noël, fêtes du vin et festivals.",
+        "cyno": "Rondes de nuit sur les zones portuaires et industrielles.",
+        "industrie": "Usines de la plaine d'Alsace.",
+        "residence": "Maisons et propriétés de la route des vins."
+      },
+      "villes": [
+        "Haguenau",
+        "Sélestat",
+        "Saverne",
+        "Obernai",
+        "Molsheim",
+        "Bischwiller"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous garder les chalets d'un marché de Noël la nuit ?",
+          "Oui : rondes cynophiles de la fermeture au matin, pendant toute la durée du marché."
+        ],
+        [
+          "Intervenez-vous hors de Strasbourg ?",
+          "Oui, dans tout le Bas-Rhin, de Haguenau à Sélestat."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-strasbourg",
+          "Maître-chien à Strasbourg"
+        ],
+        [
+          "/maitre-chien-mulhouse",
+          "Maître-chien à Mulhouse"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-haut-rhin",
+      "nom": "Haut-Rhin",
+      "code": "68",
+      "dans": "dans le Haut-Rhin",
+      "description": "Sécurité privée dans le Haut-Rhin : Mulhouse, Colmar, Saint-Louis, route des vins, chimie et automobile. Maîtres-chiens, agents, événementiel.",
+      "intro": [
+        "Le Haut-Rhin réunit Mulhouse, ville de l'automobile, de la chimie et de musées techniques, Colmar et sa vieille ville, ses vignobles et ses marchés de Noël, et Saint-Louis, porte de Bâle et de son aéroport. Les vallées vosgiennes, de Munster à Thann, accueillent industrie textile, fromageries et stations de ski.",
+        "Grandes usines, aéroport, vignobles et marchés de Noël : la sécurité y couvre des métiers très différents. Les vallées de montagne, peu peuplées, comptent aussi de nombreux sites isolés. Les fêtes du vin des villages, la foire aux vins d'Alsace à Colmar, les festivals d'été et l'écomusée d'Ungersheim complètent un calendrier particulièrement chargé, de l'été jusqu'à Noël."
+      ],
+      "sites": [
+        [
+          "Industrie mulhousienne",
+          "Sites de l'automobile et de la chimie, en dehors des zones classées : rondes de nuit et contrôle des accès."
+        ],
+        [
+          "Colmar et la route des vins",
+          "Marchés de Noël, caves et festivals : accueil, filtrage et garde de nuit."
+        ],
+        [
+          "Vallées vosgiennes",
+          "Ateliers, fromageries et stations : rondes cynophiles."
+        ]
+      ],
+      "metiers": {
+        "industrie": "Sites de l'automobile et de la chimie.",
+        "evenementiel": "Marchés de Noël et festivals de Colmar.",
+        "cyno": "Rondes de nuit dans les zones d'activités et les vallées.",
+        "ssiap": "Sécurité incendie des musées, des hôtels et des salles."
+      },
+      "villes": [
+        "Mulhouse",
+        "Colmar",
+        "Saint-Louis",
+        "Guebwiller",
+        "Thann",
+        "Munster"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous intervenir sur un site industriel à Mulhouse ?",
+          "Oui, en respectant les règles d'accès et de sûreté du site, que nous reprenons dans les consignes de la mission."
+        ],
+        [
+          "Pouvez-vous sécuriser un festival à Colmar ?",
+          "Oui : accueil, contrôle des accès, gestion des flux et garde du matériel la nuit."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-mulhouse",
+          "Maître-chien à Mulhouse"
+        ],
+        [
+          "/maitre-chien-strasbourg",
+          "Maître-chien à Strasbourg"
+        ],
+        [
+          "/maitre-chien-besancon",
+          "Maître-chien à Besançon"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-vosges",
+      "nom": "Vosges",
+      "code": "88",
+      "dans": "dans les Vosges",
+      "description": "Sécurité privée dans les Vosges : maîtres-chiens et agents pour Épinal, Saint-Dié, Gérardmer, La Bresse, Vittel, stations et scieries.",
+      "intro": [
+        "Les Vosges sont un département de forêts, de lacs et de stations : Gérardmer et son lac, La Bresse et ses pistes, les sources de Vittel et de Contrexéville, Plombières et ses thermes. Épinal, sa préfecture, est connue pour son imagerie ; Saint-Dié pour son festival de géographie ; le bois, la papeterie, le textile et l'eau minérale font vivre l'économie.",
+        "Stations, scieries et usines dans des vallées encaissées : des sites souvent loin de tout. Les stations se remplissent l'hiver et se vident au printemps."
+      ],
+      "sites": [
+        [
+          "Stations et lacs",
+          "Résidences, garages d'engins, campings et ports : rondes pendant les saisons et les fermetures."
+        ],
+        [
+          "Scieries et papeteries",
+          "Stocks de bois, engins et ateliers : rondes cynophiles de nuit."
+        ],
+        [
+          "Villes thermales",
+          "Hôtels, établissements thermaux et parcs : sécurité incendie et accueil."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des scieries et dans les stations vides.",
+        "ssiap": "Sécurité incendie des hôtels et des établissements thermaux.",
+        "evenementiel": "Festivals, compétitions de ski et fêtes de village.",
+        "residence": "Chalets et maisons de vacances."
+      },
+      "villes": [
+        "Épinal",
+        "Saint-Dié-des-Vosges",
+        "Gérardmer",
+        "Remiremont",
+        "Vittel",
+        "La Bresse"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller un chalet à Gérardmer ?",
+          "Oui : rondes de nuit autour du chalet et de ses accès, à la fréquence convenue avec vous."
+        ],
+        [
+          "Venez-vous jusque dans les Vosges ?",
+          "Oui, en grand déplacement, comme pour nos missions de Nancy et de Mulhouse."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-nancy",
+          "Maître-chien à Nancy"
+        ],
+        [
+          "/maitre-chien-mulhouse",
+          "Maître-chien à Mulhouse"
+        ]
+      ]
+    }
+  ],
+  "villes": [
+    {
+      "slug": "/securite-privee-strasbourg",
+      "nom": "Strasbourg",
+      "code": "67",
+      "dans": "à Strasbourg",
+      "titre": "Sécurité privée à Strasbourg (67) | MTJ Sécurité Privée",
+      "description": "Sécurité privée à Strasbourg : agents, maîtres-chiens, SSIAP et événementiel pour le marché de Noël, le port du Rhin et la métropole.",
+      "intro": [
+        "Siège du Parlement européen et du Conseil de l'Europe, Strasbourg accueille délégations, congrès et visiteurs du monde entier. Son marché de Noël, l'un des plus anciens et des plus fréquentés d'Europe, transforme la Grande Île chaque fin d'année ; le stade de la Meinau, le Zénith, le parc des expositions et le palais de la musique et des congrès rythment le reste du calendrier, tandis que le port autonome du Rhin et les zones d'activités de la métropole travaillent jour et nuit.",
+        "MTJ Sécurité Privée a déjà travaillé à Strasbourg, et y intervient en grand déplacement depuis Toulon. Accueil des congrès, renfort du marché de Noël, rondes sur le port : la ville demande des équipes rodées et discrètes."
+      ],
+      "sites": [
+        [
+          "Marché de Noël et Grande Île",
+          "Chalets, places, accès et matériel : accueil, filtrage, rondes et garde de nuit."
+        ],
+        [
+          "Congrès, stade et salles",
+          "Délégations, matchs et concerts : accueil, contrôle des badges, sécurité incendie."
+        ],
+        [
+          "Port du Rhin et zones d'activités",
+          "Entrepôts, quais et parkings : rondes cynophiles de nuit."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Marché de Noël, congrès, matchs et concerts.",
+        "cynodex": "Contrôle des salles et des espaces avant les grands rassemblements.",
+        "ssiap": "Sécurité incendie des hôtels, des salles et des immeubles de bureaux.",
+        "cyno": "Rondes de nuit sur le port et les zones d'activités.",
+        "securite": "Accueil et contrôle des accès des sites d'entreprises."
+      },
+      "villes": [
+        "Grande Île",
+        "Neudorf",
+        "Port du Rhin",
+        "Schiltigheim",
+        "Illkirch-Graffenstaden",
+        "Lingolsheim"
+      ],
+      "deja": [
+        "Strasbourg"
+      ],
+      "faq": [
+        [
+          "Avez-vous déjà travaillé à Strasbourg ?",
+          "Oui : MTJ Sécurité Privée y a déjà travaillé, et ses équipes y reviennent en grand déplacement selon les missions."
+        ],
+        [
+          "Pouvez-vous renforcer la sécurité pendant le marché de Noël ?",
+          "Oui : agents et maîtres-chiens pour l'accueil, le contrôle des accès, les rondes et la garde des chalets la nuit."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-strasbourg",
+          "Maître-chien à Strasbourg"
+        ],
+        [
+          "/securite-privee-departement-bas-rhin",
+          "Sécurité privée dans le Bas-Rhin (67)"
+        ]
+      ]
+    }
+  ]
+}
