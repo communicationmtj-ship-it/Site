@@ -31,12 +31,12 @@ def test_les_icones_ont_leurs_tailles_et_un_fond():
 
 def test_les_icones_sont_declarees():
     html = (PUBLIC / "index.html").read_text(encoding="utf-8")
-    for morceau in ('href="%PUBLIC_URL%/favicon.ico?v=2" sizes="16x16 32x32 48x48"',
-                    'sizes="32x32" href="%PUBLIC_URL%/favicon-32x32.png?v=2"',
-                    'sizes="48x48" href="%PUBLIC_URL%/favicon-48x48.png?v=2"',
-                    'sizes="192x192" href="%PUBLIC_URL%/icon-192.png?v=2"',
-                    'rel="apple-touch-icon" sizes="180x180" href="%PUBLIC_URL%/apple-touch-icon.png?v=2"',
-                    'rel="manifest" href="%PUBLIC_URL%/site.webmanifest?v=2"'):
+    for morceau in ('href="%PUBLIC_URL%/favicon.ico?v=3" sizes="16x16 32x32 48x48"',
+                    'sizes="32x32" href="%PUBLIC_URL%/favicon-32x32.png?v=3"',
+                    'sizes="48x48" href="%PUBLIC_URL%/favicon-48x48.png?v=3"',
+                    'sizes="192x192" href="%PUBLIC_URL%/icon-192.png?v=3"',
+                    'rel="apple-touch-icon" sizes="180x180" href="%PUBLIC_URL%/apple-touch-icon.png?v=3"',
+                    'rel="manifest" href="%PUBLIC_URL%/site.webmanifest?v=3"'):
         assert morceau in html, morceau
     manifeste = json.loads((PUBLIC / "site.webmanifest").read_text(encoding="utf-8"))
     assert manifeste["name"] == "MTJ Sécurité Privée"
