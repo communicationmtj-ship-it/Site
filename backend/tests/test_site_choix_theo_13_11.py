@@ -815,8 +815,8 @@ def test_nom_des_fichiers_pre_rendus_et_regle_nginx():
     conf = _lire(REPO / "nginx-site.conf")
     accueil = re.search(r"location = / \{([^}]*)\}", conf).group(1)
     assert "try_files /prerendu/index.html /index.html =404;" in accueil
-    connues = re.search(r"location ~\* \^/\([^)]*\)/\?\$ \{([^}]*)\}", conf).group(1)
-    assert "try_files /prerendu/$1.html /index.html =404;" in connues
+    connues = re.findall(r"location ~\* \^/\([^)]*\)/\?\$ \{([^}]*)\}", conf)
+    assert connues and all("try_files /prerendu/$1.html /index.html =404;" in c for c in connues)
     assert re.search(r"location \^~ /prerendu/ \{\s*internal;\s*\}", conf)
     assert "error_page 404 /index.html;" in conf
 

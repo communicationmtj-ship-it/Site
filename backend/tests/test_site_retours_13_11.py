@@ -49,9 +49,10 @@ def _routes_app() -> set:
 def _routes_nginx() -> set:
     conf = _lire(REPO / "nginx-site.conf")
     assert "location = / {" in conf, "l'accueil doit avoir sa règle exacte"
-    m = re.search(r"location ~\*? \^/\(([^)]*)\)/\?\$", conf)
-    assert m, "règle des pages connues introuvable dans nginx-site.conf"
-    return {"/"} | {"/" + p for p in m.group(1).split("|")}
+    # 21/12/2026 : la liste est découpée en plusieurs règles (nginx refuse un paramètre de plus de 4 Ko).
+    groupes = re.findall(r"location ~\*? \^/\(([^)]*)\)/\?\$", conf)
+    assert groupes, "règle des pages connues introuvable dans nginx-site.conf"
+    return {"/"} | {"/" + p for g in groupes for p in g.split("|")}
 
 
 def _pages_generateur() -> tuple:

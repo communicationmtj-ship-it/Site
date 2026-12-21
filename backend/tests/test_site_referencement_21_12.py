@@ -62,7 +62,7 @@ def test_chaque_page_est_branchee_partout():
     routes = json.loads((FRONT / "public" / "routes.json").read_text(encoding="utf-8"))
     routes = routes["routes"] if isinstance(routes, dict) else routes
     sitemap = (FRONT / "public" / "sitemap.xml").read_text(encoding="utf-8")
-    regle = re.search(r"location ~\*? \^/\(([^)]*)\)/\?\$", nginx).group(1).split("|")
+    regle = [p for g in re.findall(r"location ~\*? \^/\(([^)]*)\)/\?\$", nginx) for p in g.split("|")]
     for p in _pages():
         s = p["slug"]
         assert f'<Route path="{s}" element={{<SecteurLocalPage slug="{s}" />}} />' in app, s

@@ -83,7 +83,7 @@ def test_chaque_page_est_branchee_partout():
     routes = json.loads((FRONT / "public" / "routes.json").read_text(encoding="utf-8"))
     routes = routes["routes"] if isinstance(routes, dict) else routes
     sitemap = (FRONT / "public" / "sitemap.xml").read_text(encoding="utf-8")
-    regle = re.search(r"location ~\*? \^/\(([^)]*)\)/\?\$", nginx).group(1).split("|")
+    regle = [p for g in re.findall(r"location ~\*? \^/\(([^)]*)\)/\?\$", nginx) for p in g.split("|")]
     for p in _pages():
         s = p["slug"]
         assert f'<Route path="{s}" element={{<TerritoirePage slug="{s}" />}} />' in app, s
@@ -192,3 +192,19 @@ def test_fiche_google_de_clarensac_retiree():
     for f in list((FRONT / "src").rglob("*.js*")) + [FRONT / "public" / "index.html", FRONT / "public" / "llms.txt"]:
         texte = f.read_text(encoding="utf-8")
         assert "11x18fs_43" not in texte and "Sécurité Privée — Nîmes" not in texte, f.name
+
+
+def test_nginx_aucun_parametre_trop_long():
+    """Construction du 21/12/2026 : « nginx: [emerg] too long parameter » (ligne de 7 416 caractères).
+    nginx lit chaque paramètre dans une mémoire de 4 Ko : chaque mot de la configuration reste sous 4 000
+    caractères, et les règles des pages connues sont identiques et sans doublon."""
+    conf = (REPO / "nginx-site.conf").read_text(encoding="utf-8")
+    sans_commentaires = "\n".join(l.split("#", 1)[0] for l in conf.splitlines())
+    trop_longs = [m[:60] for m in re.split(r"[\s;{}]+", sans_commentaires) if len(m) >= 4000]
+    assert not trop_longs, trop_longs
+    blocs = re.findall(r"location ~\* \^/\(([^)]*)\)/\?\$ \{([^}]*)\}", conf)
+    assert len(blocs) >= 2 and all(len(g) < 2600 for g, _ in blocs), [len(g) for g, _ in blocs]
+    assert len({corps for _, corps in blocs}) == 1, "les règles des pages connues doivent être identiques"
+    pages = [p for g, _ in blocs for p in g.split("|")]
+    assert len(pages) == len(set(pages)), "une page en double dans nginx"
+    assert "maitre-chien-france" in pages
