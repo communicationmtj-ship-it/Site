@@ -182,3 +182,13 @@ def test_avis_google_relies_sans_note_ecrite():
     for f in [FRONT / "public" / "index.html", FRONT / "src" / "App.js", FRONT / "src" / "pages" / "seo" / "SeoPageLayout.jsx"]:
         texte = f.read_text(encoding="utf-8")
         assert "aggregateRating" not in texte and "reviewCount" not in texte and "ratingValue" not in texte, f.name
+
+
+def test_fiche_google_de_clarensac_retiree():
+    """Théo, 21/12/2026 vers 15:15 : « elle est supprimée, la fiche de Nîmes / Clarensac ». Plus aucun lien vers elle ;
+    les fiches de Toulon et de MTJ Sécurité Rapprochée restent."""
+    footer = (FRONT / "src" / "components" / "Footer.jsx").read_text(encoding="utf-8")
+    assert "MTJ Sécurité Privée — Toulon" in footer and "MTJ Sécurité Rapprochée" in footer
+    for f in list((FRONT / "src").rglob("*.js*")) + [FRONT / "public" / "index.html", FRONT / "public" / "llms.txt"]:
+        texte = f.read_text(encoding="utf-8")
+        assert "11x18fs_43" not in texte and "Sécurité Privée — Nîmes" not in texte, f.name

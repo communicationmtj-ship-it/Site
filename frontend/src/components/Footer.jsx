@@ -219,15 +219,12 @@ const Footer = () => {
             </svg>
             <span className="text-white font-bold text-sm uppercase tracking-wider">Avis Google</span>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          {/* Fiche de Nîmes (Clarensac) retirée : supprimée par Théo (appel du 21/12/2026 vers 15:15). */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {[
               {
                 name: "MTJ Sécurité Privée — Toulon",
                 url: companyInfo.googleProfileUrl,
-              },
-              {
-                name: "MTJ Sécurité Privée — Nîmes",
-                url: "https://www.google.com/search?client=safari&hl=fr-fr&kgmid=%2Fg%2F11x18fs_43&q=MTJ+SÉCURITÉ+PRIVÉE&source=sh/x/loc/act/m4/3",
               },
               {
                 name: "MTJ Sécurité Rapprochée",
