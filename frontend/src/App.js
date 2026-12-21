@@ -324,6 +324,7 @@ export function AppContenu() {
           <Route path="/maitre-chien-lille" element={<MaitreChienPage slug="/maitre-chien-lille" />} />
           <Route path="/maitre-chien-rouen" element={<MaitreChienPage slug="/maitre-chien-rouen" />} />
           <Route path="/maitre-chien-le-havre" element={<MaitreChienPage slug="/maitre-chien-le-havre" />} />
+          <Route path="/maitre-chien-amiens" element={<MaitreChienPage slug="/maitre-chien-amiens" />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
         </Suspense>

@@ -89,16 +89,17 @@
       "code": "57",
       "zone": [
         "Metz",
+        "Amnéville",
         "Woippy",
-        "Ennery",
+        "Hagondange",
         "Thionville"
       ],
       "titre": "Maître-chien à Metz (57) | MTJ Sécurité Privée",
-      "description": "Maître-chien à Metz : plateformes logistiques du sillon mosellan, port sur la Moselle, anciens sites sidérurgiques, salons et concerts.",
-      "h1": "Maître-chien à Metz et dans le sillon mosellan",
+      "description": "Maître-chien à Metz et Amnéville : plateformes du sillon mosellan, salles de spectacles et lieux de loisirs d'Amnéville, friches sidérurgiques.",
+      "h1": "Maître-chien à Metz, à Amnéville et dans le sillon mosellan",
       "intro": [
         "Au carrefour de la France, du Luxembourg et de l'Allemagne, Metz est entourée de grandes plateformes logistiques le long de l'autoroute qui file vers Thionville. Sa Moselle porte un port fluvial, ses vallées gardent la trace de la sidérurgie, et la ville accueille salons, concerts et expositions.",
-        "Entrepôts, friches industrielles et événements : le maître-chien y intervient en grand déplacement depuis Toulon."
+        "Au nord de Metz, Amnéville rassemble thermes, parc zoologique, piste de ski couverte et une grande salle de spectacles : MTJ Sécurité Privée y a déjà travaillé. Entrepôts, friches industrielles et événements : le maître-chien intervient dans tout le sillon mosellan, en grand déplacement depuis Toulon."
       ],
       "sites": {
         "h2": "Ce que protège un maître-chien en Moselle",
@@ -129,6 +130,10 @@
         ]
       },
       "faq": [
+        {
+          "q": "Intervenez-vous à Amnéville ?",
+          "r": "Oui : MTJ Sécurité Privée y a déjà travaillé. Concerts, spectacles et lieux de loisirs y attirent un large public ; le maître-chien contrôle les abords, les parkings et les zones techniques, et garde le matériel la nuit."
+        },
         {
           "q": "Pouvez-vous garder une friche industrielle ?",
           "r": "Oui : le chien repère une présence dans les grands bâtiments vides et les terrains en friche, et le binôme dissuade les intrusions."

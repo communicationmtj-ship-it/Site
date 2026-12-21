@@ -157,6 +157,15 @@ function liensAssocies(p) {
   ]);
 }
 
+// Consigne de Théo (21/12/2026, relayée par le pilote) : chaque page de ville dit « MTJ intervient à … ».
+function introduction(p) {
+  const paragraphes = [...p.intro];
+  if (p.role === 'ville' && !paragraphes.some((x) => x.includes('MTJ Sécurité Privée intervient'))) {
+    paragraphes.push(`MTJ Sécurité Privée intervient ${p.dans}.`);
+  }
+  return paragraphes.join('\n\n');
+}
+
 /** Données d'une page « maître-chien » pour SeoPageLayout. */
 export function donneesPageMaitreChien(slug) {
   const p = PAR_SLUG[slug];
@@ -170,7 +179,7 @@ export function donneesPageMaitreChien(slug) {
     breadcrumbCurrent: p.fil,
     areaServed: zoneServie(p),
     h1: p.h1,
-    introduction: p.intro.join('\n\n'),
+    introduction: introduction(p),
     sections,
     faq: [...p.faq.map((f) => ({ question: f.q, answer: f.r })), ...faqCommune(p)],
     conclusion: p.conclusion,

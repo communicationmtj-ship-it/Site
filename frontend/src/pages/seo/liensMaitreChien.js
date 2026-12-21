@@ -26,6 +26,13 @@ const LIBELLES = {
   '/maitre-chien-avignon': 'Maître-chien à Avignon',
   '/maitre-chien-grenoble': 'Maître-chien à Grenoble',
   '/maitre-chien-annecy': 'Maître-chien à Annecy',
+  '/maitre-chien-paris': 'Maître-chien à Paris',
+  '/maitre-chien-nantes': 'Maître-chien à Nantes',
+  '/maitre-chien-metz': 'Maître-chien à Metz et Amnéville',
+  '/maitre-chien-amiens': 'Maître-chien à Amiens',
+  '/maitre-chien-dijon': 'Maître-chien à Dijon',
+  '/maitre-chien-le-mans': 'Maître-chien au Mans',
+  '/maitre-chien-poitiers': 'Maître-chien à Poitiers',
 };
 
 const LIENS = {
@@ -44,7 +51,7 @@ const LIENS = {
   // Pages de secteur → la page nationale
   '/securite-privee-nice-monaco': ['/maitre-chien-france', '/maitre-chien-villa-residence'],
   '/securite-privee-sud-france': ['/maitre-chien-france', '/maitre-chien-marseille', '/maitre-chien-toulouse'],
-  '/grand-deplacement-securite-france': ['/maitre-chien-france', '/maitre-chien-lyon', '/maitre-chien-bordeaux'],
+  '/grand-deplacement-securite-france': ['/maitre-chien-france', '/maitre-chien-paris', '/maitre-chien-nantes', '/maitre-chien-metz', '/maitre-chien-amiens', '/maitre-chien-dijon', '/maitre-chien-le-mans', '/maitre-chien-poitiers'],
   '/securite-privee-monaco': ['/maitre-chien-france', '/maitre-chien-evenementiel'],
   '/securite-privee-cannes': ['/maitre-chien-france', '/maitre-chien-evenementiel'],
   '/securite-privee-saint-tropez': ['/maitre-chien-france', '/maitre-chien-villa-residence'],
