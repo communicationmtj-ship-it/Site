@@ -1,0 +1,177 @@
+{
+  "region": {
+    "slug": "/securite-privee-region-corse",
+    "nom": "Corse",
+    "dans": "en Corse",
+    "description": "Sécurité privée en Corse : maîtres-chiens, agents et sécurité événementielle à Ajaccio, Bastia, Porto-Vecchio, Calvi et dans les villas de l'île.",
+    "intro": [
+      "La Corse vit au rythme de ses saisons : l'été, les ports de Bastia, d'Ajaccio, de Calvi et de Porto-Vecchio accueillent ferries et yachts, les villas et les hôtels du sud affichent complet, et les festivals de musique se succèdent ; l'hiver, les résidences se ferment et les villages de l'intérieur retrouvent leur calme.",
+      "Toulon, notre siège, est l'un des ports de départ vers l'île. Nos équipes s'y rendent en grand déplacement, avec leur équipement et, pour les maîtres-chiens, leur chien, pour des missions d'été comme pour la surveillance hors saison."
+    ],
+    "sites": [
+      [
+        "Villas et domaines du littoral",
+        "Propriétés du golfe de Porto-Vecchio, de la côte ajaccienne et de Balagne : rondes discrètes et surveillance pendant les absences."
+      ],
+      [
+        "Festivals et grands rassemblements",
+        "Concerts, fêtes patronales et événements sportifs : accueil, filtrage et garde du matériel."
+      ],
+      [
+        "Ports, hôtels et chantiers",
+        "Résidences, hôtels, ports de plaisance et chantiers de construction : rondes de nuit."
+      ]
+    ],
+    "metiers": {
+      "residence": "Villas et domaines fermés une partie de l'année.",
+      "evenementiel": "Festivals d'été et grands rassemblements.",
+      "cyno": "Rondes cynophiles autour des propriétés et des chantiers isolés.",
+      "chantier": "Garde des chantiers de construction du littoral."
+    },
+    "faq": [
+      [
+        "Venez-vous jusqu'en Corse ?",
+        "Oui : nos équipes traversent depuis Toulon avec leur équipement et, pour les maîtres-chiens, leur chien ; transport et hébergement sont organisés par nos soins."
+      ],
+      [
+        "Pouvez-vous surveiller une villa corse l'hiver ?",
+        "Oui : rondes à la fréquence convenue avec vous, et compte rendu après chaque passage."
+      ]
+    ],
+    "liens": [
+      [
+        "/securite-privee-sud-france",
+        "Sécurité privée dans le Sud de la France"
+      ],
+      [
+        "/securite-privee-toulon",
+        "Sécurité privée à Toulon"
+      ],
+      [
+        "/grand-deplacement-securite-france",
+        "Grand déplacement partout en France"
+      ]
+    ]
+  },
+  "departements": [
+    {
+      "slug": "/securite-privee-departement-corse-du-sud",
+      "nom": "Corse-du-Sud",
+      "code": "2A",
+      "dans": "en Corse-du-Sud",
+      "titre": "Sécurité privée en Corse-du-Sud (2A) | MTJ Sécurité Privée",
+      "description": "Sécurité privée en Corse-du-Sud : Ajaccio, Porto-Vecchio, Propriano, Bonifacio, villas et festivals. Maîtres-chiens, agents et événementiel.",
+      "intro": [
+        "La Corse-du-Sud associe Ajaccio, ville impériale, son port, son aéroport et ses grands hôtels, le golfe de Porto-Vecchio, ses plages de Palombaggia et de Santa Giulia et ses villas de prestige, Bonifacio et ses falaises, Propriano et le golfe du Valinco, et l'Alta Rocca, ses villages et ses forêts.",
+        "L'été, villas, hôtels et yachts demandent une sécurité discrète ; l'hiver, les propriétés fermées doivent rester sous surveillance. Les chantiers de villas et de résidences y sont nombreux hors saison. Les marines, les paillotes et les campings de la côte accueillent foule en juillet et en août, puis l'arrière-pays, de Zonza à Levie, retrouve ses bergers et ses randonneurs ; les mariages et les fêtes de famille dans les domaines se multiplient au printemps et en septembre."
+      ],
+      "sites": [
+        [
+          "Villas du golfe de Porto-Vecchio",
+          "Propriétés, piscines et pontons : rondes discrètes l'été et pendant les absences."
+        ],
+        [
+          "Hôtels et ports d'Ajaccio et de Bonifacio",
+          "Accueil, contrôle des accès et rondes de nuit."
+        ],
+        [
+          "Chantiers de construction",
+          "Villas et résidences en travaux : garde des engins et des matériaux."
+        ]
+      ],
+      "metiers": {
+        "residence": "Villas de prestige du sud de l'île.",
+        "evenementiel": "Réceptions, mariages et festivals d'été.",
+        "chantier": "Garde des chantiers de villas hors saison.",
+        "cyno": "Rondes autour des propriétés isolées du maquis."
+      },
+      "villes": [
+        "Ajaccio",
+        "Porto-Vecchio",
+        "Bonifacio",
+        "Propriano",
+        "Sartène",
+        "Lecci"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous sécuriser un mariage dans une villa de Porto-Vecchio ?",
+          "Oui : accueil des invités, contrôle des accès, gestion des parkings et garde de nuit."
+        ],
+        [
+          "Pouvez-vous surveiller un chantier de villa l'hiver ?",
+          "Oui : rondes de nuit autour des engins, des matériaux et des accès."
+        ]
+      ],
+      "liens": [
+        [
+          "/securite-privee-toulon",
+          "Sécurité privée à Toulon"
+        ],
+        [
+          "/maitre-chien-villa-residence",
+          "Maître-chien pour villas et résidences"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-haute-corse",
+      "nom": "Haute-Corse",
+      "code": "2B",
+      "dans": "en Haute-Corse",
+      "description": "Sécurité privée en Haute-Corse : Bastia, Calvi, Corte, L'Île-Rousse, cap Corse et Balagne. Maîtres-chiens, agents et sécurité des festivals.",
+      "intro": [
+        "La Haute-Corse associe Bastia, premier port de l'île, ses quais et sa zone d'activités, la Balagne, de Calvi à L'Île-Rousse, ses villas, ses citadelles et ses festivals de musique, le cap Corse et ses marines, Corte, ville universitaire au cœur des montagnes, et la plaine orientale, ses vergers, ses vignes et ses campings.",
+        "Ports, festivals d'été, résidences de la Balagne et exploitations de la plaine : la sécurité y suit le rythme des saisons. Les vols de matériel agricole frappent aussi la plaine orientale. Les fêtes du vin, les foires rurales de l'intérieur et les grands rassemblements sportifs prolongent la saison jusqu'à l'automne, tandis que les villages de la Castagniccia et du Nebbio accueillent randonneurs et visiteurs."
+      ],
+      "sites": [
+        [
+          "Port et zone d'activités de Bastia",
+          "Quais, entrepôts et parkings : rondes cynophiles de nuit."
+        ],
+        [
+          "Festivals de Balagne",
+          "Scènes, parkings et matériel : accueil, filtrage et garde de nuit."
+        ],
+        [
+          "Plaine orientale",
+          "Vergers, caves, campings et exploitations : rondes pendant les récoltes et la fermeture."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Festivals de musique et fêtes d'été.",
+        "residence": "Villas de Balagne et du cap Corse.",
+        "cyno": "Rondes autour des entrepôts et des exploitations.",
+        "erp": "Accueil et sécurité des établissements touristiques."
+      },
+      "villes": [
+        "Bastia",
+        "Calvi",
+        "Corte",
+        "L'Île-Rousse",
+        "Saint-Florent",
+        "Aléria"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous sécuriser un festival en Balagne ?",
+          "Oui : accueil, contrôle des accès, gestion des flux et garde du matériel la nuit."
+        ],
+        [
+          "Venez-vous jusqu'à Bastia ?",
+          "Oui : nos équipes traversent depuis Toulon, transport et hébergement organisés par nos soins."
+        ]
+      ],
+      "liens": [
+        [
+          "/securite-privee-toulon",
+          "Sécurité privée à Toulon"
+        ],
+        [
+          "/grand-deplacement-securite-france",
+          "Grand déplacement partout en France"
+        ]
+      ]
+    }
+  ]
+}

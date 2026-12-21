@@ -6,9 +6,25 @@
 // Données : data/territoires/<région>.json (une région, ses départements, ses grandes villes). Aucun client cité :
 // « a déjà travaillé à » ne nomme que des villes, d'après les sites du logiciel.
 import { companyInfo, cnapsCompanies } from '../../data/mock';
+import auvergneRhoneAlpes from '../../data/territoires/auvergne-rhone-alpes.json';
+import bourgogneFrancheComte from '../../data/territoires/bourgogne-franche-comte.json';
+import bretagne from '../../data/territoires/bretagne.json';
+import centreValDeLoire from '../../data/territoires/centre-val-de-loire.json';
+import corse from '../../data/territoires/corse.json';
+import grandEst from '../../data/territoires/grand-est.json';
+import hautsDeFrance from '../../data/territoires/hauts-de-france.json';
+import ileDeFrance from '../../data/territoires/ile-de-france.json';
+import normandie from '../../data/territoires/normandie.json';
+import nouvelleAquitaine from '../../data/territoires/nouvelle-aquitaine.json';
+import occitanie from '../../data/territoires/occitanie.json';
+import paysDeLaLoire from '../../data/territoires/pays-de-la-loire.json';
+import provenceAlpesCoteDAzur from '../../data/territoires/provence-alpes-cote-d-azur.json';
 
-const fichiers = require.context('../../data/territoires', false, /\.json$/);
-const DONNEES = fichiers.keys().map((k) => fichiers(k));
+// Imports explicites (le pré-rendu ne lit pas les chargements de dossier de webpack) : un fichier par région.
+const DONNEES = [
+  auvergneRhoneAlpes, bourgogneFrancheComte, bretagne, centreValDeLoire, corse, grandEst, hautsDeFrance,
+  ileDeFrance, normandie, nouvelleAquitaine, occitanie, paysDeLaLoire, provenceAlpesCoteDAzur,
+];
 
 export const REGIONS_T = DONNEES.map((d) => d.region);
 const PAGES = [];

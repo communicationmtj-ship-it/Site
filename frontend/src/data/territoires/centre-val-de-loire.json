@@ -1,0 +1,413 @@
+{
+  "region": {
+    "slug": "/securite-privee-region-centre-val-de-loire",
+    "nom": "Centre-Val de Loire",
+    "dans": "en Centre-Val de Loire",
+    "titre": "Sécurité privée en Centre-Val de Loire | MTJ Sécurité Privée",
+    "description": "Sécurité privée en Centre-Val de Loire : maîtres-chiens, agents, SSIAP et événementiel à Orléans, Tours, Bourges, Chartres, Blois et dans les châteaux.",
+    "intro": [
+      "Le Centre-Val de Loire est la région des châteaux de la Loire, de Chambord à Chenonceau, des vignobles de Vouvray, de Sancerre et de Chinon, et des grandes plaines céréalières de la Beauce. Orléans et Tours accueillent universités, pharmacie, cosmétique et logistique ; Bourges et Vierzon, l'industrie de défense et la mécanique ; Chartres, sa cathédrale et la vallée de la cosmétique.",
+      "Nos équipes y interviennent en grand déplacement depuis Toulon. MTJ Sécurité Privée a déjà travaillé dans la région, notamment à Tours. Les plateformes logistiques le long des autoroutes vers Paris y sont parmi les plus nombreuses de France. L'été, les spectacles nocturnes des châteaux, les festivals de musique et les fêtes de la Loire rassemblent un large public venu de toute l'Europe."
+    ],
+    "sites": [
+      [
+        "Châteaux et domaines",
+        "Réceptions, spectacles nocturnes, parcs et dépendances : accueil, filtrage et rondes de nuit."
+      ],
+      [
+        "Plateformes logistiques",
+        "Entrepôts, quais et remorques autour d'Orléans, de Tours et de Chartres : rondes cynophiles."
+      ],
+      [
+        "Industrie et cosmétique",
+        "Ateliers, laboratoires et entrepôts : agents et rondes, selon les règles d'accès des sites."
+      ]
+    ],
+    "metiers": {
+      "cyno": "Rondes de nuit sur les grandes plateformes logistiques.",
+      "evenementiel": "Réceptions, festivals et spectacles dans les châteaux.",
+      "industrie": "Sites de la cosmétique, de la pharmacie et de la mécanique.",
+      "residence": "Domaines, manoirs et propriétés de la vallée."
+    },
+    "faq": [
+      [
+        "Intervenez-vous dans toute la région ?",
+        "Oui, en grand déplacement, d'Orléans à Tours et de Chartres à Bourges, transport et hébergement organisés par nos soins."
+      ],
+      [
+        "Pouvez-vous sécuriser une réception dans un château ?",
+        "Oui : accueil des invités, contrôle des accès, surveillance des parkings et garde de nuit."
+      ]
+    ],
+    "liens": [
+      [
+        "/maitre-chien-orleans",
+        "Maître-chien à Orléans"
+      ],
+      [
+        "/maitre-chien-tours",
+        "Maître-chien à Tours"
+      ]
+    ]
+  },
+  "departements": [
+    {
+      "slug": "/securite-privee-departement-cher",
+      "nom": "Cher",
+      "code": "18",
+      "dans": "dans le Cher",
+      "description": "Sécurité privée dans le Cher : maîtres-chiens et agents pour Bourges, Vierzon, Sancerre, Saint-Amand-Montrond, l'industrie et les festivals.",
+      "intro": [
+        "Le Cher s'organise autour de Bourges, sa cathédrale, son festival de musique du Printemps et son industrie de défense, et de Vierzon, ville de la mécanique et de la porcelaine. Le vignoble de Sancerre et de Menetou-Salon, la forêt de Tronçais voisine, les marais de Bourges et les châteaux de la route Jacques-Cœur complètent un département rural et industriel à la fois.",
+        "Grand festival, sites industriels sensibles et domaines viticoles : la sécurité y demande rigueur et discrétion. Les entrepôts le long de l'autoroute qui relie Paris à Clermont-Ferrand demandent aussi des rondes régulières."
+      ],
+      "sites": [
+        [
+          "Festival de Bourges",
+          "Scènes, salles, rues et parkings : accueil, palpation, filtrage, garde du matériel."
+        ],
+        [
+          "Industrie de Bourges et de Vierzon",
+          "Ateliers, entrepôts, parkings : rondes, selon les règles de sûreté des sites."
+        ],
+        [
+          "Vignoble de Sancerre",
+          "Caves, chais et stocks : rondes et contrôle des fermetures."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Festival de musique et grands rassemblements.",
+        "industrie": "Sites de défense et de mécanique, avec des agents formés aux consignes.",
+        "cyno": "Rondes autour des caves et des entrepôts."
+      },
+      "villes": [
+        "Bourges",
+        "Vierzon",
+        "Saint-Amand-Montrond",
+        "Sancerre",
+        "Aubigny-sur-Nère",
+        "Mehun-sur-Yèvre"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous renforcer la sécurité d'un festival à Bourges ?",
+          "Oui : accueil, palpation, filtrage, contrôle des abords et garde du matériel la nuit."
+        ],
+        [
+          "Venez-vous jusque dans le Cher ?",
+          "Oui, en grand déplacement, comme pour nos missions de Tours et de Limoges."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-orleans",
+          "Maître-chien à Orléans"
+        ],
+        [
+          "/maitre-chien-tours",
+          "Maître-chien à Tours"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-eure-et-loir",
+      "nom": "Eure-et-Loir",
+      "code": "28",
+      "dans": "en Eure-et-Loir",
+      "description": "Sécurité privée en Eure-et-Loir : Chartres, Dreux, Châteaudun, Beauce, cosmétique et logistique. Maîtres-chiens et agents.",
+      "intro": [
+        "L'Eure-et-Loir est le grenier de la France : la Beauce, ses silos et ses coopératives, s'étend à perte de vue autour de Chartres et de Châteaudun. Chartres, sa cathédrale et ses illuminations attirent les visiteurs ; sa vallée de la cosmétique rassemble parfumeurs et laboratoires ; Dreux et Nogent-le-Rotrou, aux portes de la Normandie et du Perche, vivent de l'industrie et de la logistique.",
+        "Silos isolés, plateformes le long de l'autoroute de Paris et laboratoires : les sites sont nombreux à rester seuls la nuit. Les vols de carburant et de matériel agricole frappent régulièrement les exploitations. Le Perche et ses manoirs, à l'ouest, attirent les propriétaires de résidences secondaires venus de Paris, tandis que le festival des illuminations et les grands salons de Chartres font venir de nombreux visiteurs."
+      ],
+      "sites": [
+        [
+          "Silos et coopératives",
+          "Stocks de grains, engins et carburant : rondes cynophiles de nuit."
+        ],
+        [
+          "Vallée de la cosmétique",
+          "Laboratoires et entrepôts : agents et rondes, selon les règles des sites."
+        ],
+        [
+          "Plateformes logistiques",
+          "Entrepôts et quais autour de Chartres : rondes autour des bâtiments."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des silos et des entrepôts isolés.",
+        "industrie": "Laboratoires de la cosmétique et sites agroalimentaires.",
+        "evenementiel": "Illuminations, fêtes et grands rassemblements de Chartres."
+      },
+      "villes": [
+        "Chartres",
+        "Dreux",
+        "Châteaudun",
+        "Lucé",
+        "Nogent-le-Rotrou",
+        "Vernouillet"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller un silo isolé ?",
+          "Oui : rondes cynophiles de nuit autour des cellules, des engins et des cuves de carburant."
+        ],
+        [
+          "Venez-vous jusqu'à Chartres ?",
+          "Oui, en grand déplacement, comme pour nos missions de Paris et d'Orléans."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-orleans",
+          "Maître-chien à Orléans"
+        ],
+        [
+          "/maitre-chien-paris",
+          "Maître-chien à Paris"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-indre",
+      "nom": "Indre",
+      "code": "36",
+      "dans": "dans l'Indre",
+      "description": "Sécurité privée dans l'Indre : maîtres-chiens et agents pour Châteauroux, Issoudun, Le Blanc, la Brenne et les sites isolés.",
+      "intro": [
+        "L'Indre est le pays de George Sand, de la vallée Noire et de la Brenne, aux mille étangs. Châteauroux, sa préfecture, accueille un aéroport de fret et d'essais, une zone logistique et un grand centre de tir sportif ; Issoudun, Le Blanc et La Châtre vivent de l'industrie, de l'agriculture et du tourisme vert.",
+        "Département rural, peu peuplé, aux exploitations et aux propriétés isolées : la ronde cynophile y est souvent la présence la plus utile la nuit. Les étangs de la Brenne et leurs maisons attirent pêcheurs et visiteurs. Le festival de musique de Nohant et les grandes foires agricoles rythment la belle saison."
+      ],
+      "sites": [
+        [
+          "Zone aéroportuaire et logistique",
+          "Entrepôts, hangars et parkings : rondes de nuit et contrôle des accès."
+        ],
+        [
+          "Exploitations et étangs de la Brenne",
+          "Matériel, carburant et bâtiments : rondes cynophiles."
+        ],
+        [
+          "Fêtes et compétitions",
+          "Compétitions sportives et festivals d'été : accueil et filtrage."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des exploitations et des propriétés isolées.",
+        "evenementiel": "Compétitions sportives et fêtes d'été.",
+        "industrie": "Entrepôts et sites de la zone aéroportuaire."
+      },
+      "villes": [
+        "Châteauroux",
+        "Issoudun",
+        "Le Blanc",
+        "La Châtre",
+        "Argenton-sur-Creuse",
+        "Déols"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller une propriété dans la Brenne ?",
+          "Oui : rondes de nuit à la fréquence convenue avec vous, et compte rendu après chaque passage."
+        ],
+        [
+          "Venez-vous jusque dans l'Indre ?",
+          "Oui, en grand déplacement, comme pour nos missions de Limoges et de Tours."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-limoges",
+          "Maître-chien à Limoges"
+        ],
+        [
+          "/maitre-chien-tours",
+          "Maître-chien à Tours"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-indre-et-loire",
+      "nom": "Indre-et-Loire",
+      "code": "37",
+      "dans": "en Indre-et-Loire",
+      "description": "Sécurité privée en Indre-et-Loire : Tours, Amboise, Chinon, Loches, Chenonceau, vignobles de Vouvray. Maîtres-chiens, agents et événementiel.",
+      "intro": [
+        "L'Indre-et-Loire, c'est la Touraine : Tours, ses universités, ses hôpitaux et ses grands salons, les châteaux d'Amboise, de Chenonceau, de Villandry et d'Azay-le-Rideau, les vignobles de Vouvray, de Chinon et de Bourgueil, et la cité médiévale de Loches. La pharmacie, l'électronique et la logistique font vivre l'agglomération tourangelle.",
+        "MTJ Sécurité Privée a déjà travaillé dans le département, à Tours et à La Chapelle-Blanche-Saint-Martin. Châteaux, caves et entrepôts : la Touraine demande des équipes capables de passer d'une réception à une ronde de nuit. Les fêtes de la musique, les grands marchés aux vins et les salons du parc des expositions de Tours attirent un public venu de toute la région."
+      ],
+      "sites": [
+        [
+          "Châteaux et réceptions",
+          "Accueil des invités, contrôle des accès, garde des parcs et des dépendances."
+        ],
+        [
+          "Caves et vignobles",
+          "Stocks de vins, caves troglodytiques et matériel : rondes et contrôle des fermetures."
+        ],
+        [
+          "Plateformes de l'agglomération tourangelle",
+          "Entrepôts et quais : rondes cynophiles de nuit."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Réceptions, mariages, festivals et salons.",
+        "cyno": "Rondes autour des caves et des entrepôts.",
+        "ssiap": "Sécurité incendie des hôpitaux, des hôtels et des salles.",
+        "residence": "Manoirs et propriétés de la vallée."
+      },
+      "villes": [
+        "Tours",
+        "Joué-lès-Tours",
+        "Amboise",
+        "Chinon",
+        "Loches",
+        "La Chapelle-Blanche-Saint-Martin"
+      ],
+      "deja": [
+        "Tours",
+        "La Chapelle-Blanche-Saint-Martin"
+      ],
+      "faq": [
+        [
+          "Avez-vous déjà travaillé en Touraine ?",
+          "Oui : MTJ Sécurité Privée y a déjà travaillé, à Tours et dans le sud du département."
+        ],
+        [
+          "Pouvez-vous garder une cave troglodytique ?",
+          "Oui : rondes de nuit autour des entrées, des portes et des stocks."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-tours",
+          "Maître-chien à Tours"
+        ],
+        [
+          "/maitre-chien-poitiers",
+          "Maître-chien à Poitiers"
+        ],
+        [
+          "/maitre-chien-orleans",
+          "Maître-chien à Orléans"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-loir-et-cher",
+      "nom": "Loir-et-Cher",
+      "code": "41",
+      "dans": "en Loir-et-Cher",
+      "description": "Sécurité privée en Loir-et-Cher : Blois, Chambord, Cheverny, Vendôme, Romorantin, Sologne. Maîtres-chiens, agents et sécurité des châteaux.",
+      "intro": [
+        "Le Loir-et-Cher accueille Chambord, Blois, Cheverny et Chaumont-sur-Loire, son festival des jardins, ainsi que le grand parc zoologique de Saint-Aignan. Au sud, la Sologne, ses forêts, ses étangs et ses grandes propriétés de chasse ; au nord, Vendôme et la vallée du Loir ; au centre, Romorantin et son industrie.",
+        "Châteaux très visités, propriétés de Sologne fermées une partie de l'année et grands domaines : la surveillance y demande discrétion et rondes longues. Les spectacles et festivals d'été attirent un public nombreux. Les forêts de Russy et de Boulogne, les vignobles de Cheverny et de Touraine et les stations fruitières de la vallée du Cher complètent le paysage. Les chasses, les mariages et les séminaires dans les domaines demandent aussi accueil et gardiennage."
+      ],
+      "sites": [
+        [
+          "Châteaux et spectacles",
+          "Visites, spectacles nocturnes et réceptions : accueil, filtrage, garde de nuit."
+        ],
+        [
+          "Propriétés de Sologne",
+          "Domaines, pavillons de chasse et dépendances : rondes discrètes pendant les absences."
+        ],
+        [
+          "Parc zoologique et sites de loisirs",
+          "Accueil des visiteurs, contrôle des parkings et surveillance de nuit."
+        ]
+      ],
+      "metiers": {
+        "residence": "Domaines et propriétés de Sologne.",
+        "evenementiel": "Spectacles, festivals et réceptions dans les châteaux.",
+        "cyno": "Rondes cynophiles autour des grands domaines."
+      },
+      "villes": [
+        "Blois",
+        "Vendôme",
+        "Romorantin-Lanthenay",
+        "Chambord",
+        "Saint-Aignan",
+        "Mer"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller un domaine de Sologne ?",
+          "Oui : rondes cynophiles de nuit autour des bâtiments, des accès et des clôtures."
+        ],
+        [
+          "Pouvez-vous sécuriser un spectacle nocturne dans un château ?",
+          "Oui : accueil, filtrage, gestion des flux et garde du matériel."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-orleans",
+          "Maître-chien à Orléans"
+        ],
+        [
+          "/maitre-chien-tours",
+          "Maître-chien à Tours"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-loiret",
+      "nom": "Loiret",
+      "code": "45",
+      "dans": "dans le Loiret",
+      "description": "Sécurité privée dans le Loiret : Orléans, Montargis, Gien, Pithiviers, plateformes logistiques et cosmétique. Maîtres-chiens, agents, SSIAP.",
+      "intro": [
+        "Le Loiret s'organise autour d'Orléans, de ses fêtes johanniques, de son université et de sa métropole, l'un des grands carrefours logistiques de France le long des autoroutes vers Paris. La cosmétique, la pharmacie et l'agroalimentaire y sont très présentes ; Montargis, Gien et sa faïencerie, Pithiviers et la Sologne du nord complètent le département.",
+        "Entrepôts géants, laboratoires et fêtes populaires : nos équipes s'adaptent à chacun. La forêt d'Orléans, l'une des plus grandes forêts domaniales de France, entoure de nombreux sites isolés."
+      ],
+      "sites": [
+        [
+          "Plateformes logistiques",
+          "Entrepôts, quais, remorques et parkings : rondes cynophiles de nuit."
+        ],
+        [
+          "Cosmétique et pharmacie",
+          "Laboratoires et usines : agents et rondes, selon les règles des sites."
+        ],
+        [
+          "Fêtes et grands rassemblements d'Orléans",
+          "Fêtes johanniques, festivals et salons : accueil et filtrage."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes de nuit sur les grandes plateformes logistiques.",
+        "industrie": "Laboratoires et sites de la cosmétique.",
+        "evenementiel": "Fêtes, festivals et salons de la métropole.",
+        "ssiap": "Sécurité incendie des centres commerciaux et des établissements de santé."
+      },
+      "villes": [
+        "Orléans",
+        "Montargis",
+        "Gien",
+        "Pithiviers",
+        "Fleury-les-Aubrais",
+        "Saran"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous garder un entrepôt près d'Orléans le week-end ?",
+          "Oui : rondes cynophiles du vendredi soir au lundi matin."
+        ],
+        [
+          "Venez-vous jusqu'à Orléans ?",
+          "Oui, en grand déplacement, transport et hébergement organisés par nos soins."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-orleans",
+          "Maître-chien à Orléans"
+        ],
+        [
+          "/maitre-chien-paris",
+          "Maître-chien à Paris"
+        ]
+      ]
+    }
+  ]
+}

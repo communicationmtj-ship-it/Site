@@ -155,3 +155,11 @@ def test_blocs_communs_sans_invention():
     sans_commentaires = "\n".join(l for l in code.splitlines() if not l.strip().startswith("//"))
     for mot in ("avis", "certifi", "leader", "garanti", "minutes", "nos clients"):
         assert mot not in sans_commentaires.lower(), mot
+
+
+def test_chaque_fichier_de_region_est_importe():
+    """Le pré-rendu ne connaît pas require.context : chaque fichier de région est importé à la main."""
+    code = (FRONT / "src" / "pages" / "seo" / "territoires.js").read_text(encoding="utf-8")
+    assert "require.context" not in code
+    for f in DONNEES.glob("*.json"):
+        assert f"from '../../data/territoires/{f.name}'" in code, f.name

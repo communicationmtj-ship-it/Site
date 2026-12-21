@@ -1,0 +1,534 @@
+{
+  "region": {
+    "slug": "/securite-privee-region-bourgogne-franche-comte",
+    "nom": "Bourgogne-Franche-Comté",
+    "dans": "en Bourgogne-Franche-Comté",
+    "titre": "Sécurité privée Bourgogne-Franche-Comté | MTJ Sécurité Privée",
+    "description": "Sécurité privée en Bourgogne-Franche-Comté : maîtres-chiens, agents, SSIAP et événementiel à Dijon, Besançon, Beaune, Belfort, Chalon et Auxerre.",
+    "intro": [
+      "La Bourgogne-Franche-Comté réunit les grands vignobles de la Côte de Nuits, de la Côte de Beaune et de Chablis, l'horlogerie et la microtechnique du Doubs, l'automobile de Sochaux et de Montbéliard, l'énergie de Belfort, les forêts et les fromageries du Jura, et les canaux et les bocages de la Nièvre et de la Saône-et-Loire. Dijon et Besançon en sont les deux grandes villes.",
+      "Nos équipes y interviennent en grand déplacement depuis Toulon. MTJ Sécurité Privée a déjà travaillé dans la région, notamment à Dijon. Ventes de vins, grands festivals et sites industriels : la région demande des métiers très variés. Les stations du massif jurassien, les lacs du Morvan et les canaux de Bourgogne attirent aussi de nombreux visiteurs, été comme hiver."
+    ],
+    "sites": [
+      [
+        "Vignobles et maisons de vin",
+        "Caves, cuveries et stocks de grands crus : rondes de nuit et contrôle des fermetures."
+      ],
+      [
+        "Industrie automobile et énergie",
+        "Usines, entrepôts et parkings du nord Franche-Comté : rondes, selon les règles d'accès des sites."
+      ],
+      [
+        "Festivals et grandes ventes",
+        "Ventes de vins, festivals de musique, salons : accueil, filtrage et garde du matériel."
+      ]
+    ],
+    "metiers": {
+      "cyno": "Rondes de nuit autour des caves, des entrepôts et des usines.",
+      "evenementiel": "Ventes de vins, festivals et salons.",
+      "industrie": "Sites de l'automobile, de l'énergie et de la microtechnique.",
+      "residence": "Domaines et propriétés viticoles."
+    },
+    "faq": [
+      [
+        "Intervenez-vous dans toute la région ?",
+        "Oui, en grand déplacement, de Dijon à Besançon et d'Auxerre à Belfort, transport et hébergement organisés par nos soins."
+      ],
+      [
+        "Pouvez-vous surveiller des caves de grands crus ?",
+        "Oui : rondes cynophiles de nuit, contrôle des portes et des fermetures, à la fréquence convenue avec vous."
+      ]
+    ],
+    "liens": [
+      [
+        "/maitre-chien-dijon",
+        "Maître-chien à Dijon"
+      ],
+      [
+        "/maitre-chien-besancon",
+        "Maître-chien à Besançon"
+      ]
+    ]
+  },
+  "departements": [
+    {
+      "slug": "/securite-privee-departement-cote-d-or",
+      "nom": "Côte-d'Or",
+      "code": "21",
+      "dans": "en Côte-d'Or",
+      "description": "Sécurité privée en Côte-d'Or : Dijon, Beaune, Nuits-Saint-Georges, Chevigny-Saint-Sauveur, grands crus et salons. Maîtres-chiens et agents.",
+      "intro": [
+        "La Côte-d'Or associe Dijon, capitale des ducs de Bourgogne, ville universitaire, de congrès et de grands salons, et la Côte, de Nuits-Saint-Georges à Beaune, où s'alignent des vignes et des caves parmi les plus prestigieuses du monde. La grande vente aux enchères des Hospices de Beaune, les salons gastronomiques et les fêtes du vin attirent un public international.",
+        "MTJ Sécurité Privée a déjà travaillé en Côte-d'Or, à Dijon et à Chevigny-Saint-Sauveur. Caves de grands crus, zones d'activités de l'agglomération dijonnaise et grands rendez-vous : chacun demande sa propre organisation. Le nord du département, autour de Montbard et de Châtillon, reste rural et industriel."
+      ],
+      "sites": [
+        [
+          "Caves et domaines de la Côte",
+          "Stocks de bouteilles de grande valeur, cuveries et matériel : rondes de nuit et contrôle des fermetures."
+        ],
+        [
+          "Salons et grandes ventes",
+          "Ventes aux enchères, foires gastronomiques et congrès : accueil, filtrage, garde du matériel."
+        ],
+        [
+          "Zones d'activités dijonnaises",
+          "Entrepôts, ateliers et parkings : rondes cynophiles de nuit."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des caves et des domaines de la Côte.",
+        "evenementiel": "Ventes de vins, foires et congrès.",
+        "ssiap": "Sécurité incendie des hôtels, des salles et du parc des expositions.",
+        "industrie": "Entrepôts et sites agroalimentaires."
+      },
+      "villes": [
+        "Dijon",
+        "Beaune",
+        "Nuits-Saint-Georges",
+        "Chevigny-Saint-Sauveur",
+        "Montbard",
+        "Châtillon-sur-Seine"
+      ],
+      "deja": [
+        "Dijon",
+        "Chevigny-Saint-Sauveur"
+      ],
+      "faq": [
+        [
+          "Avez-vous déjà travaillé en Côte-d'Or ?",
+          "Oui : MTJ Sécurité Privée y a déjà travaillé, à Dijon et à Chevigny-Saint-Sauveur."
+        ],
+        [
+          "Pouvez-vous sécuriser une grande vente de vins ?",
+          "Oui : accueil des acheteurs, contrôle des accès, garde des lots et rondes de nuit."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-dijon",
+          "Maître-chien à Dijon"
+        ],
+        [
+          "/maitre-chien-besancon",
+          "Maître-chien à Besançon"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-doubs",
+      "nom": "Doubs",
+      "code": "25",
+      "dans": "dans le Doubs",
+      "description": "Sécurité privée dans le Doubs : Besançon, Montbéliard, Pontarlier, Morteau, horlogerie et automobile. Maîtres-chiens, agents et SSIAP.",
+      "intro": [
+        "Le Doubs associe Besançon, sa citadelle, ses universités et son pôle de microtechnique, le pays de Montbéliard et ses grandes usines automobiles, et le haut Doubs, de Pontarlier à Morteau, pays de l'horlogerie, du comté et des stations du Jura. La Suisse voisine attire chaque jour de nombreux salariés frontaliers.",
+        "Ateliers de précision aux stocks de grande valeur, usines tournant en équipes et fromageries isolées : la sécurité y demande des rondes sérieuses. Les festivals de musique de Besançon et de Montbéliard attirent aussi un large public. Les marchés de Noël et la foire comtoise complètent le calendrier."
+      ],
+      "sites": [
+        [
+          "Horlogerie et microtechnique",
+          "Ateliers, coffres et stocks de pièces : rondes de nuit et contrôle des accès."
+        ],
+        [
+          "Usines automobiles",
+          "Parkings, entrepôts et zones de stockage : rondes, selon les règles des sites."
+        ],
+        [
+          "Fromageries et stations du haut Doubs",
+          "Caves d'affinage, résidences et garages : rondes cynophiles."
+        ]
+      ],
+      "metiers": {
+        "industrie": "Ateliers d'horlogerie et sites automobiles.",
+        "cyno": "Rondes autour des ateliers et des fromageries isolées.",
+        "evenementiel": "Festivals et salons de Besançon et de Montbéliard.",
+        "ssiap": "Sécurité incendie des établissements de santé et des salles."
+      },
+      "villes": [
+        "Besançon",
+        "Montbéliard",
+        "Pontarlier",
+        "Audincourt",
+        "Morteau",
+        "Valdahon"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller un atelier d'horlogerie ?",
+          "Oui : rondes de nuit, contrôle des accès et des fermetures, en lien avec vos consignes de sûreté."
+        ],
+        [
+          "Venez-vous jusqu'à Besançon ?",
+          "Oui, en grand déplacement, transport et hébergement organisés par nos soins."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-besancon",
+          "Maître-chien à Besançon"
+        ],
+        [
+          "/maitre-chien-mulhouse",
+          "Maître-chien à Mulhouse"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-jura",
+      "nom": "Jura",
+      "code": "39",
+      "dans": "dans le Jura",
+      "description": "Sécurité privée dans le Jura : Lons-le-Saunier, Dole, Saint-Claude, Les Rousses, vins jaunes et fromageries. Maîtres-chiens et agents.",
+      "intro": [
+        "Le Jura est un département de forêts, de lacs et de savoir-faire : les vins jaunes d'Arbois et de Château-Chalon, le comté et le morbier, la lunetterie de Morez, la pipe et le diamant de Saint-Claude, le jouet de Moirans. Lons-le-Saunier et Dole, ville natale de Pasteur, concentrent services et entreprises ; la station des Rousses accueille skieurs et randonneurs.",
+        "Ateliers isolés au fond des vallées, caves, fromageries et chalets : les sites restent souvent seuls la nuit. La région des lacs attire de nombreux vacanciers l'été. Les percées du vin jaune et les foires du comté rassemblent des foules chaque hiver."
+      ],
+      "sites": [
+        [
+          "Ateliers des vallées",
+          "Lunetterie, plasturgie et jouet : rondes de nuit pendant les arrêts."
+        ],
+        [
+          "Caves et fromageries",
+          "Stocks de vins et de fromages, matériel : rondes et contrôle des fermetures."
+        ],
+        [
+          "Stations et lacs",
+          "Résidences, campings et garages d'engins : surveillance pendant les saisons et les fermetures."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des ateliers et des fromageries isolées.",
+        "industrie": "Sites de la lunetterie et de la plasturgie.",
+        "residence": "Chalets et maisons de vacances."
+      },
+      "villes": [
+        "Lons-le-Saunier",
+        "Dole",
+        "Saint-Claude",
+        "Champagnole",
+        "Morez",
+        "Arbois"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller un chalet aux Rousses ?",
+          "Oui : rondes de nuit autour du chalet et de ses accès, à la fréquence convenue avec vous."
+        ],
+        [
+          "Venez-vous jusque dans le Jura ?",
+          "Oui, en grand déplacement, comme pour nos missions de Besançon et d'Annecy."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-besancon",
+          "Maître-chien à Besançon"
+        ],
+        [
+          "/maitre-chien-annecy",
+          "Maître-chien à Annecy"
+        ],
+        [
+          "/maitre-chien-dijon",
+          "Maître-chien à Dijon"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-nievre",
+      "nom": "Nièvre",
+      "code": "58",
+      "dans": "dans la Nièvre",
+      "description": "Sécurité privée dans la Nièvre : Nevers, Cosne-sur-Loire, Clamecy, circuit de Magny-Cours, Morvan. Maîtres-chiens, agents et événementiel.",
+      "intro": [
+        "La Nièvre associe Nevers et sa faïence, le circuit automobile de Magny-Cours et ses grandes courses, les vignobles de Pouilly-sur-Loire, le canal du Nivernais et le parc naturel du Morvan, ses lacs et ses forêts. Département rural, il vit de l'élevage charolais, du bois et du tourisme vert.",
+        "Grandes courses automobiles, propriétés isolées et scieries : la sécurité doit aller des tribunes aux forêts. Les lacs du Morvan attirent baigneurs et pêcheurs l'été. Les bords de Loire, de Decize à Cosne, accueillent campings, bases nautiques et festivals de plein air, et les foires charolaises rassemblent éleveurs et acheteurs venus de toute la France."
+      ],
+      "sites": [
+        [
+          "Circuit et grandes courses",
+          "Paddocks, tribunes, campings et parkings : accueil, filtrage et garde de nuit."
+        ],
+        [
+          "Forêts et scieries du Morvan",
+          "Stocks de bois et engins : rondes cynophiles de nuit."
+        ],
+        [
+          "Vignobles de Pouilly",
+          "Caves et matériel : rondes et contrôle des fermetures."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Courses automobiles et motos, festivals d'été.",
+        "cyno": "Rondes autour des scieries et des propriétés isolées.",
+        "residence": "Maisons et propriétés du Morvan."
+      },
+      "villes": [
+        "Nevers",
+        "Cosne-Cours-sur-Loire",
+        "Decize",
+        "Clamecy",
+        "Magny-Cours",
+        "Pouilly-sur-Loire"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous garder un paddock la nuit ?",
+          "Oui : rondes cynophiles et contrôle des accès, de la fermeture au lendemain matin."
+        ],
+        [
+          "Venez-vous jusque dans la Nièvre ?",
+          "Oui, en grand déplacement, comme pour nos missions de Dijon et d'Orléans."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-dijon",
+          "Maître-chien à Dijon"
+        ],
+        [
+          "/maitre-chien-orleans",
+          "Maître-chien à Orléans"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-haute-saone",
+      "nom": "Haute-Saône",
+      "code": "70",
+      "dans": "en Haute-Saône",
+      "description": "Sécurité privée en Haute-Saône : maîtres-chiens et agents pour Vesoul, Lure, Luxeuil-les-Bains, Gray et les sites isolés du plateau.",
+      "intro": [
+        "La Haute-Saône est un département de forêts, d'étangs et de petites villes : Vesoul, sa préfecture, et son grand centre de pièces automobiles, Lure et Luxeuil-les-Bains, ville thermale à côté de sa base aérienne, Gray au bord de la Saône. Le plateau des Mille Étangs et les Vosges saônoises attirent les randonneurs.",
+        "Entrepôts de pièces, ateliers et exploitations isolées : la ronde cynophile y est la présence la plus utile la nuit. Les chapelles, les foires et les fêtes de village animent la belle saison. Les forêts domaniales et les scieries du plateau fournissent une grande part du bois de la région."
+      ],
+      "sites": [
+        [
+          "Entrepôts de pièces automobiles",
+          "Stocks, quais et parkings : rondes cynophiles de nuit."
+        ],
+        [
+          "Ateliers et scieries",
+          "Machines, stocks de bois et engins : rondes pendant les arrêts."
+        ],
+        [
+          "Établissements thermaux",
+          "Accueil, sécurité incendie et surveillance de nuit."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des entrepôts et des scieries.",
+        "industrie": "Sites logistiques et ateliers.",
+        "ssiap": "Sécurité incendie des établissements thermaux et des hôtels."
+      },
+      "villes": [
+        "Vesoul",
+        "Lure",
+        "Luxeuil-les-Bains",
+        "Gray",
+        "Héricourt",
+        "Port-sur-Saône"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous garder un entrepôt près de Vesoul ?",
+          "Oui : rondes cynophiles de nuit et de week-end autour des quais et des clôtures."
+        ],
+        [
+          "Venez-vous jusqu'en Haute-Saône ?",
+          "Oui, en grand déplacement, comme pour nos missions de Besançon et de Mulhouse."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-besancon",
+          "Maître-chien à Besançon"
+        ],
+        [
+          "/maitre-chien-mulhouse",
+          "Maître-chien à Mulhouse"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-saone-et-loire",
+      "nom": "Saône-et-Loire",
+      "code": "71",
+      "dans": "en Saône-et-Loire",
+      "description": "Sécurité privée en Saône-et-Loire : Chalon-sur-Saône, Mâcon, Le Creusot, Montceau, Autun, vignobles. Maîtres-chiens, agents et événementiel.",
+      "intro": [
+        "La Saône-et-Loire associe Chalon-sur-Saône, son port fluvial et son festival des arts de la rue, Mâcon et ses vignobles, le Creusot et Montceau-les-Mines, berceau de la métallurgie et de l'énergie, Autun et ses vestiges romains, Cluny et son abbaye, et le Charolais, pays d'élevage.",
+        "Usines lourdes, plateformes le long de l'autoroute du Soleil, vignobles et grands festivals : les besoins de sécurité y sont nombreux. Les vins de la Côte chalonnaise et du Mâconnais comptent aussi des caves de grande valeur. La Bresse bourguignonne et ses volailles, la Roche de Solutré et les voies vertes attirent les promeneurs dès le printemps."
+      ],
+      "sites": [
+        [
+          "Industrie du Creusot et de Montceau",
+          "Ateliers, entrepôts et parkings : rondes, selon les règles d'accès des sites."
+        ],
+        [
+          "Plateformes de l'autoroute du Soleil",
+          "Entrepôts et transporteurs autour de Chalon et de Mâcon : rondes cynophiles."
+        ],
+        [
+          "Festivals et fêtes",
+          "Arts de la rue, fêtes du vin et salons : accueil, filtrage et garde du matériel."
+        ]
+      ],
+      "metiers": {
+        "industrie": "Sites de la métallurgie et de l'énergie.",
+        "cyno": "Rondes de nuit sur les plateformes logistiques.",
+        "evenementiel": "Festival des arts de la rue et fêtes du vin.",
+        "chantier": "Garde des chantiers industriels et routiers."
+      },
+      "villes": [
+        "Chalon-sur-Saône",
+        "Mâcon",
+        "Le Creusot",
+        "Montceau-les-Mines",
+        "Autun",
+        "Paray-le-Monial"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous sécuriser un festival à Chalon-sur-Saône ?",
+          "Oui : accueil, contrôle des accès, gestion des flux et garde du matériel la nuit."
+        ],
+        [
+          "Venez-vous jusqu'au Creusot ?",
+          "Oui, en grand déplacement, comme pour nos missions de Dijon et de Lyon."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-dijon",
+          "Maître-chien à Dijon"
+        ],
+        [
+          "/maitre-chien-lyon",
+          "Maître-chien à Lyon"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-yonne",
+      "nom": "Yonne",
+      "code": "89",
+      "dans": "dans l'Yonne",
+      "description": "Sécurité privée dans l'Yonne : Auxerre, Sens, Chablis, Avallon, Pont-sur-Yonne et la vallée de l'Yonne. Maîtres-chiens et agents.",
+      "intro": [
+        "Porte de la Bourgogne au sud de Paris, l'Yonne associe Auxerre et sa cathédrale, Sens et son marché couvert, les vignobles de Chablis et de l'Auxerrois, Avallon et Vézelay au pied du Morvan, et la vallée de l'Yonne, bordée de zones d'activités et de plateformes logistiques le long de l'autoroute.",
+        "MTJ Sécurité Privée a déjà travaillé dans le département, à Pont-sur-Yonne, au nord, près de Sens. Les caves de Chablis, les entrepôts de la vallée et les propriétés isolées demandent une présence régulière. La colline de Vézelay accueille aussi pèlerins et visiteurs toute l'année. Le canal de Bourgogne et le canal du Nivernais voient passer de nombreux bateaux de plaisance, tandis que le chantier médiéval de Guédelon, en Puisaye, attire des familles venues de toute la France."
+      ],
+      "sites": [
+        [
+          "Caves de Chablis et de l'Auxerrois",
+          "Stocks de bouteilles et cuveries : rondes de nuit et contrôle des fermetures."
+        ],
+        [
+          "Zones d'activités de la vallée",
+          "Entrepôts et ateliers de Sens à Auxerre : rondes cynophiles."
+        ],
+        [
+          "Propriétés du Morvan et de la Puisaye",
+          "Maisons et domaines fermés une partie de l'année : rondes pendant les absences."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des caves et des entrepôts.",
+        "residence": "Maisons et domaines de la Puisaye et du Morvan.",
+        "evenementiel": "Fêtes du vin et festivals d'été."
+      },
+      "villes": [
+        "Auxerre",
+        "Sens",
+        "Joigny",
+        "Avallon",
+        "Chablis",
+        "Pont-sur-Yonne"
+      ],
+      "deja": [
+        "Pont-sur-Yonne"
+      ],
+      "faq": [
+        [
+          "Avez-vous déjà travaillé dans l'Yonne ?",
+          "Oui : MTJ Sécurité Privée y a déjà travaillé, à Pont-sur-Yonne."
+        ],
+        [
+          "Pouvez-vous surveiller une cave à Chablis ?",
+          "Oui : rondes de nuit autour de la cave, des portes et des stocks."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-dijon",
+          "Maître-chien à Dijon"
+        ],
+        [
+          "/maitre-chien-paris",
+          "Maître-chien à Paris"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-territoire-de-belfort",
+      "nom": "Territoire de Belfort",
+      "code": "90",
+      "dans": "dans le Territoire de Belfort",
+      "titre": "Sécurité privée Territoire de Belfort (90) | MTJ Sécurité Privée",
+      "description": "Sécurité privée dans le Territoire de Belfort : Belfort, Delle, Giromagny, industrie de l'énergie et grands festivals. Maîtres-chiens et agents.",
+      "intro": [
+        "Plus petit département de France métropolitaine hors Paris et sa petite couronne, le Territoire de Belfort est un grand pôle industriel : turbines, énergie et transport ferroviaire s'y fabriquent depuis longtemps. Belfort, son lion et sa citadelle, accueille chaque été un des plus grands festivals de rock de France ; Delle et Giromagny regardent vers la Suisse et les Vosges.",
+        "Grandes usines, festival et sites frontaliers : les besoins y sont concentrés sur un petit territoire. Le ballon d'Alsace, au nord, accueille skieurs et randonneurs. Les foires, les salons et les rencontres sportives de l'agglomération complètent la saison."
+      ],
+      "sites": [
+        [
+          "Industrie de l'énergie et du ferroviaire",
+          "Ateliers, entrepôts et parkings : rondes, selon les règles d'accès des sites."
+        ],
+        [
+          "Grand festival d'été",
+          "Scènes, campings et parkings : accueil, palpation, filtrage et garde du matériel."
+        ],
+        [
+          "Zones d'activités",
+          "Entrepôts et ateliers : rondes cynophiles de nuit."
+        ]
+      ],
+      "metiers": {
+        "industrie": "Sites de l'énergie et du ferroviaire.",
+        "evenementiel": "Grand festival de rock et fêtes d'été.",
+        "cyno": "Rondes de nuit autour des entrepôts et des ateliers."
+      },
+      "villes": [
+        "Belfort",
+        "Delle",
+        "Giromagny",
+        "Beaucourt",
+        "Valdoie",
+        "Bavilliers"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous renforcer la sécurité d'un grand festival ?",
+          "Oui : accueil, palpation, filtrage, contrôle des campings et garde du matériel la nuit."
+        ],
+        [
+          "Venez-vous jusqu'à Belfort ?",
+          "Oui, en grand déplacement, comme pour nos missions de Mulhouse et de Besançon."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-mulhouse",
+          "Maître-chien à Mulhouse"
+        ],
+        [
+          "/maitre-chien-besancon",
+          "Maître-chien à Besançon"
+        ]
+      ]
+    }
+  ]
+}

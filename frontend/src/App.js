@@ -56,6 +56,7 @@ const AnnecyPage = lazy(() => import("./pages/seo/AnnecyPage"));
 const SecteurLocalPage = lazy(() => import("./pages/seo/SecteurLocalPage"));
 // Pages « maître-chien » : nationale, par type de mission et par ville (lot 2 du référencement, 21/12/2026).
 const MaitreChienPage = lazy(() => import("./pages/seo/MaitreChienPage"));
+const TerritoirePage = lazy(() => import("./pages/seo/TerritoirePage"));
 
 const homeSchema = [
   {
@@ -325,6 +326,116 @@ export function AppContenu() {
           <Route path="/maitre-chien-rouen" element={<MaitreChienPage slug="/maitre-chien-rouen" />} />
           <Route path="/maitre-chien-le-havre" element={<MaitreChienPage slug="/maitre-chien-le-havre" />} />
           <Route path="/maitre-chien-amiens" element={<MaitreChienPage slug="/maitre-chien-amiens" />} />
+          <Route path="/securite-privee-region-auvergne-rhone-alpes" element={<TerritoirePage slug="/securite-privee-region-auvergne-rhone-alpes" />} />
+          <Route path="/securite-privee-departement-ain" element={<TerritoirePage slug="/securite-privee-departement-ain" />} />
+          <Route path="/securite-privee-departement-allier" element={<TerritoirePage slug="/securite-privee-departement-allier" />} />
+          <Route path="/securite-privee-departement-ardeche" element={<TerritoirePage slug="/securite-privee-departement-ardeche" />} />
+          <Route path="/securite-privee-departement-cantal" element={<TerritoirePage slug="/securite-privee-departement-cantal" />} />
+          <Route path="/securite-privee-departement-drome" element={<TerritoirePage slug="/securite-privee-departement-drome" />} />
+          <Route path="/securite-privee-departement-isere" element={<TerritoirePage slug="/securite-privee-departement-isere" />} />
+          <Route path="/securite-privee-departement-loire" element={<TerritoirePage slug="/securite-privee-departement-loire" />} />
+          <Route path="/securite-privee-departement-haute-loire" element={<TerritoirePage slug="/securite-privee-departement-haute-loire" />} />
+          <Route path="/securite-privee-departement-puy-de-dome" element={<TerritoirePage slug="/securite-privee-departement-puy-de-dome" />} />
+          <Route path="/securite-privee-departement-rhone" element={<TerritoirePage slug="/securite-privee-departement-rhone" />} />
+          <Route path="/securite-privee-departement-savoie" element={<TerritoirePage slug="/securite-privee-departement-savoie" />} />
+          <Route path="/securite-privee-departement-haute-savoie" element={<TerritoirePage slug="/securite-privee-departement-haute-savoie" />} />
+          <Route path="/securite-privee-region-bourgogne-franche-comte" element={<TerritoirePage slug="/securite-privee-region-bourgogne-franche-comte" />} />
+          <Route path="/securite-privee-departement-cote-d-or" element={<TerritoirePage slug="/securite-privee-departement-cote-d-or" />} />
+          <Route path="/securite-privee-departement-doubs" element={<TerritoirePage slug="/securite-privee-departement-doubs" />} />
+          <Route path="/securite-privee-departement-jura" element={<TerritoirePage slug="/securite-privee-departement-jura" />} />
+          <Route path="/securite-privee-departement-nievre" element={<TerritoirePage slug="/securite-privee-departement-nievre" />} />
+          <Route path="/securite-privee-departement-haute-saone" element={<TerritoirePage slug="/securite-privee-departement-haute-saone" />} />
+          <Route path="/securite-privee-departement-saone-et-loire" element={<TerritoirePage slug="/securite-privee-departement-saone-et-loire" />} />
+          <Route path="/securite-privee-departement-yonne" element={<TerritoirePage slug="/securite-privee-departement-yonne" />} />
+          <Route path="/securite-privee-departement-territoire-de-belfort" element={<TerritoirePage slug="/securite-privee-departement-territoire-de-belfort" />} />
+          <Route path="/securite-privee-region-bretagne" element={<TerritoirePage slug="/securite-privee-region-bretagne" />} />
+          <Route path="/securite-privee-departement-cotes-d-armor" element={<TerritoirePage slug="/securite-privee-departement-cotes-d-armor" />} />
+          <Route path="/securite-privee-departement-finistere" element={<TerritoirePage slug="/securite-privee-departement-finistere" />} />
+          <Route path="/securite-privee-departement-ille-et-vilaine" element={<TerritoirePage slug="/securite-privee-departement-ille-et-vilaine" />} />
+          <Route path="/securite-privee-departement-morbihan" element={<TerritoirePage slug="/securite-privee-departement-morbihan" />} />
+          <Route path="/securite-privee-region-centre-val-de-loire" element={<TerritoirePage slug="/securite-privee-region-centre-val-de-loire" />} />
+          <Route path="/securite-privee-departement-cher" element={<TerritoirePage slug="/securite-privee-departement-cher" />} />
+          <Route path="/securite-privee-departement-eure-et-loir" element={<TerritoirePage slug="/securite-privee-departement-eure-et-loir" />} />
+          <Route path="/securite-privee-departement-indre" element={<TerritoirePage slug="/securite-privee-departement-indre" />} />
+          <Route path="/securite-privee-departement-indre-et-loire" element={<TerritoirePage slug="/securite-privee-departement-indre-et-loire" />} />
+          <Route path="/securite-privee-departement-loir-et-cher" element={<TerritoirePage slug="/securite-privee-departement-loir-et-cher" />} />
+          <Route path="/securite-privee-departement-loiret" element={<TerritoirePage slug="/securite-privee-departement-loiret" />} />
+          <Route path="/securite-privee-region-corse" element={<TerritoirePage slug="/securite-privee-region-corse" />} />
+          <Route path="/securite-privee-departement-corse-du-sud" element={<TerritoirePage slug="/securite-privee-departement-corse-du-sud" />} />
+          <Route path="/securite-privee-departement-haute-corse" element={<TerritoirePage slug="/securite-privee-departement-haute-corse" />} />
+          <Route path="/securite-privee-region-grand-est" element={<TerritoirePage slug="/securite-privee-region-grand-est" />} />
+          <Route path="/securite-privee-departement-ardennes" element={<TerritoirePage slug="/securite-privee-departement-ardennes" />} />
+          <Route path="/securite-privee-departement-aube" element={<TerritoirePage slug="/securite-privee-departement-aube" />} />
+          <Route path="/securite-privee-departement-marne" element={<TerritoirePage slug="/securite-privee-departement-marne" />} />
+          <Route path="/securite-privee-departement-haute-marne" element={<TerritoirePage slug="/securite-privee-departement-haute-marne" />} />
+          <Route path="/securite-privee-departement-meurthe-et-moselle" element={<TerritoirePage slug="/securite-privee-departement-meurthe-et-moselle" />} />
+          <Route path="/securite-privee-departement-meuse" element={<TerritoirePage slug="/securite-privee-departement-meuse" />} />
+          <Route path="/securite-privee-departement-moselle" element={<TerritoirePage slug="/securite-privee-departement-moselle" />} />
+          <Route path="/securite-privee-departement-bas-rhin" element={<TerritoirePage slug="/securite-privee-departement-bas-rhin" />} />
+          <Route path="/securite-privee-departement-haut-rhin" element={<TerritoirePage slug="/securite-privee-departement-haut-rhin" />} />
+          <Route path="/securite-privee-departement-vosges" element={<TerritoirePage slug="/securite-privee-departement-vosges" />} />
+          <Route path="/securite-privee-strasbourg" element={<TerritoirePage slug="/securite-privee-strasbourg" />} />
+          <Route path="/securite-privee-region-hauts-de-france" element={<TerritoirePage slug="/securite-privee-region-hauts-de-france" />} />
+          <Route path="/securite-privee-departement-aisne" element={<TerritoirePage slug="/securite-privee-departement-aisne" />} />
+          <Route path="/securite-privee-departement-nord" element={<TerritoirePage slug="/securite-privee-departement-nord" />} />
+          <Route path="/securite-privee-departement-oise" element={<TerritoirePage slug="/securite-privee-departement-oise" />} />
+          <Route path="/securite-privee-departement-pas-de-calais" element={<TerritoirePage slug="/securite-privee-departement-pas-de-calais" />} />
+          <Route path="/securite-privee-departement-somme" element={<TerritoirePage slug="/securite-privee-departement-somme" />} />
+          <Route path="/securite-privee-region-ile-de-france" element={<TerritoirePage slug="/securite-privee-region-ile-de-france" />} />
+          <Route path="/securite-privee-departement-paris" element={<TerritoirePage slug="/securite-privee-departement-paris" />} />
+          <Route path="/securite-privee-departement-seine-et-marne" element={<TerritoirePage slug="/securite-privee-departement-seine-et-marne" />} />
+          <Route path="/securite-privee-departement-yvelines" element={<TerritoirePage slug="/securite-privee-departement-yvelines" />} />
+          <Route path="/securite-privee-departement-essonne" element={<TerritoirePage slug="/securite-privee-departement-essonne" />} />
+          <Route path="/securite-privee-departement-hauts-de-seine" element={<TerritoirePage slug="/securite-privee-departement-hauts-de-seine" />} />
+          <Route path="/securite-privee-departement-seine-saint-denis" element={<TerritoirePage slug="/securite-privee-departement-seine-saint-denis" />} />
+          <Route path="/securite-privee-departement-val-de-marne" element={<TerritoirePage slug="/securite-privee-departement-val-de-marne" />} />
+          <Route path="/securite-privee-departement-val-d-oise" element={<TerritoirePage slug="/securite-privee-departement-val-d-oise" />} />
+          <Route path="/securite-privee-region-normandie" element={<TerritoirePage slug="/securite-privee-region-normandie" />} />
+          <Route path="/securite-privee-departement-calvados" element={<TerritoirePage slug="/securite-privee-departement-calvados" />} />
+          <Route path="/securite-privee-departement-eure" element={<TerritoirePage slug="/securite-privee-departement-eure" />} />
+          <Route path="/securite-privee-departement-manche" element={<TerritoirePage slug="/securite-privee-departement-manche" />} />
+          <Route path="/securite-privee-departement-orne" element={<TerritoirePage slug="/securite-privee-departement-orne" />} />
+          <Route path="/securite-privee-departement-seine-maritime" element={<TerritoirePage slug="/securite-privee-departement-seine-maritime" />} />
+          <Route path="/securite-privee-region-nouvelle-aquitaine" element={<TerritoirePage slug="/securite-privee-region-nouvelle-aquitaine" />} />
+          <Route path="/securite-privee-departement-charente" element={<TerritoirePage slug="/securite-privee-departement-charente" />} />
+          <Route path="/securite-privee-departement-charente-maritime" element={<TerritoirePage slug="/securite-privee-departement-charente-maritime" />} />
+          <Route path="/securite-privee-departement-correze" element={<TerritoirePage slug="/securite-privee-departement-correze" />} />
+          <Route path="/securite-privee-departement-creuse" element={<TerritoirePage slug="/securite-privee-departement-creuse" />} />
+          <Route path="/securite-privee-departement-dordogne" element={<TerritoirePage slug="/securite-privee-departement-dordogne" />} />
+          <Route path="/securite-privee-departement-gironde" element={<TerritoirePage slug="/securite-privee-departement-gironde" />} />
+          <Route path="/securite-privee-departement-landes" element={<TerritoirePage slug="/securite-privee-departement-landes" />} />
+          <Route path="/securite-privee-departement-lot-et-garonne" element={<TerritoirePage slug="/securite-privee-departement-lot-et-garonne" />} />
+          <Route path="/securite-privee-departement-pyrenees-atlantiques" element={<TerritoirePage slug="/securite-privee-departement-pyrenees-atlantiques" />} />
+          <Route path="/securite-privee-departement-deux-sevres" element={<TerritoirePage slug="/securite-privee-departement-deux-sevres" />} />
+          <Route path="/securite-privee-departement-vienne" element={<TerritoirePage slug="/securite-privee-departement-vienne" />} />
+          <Route path="/securite-privee-departement-haute-vienne" element={<TerritoirePage slug="/securite-privee-departement-haute-vienne" />} />
+          <Route path="/securite-privee-region-occitanie" element={<TerritoirePage slug="/securite-privee-region-occitanie" />} />
+          <Route path="/securite-privee-departement-ariege" element={<TerritoirePage slug="/securite-privee-departement-ariege" />} />
+          <Route path="/securite-privee-departement-aude" element={<TerritoirePage slug="/securite-privee-departement-aude" />} />
+          <Route path="/securite-privee-departement-aveyron" element={<TerritoirePage slug="/securite-privee-departement-aveyron" />} />
+          <Route path="/securite-privee-departement-gard" element={<TerritoirePage slug="/securite-privee-departement-gard" />} />
+          <Route path="/securite-privee-departement-haute-garonne" element={<TerritoirePage slug="/securite-privee-departement-haute-garonne" />} />
+          <Route path="/securite-privee-departement-gers" element={<TerritoirePage slug="/securite-privee-departement-gers" />} />
+          <Route path="/securite-privee-departement-herault" element={<TerritoirePage slug="/securite-privee-departement-herault" />} />
+          <Route path="/securite-privee-departement-lot" element={<TerritoirePage slug="/securite-privee-departement-lot" />} />
+          <Route path="/securite-privee-departement-lozere" element={<TerritoirePage slug="/securite-privee-departement-lozere" />} />
+          <Route path="/securite-privee-departement-hautes-pyrenees" element={<TerritoirePage slug="/securite-privee-departement-hautes-pyrenees" />} />
+          <Route path="/securite-privee-departement-pyrenees-orientales" element={<TerritoirePage slug="/securite-privee-departement-pyrenees-orientales" />} />
+          <Route path="/securite-privee-departement-tarn" element={<TerritoirePage slug="/securite-privee-departement-tarn" />} />
+          <Route path="/securite-privee-departement-tarn-et-garonne" element={<TerritoirePage slug="/securite-privee-departement-tarn-et-garonne" />} />
+          <Route path="/securite-privee-region-pays-de-la-loire" element={<TerritoirePage slug="/securite-privee-region-pays-de-la-loire" />} />
+          <Route path="/securite-privee-departement-loire-atlantique" element={<TerritoirePage slug="/securite-privee-departement-loire-atlantique" />} />
+          <Route path="/securite-privee-departement-maine-et-loire" element={<TerritoirePage slug="/securite-privee-departement-maine-et-loire" />} />
+          <Route path="/securite-privee-departement-mayenne" element={<TerritoirePage slug="/securite-privee-departement-mayenne" />} />
+          <Route path="/securite-privee-departement-sarthe" element={<TerritoirePage slug="/securite-privee-departement-sarthe" />} />
+          <Route path="/securite-privee-departement-vendee" element={<TerritoirePage slug="/securite-privee-departement-vendee" />} />
+          <Route path="/securite-privee-nantes" element={<TerritoirePage slug="/securite-privee-nantes" />} />
+          <Route path="/securite-privee-region-provence-alpes-cote-d-azur" element={<TerritoirePage slug="/securite-privee-region-provence-alpes-cote-d-azur" />} />
+          <Route path="/securite-privee-departement-alpes-de-haute-provence" element={<TerritoirePage slug="/securite-privee-departement-alpes-de-haute-provence" />} />
+          <Route path="/securite-privee-departement-hautes-alpes" element={<TerritoirePage slug="/securite-privee-departement-hautes-alpes" />} />
+          <Route path="/securite-privee-departement-alpes-maritimes" element={<TerritoirePage slug="/securite-privee-departement-alpes-maritimes" />} />
+          <Route path="/securite-privee-departement-bouches-du-rhone" element={<TerritoirePage slug="/securite-privee-departement-bouches-du-rhone" />} />
+          <Route path="/securite-privee-departement-vaucluse" element={<TerritoirePage slug="/securite-privee-departement-vaucluse" />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
         </Suspense>

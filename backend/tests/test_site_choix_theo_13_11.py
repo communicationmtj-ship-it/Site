@@ -858,6 +858,13 @@ def test_chaque_page_publique_a_son_seohead_et_sa_propre_adresse():
             donnees = "".join(_lire(p) for p in sorted((SRC / "data" / "maitre-chien").glob("*.json")))
             assert f'"slug": "{chemin}"' in donnees, chemin
             continue
+        # 21/12/2026 (référencement, n° 311) : de même pour les pages de région, de département et de grande ville.
+        territoire = re.search(r'<Route path="%s" element=\{<TerritoirePage slug="%s" />\} />'
+                               % (re.escape(chemin), re.escape(chemin)), app)
+        if territoire:
+            donnees = "".join(_lire(p) for p in sorted((SRC / "data" / "territoires").glob("*.json")))
+            assert f'"slug": "{chemin}"' in donnees, chemin
+            continue
         m = re.search(r'<Route path="%s" element=\{<(\w+) />\} />' % re.escape(chemin), app)
         assert m, chemin
         nom = m.group(1)

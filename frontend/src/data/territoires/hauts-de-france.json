@@ -1,0 +1,350 @@
+{
+  "region": {
+    "slug": "/securite-privee-region-hauts-de-france",
+    "nom": "Hauts-de-France",
+    "dans": "dans les Hauts-de-France",
+    "description": "Sécurité privée dans les Hauts-de-France : maîtres-chiens, agents, SSIAP et événementiel à Lille, Amiens, Calais, Dunkerque, Beauvais et Compiègne.",
+    "intro": [
+      "Les Hauts-de-France associent la métropole lilloise, ses grands sièges du commerce, son stade et ses salons, les ports de Dunkerque, de Calais et de Boulogne-sur-Mer, le tunnel sous la Manche, les plateformes logistiques du bassin minier, la baie de Somme, Amiens et sa cathédrale, et le sud picard, de Beauvais à Compiègne et Chantilly, avec ses châteaux, ses forêts et ses courses hippiques.",
+      "Nos équipes y interviennent en grand déplacement depuis Toulon. MTJ Sécurité Privée a déjà travaillé dans la région, notamment à Amiens. La grande braderie de Lille et les grands festivals de la région demandent des dispositifs importants."
+    ],
+    "sites": [
+      [
+        "Ports et tunnel",
+        "Terminaux, parkings de poids lourds et zones de fret : rondes cynophiles, selon les règles d'accès des sites."
+      ],
+      [
+        "Plateformes du bassin minier",
+        "Entrepôts géants, quais et remorques : rondes de nuit."
+      ],
+      [
+        "Grands rassemblements",
+        "Braderie, festivals, matchs et courses hippiques : accueil, filtrage, gestion des flux."
+      ]
+    ],
+    "metiers": {
+      "cyno": "Rondes de nuit sur les plateformes et les zones portuaires.",
+      "evenementiel": "Braderie, festivals, matchs et courses.",
+      "ssiap": "Sécurité incendie des sièges, des salles et des centres commerciaux.",
+      "chantier": "Garde des grands chantiers de la métropole et du littoral."
+    },
+    "faq": [
+      [
+        "Intervenez-vous dans toute la région ?",
+        "Oui, en grand déplacement, de Lille à Amiens et de Calais à Compiègne, transport et hébergement organisés par nos soins."
+      ],
+      [
+        "Pouvez-vous garder une plateforme logistique dans le bassin minier ?",
+        "Oui : rondes cynophiles de nuit et de week-end autour des quais et des clôtures."
+      ]
+    ],
+    "liens": [
+      [
+        "/maitre-chien-lille",
+        "Maître-chien à Lille"
+      ],
+      [
+        "/maitre-chien-amiens",
+        "Maître-chien à Amiens"
+      ]
+    ]
+  },
+  "departements": [
+    {
+      "slug": "/securite-privee-departement-aisne",
+      "nom": "Aisne",
+      "code": "02",
+      "dans": "dans l'Aisne",
+      "description": "Sécurité privée dans l'Aisne : Saint-Quentin, Soissons, Laon, Château-Thierry, sucreries et vignoble champenois. Maîtres-chiens et agents.",
+      "intro": [
+        "L'Aisne associe Saint-Quentin et son industrie, Laon et sa cathédrale perchée, Soissons, Château-Thierry et la vallée de la Marne, où commence le vignoble de Champagne, et le Chemin des Dames, lieu de mémoire de la Grande Guerre. Les grandes plaines du nord accueillent sucreries, silos et entreprises agroalimentaires.",
+        "Sucreries en campagne, silos isolés, caves de champagne et cérémonies : la sécurité y couvre des besoins très différents. La Thiérache, à l'est, reste un pays de bocage, de fromages et de forêts. Les forêts de Retz et de Saint-Gobain, le familistère de Guise, le château de Villers-Cotterêts et les festivals d'été complètent ce territoire."
+      ],
+      "sites": [
+        [
+          "Sucreries et silos",
+          "Stocks, engins et carburant : rondes cynophiles pendant la campagne betteravière."
+        ],
+        [
+          "Caves de la vallée de la Marne",
+          "Stocks de bouteilles et matériel : rondes et contrôle des fermetures."
+        ],
+        [
+          "Cérémonies et sites de mémoire",
+          "Accueil du public, contrôle des accès et des parkings."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des silos, des sucreries et des caves.",
+        "industrie": "Sites agroalimentaires et industriels de Saint-Quentin.",
+        "evenementiel": "Cérémonies et fêtes de village."
+      },
+      "villes": [
+        "Saint-Quentin",
+        "Soissons",
+        "Laon",
+        "Château-Thierry",
+        "Chauny",
+        "Hirson"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller une sucrerie pendant la campagne ?",
+          "Oui : rondes de nuit autour des stocks, des engins et des accès."
+        ],
+        [
+          "Venez-vous jusque dans l'Aisne ?",
+          "Oui, en grand déplacement, comme pour nos missions de Reims et d'Amiens."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-reims",
+          "Maître-chien à Reims"
+        ],
+        [
+          "/maitre-chien-amiens",
+          "Maître-chien à Amiens"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-nord",
+      "nom": "Nord",
+      "code": "59",
+      "dans": "dans le Nord",
+      "description": "Sécurité privée dans le Nord : Lille, Roubaix, Tourcoing, Dunkerque, Valenciennes, Douai. Maîtres-chiens, agents, SSIAP et événementiel.",
+      "intro": [
+        "Le Nord associe la métropole lilloise, ses sièges de la grande distribution et de la vente à distance, son stade, son parc des expositions et sa grande braderie, le port et la zone industrielle de Dunkerque, le bassin minier de Douai et de Valenciennes, aujourd'hui tourné vers l'automobile, le ferroviaire et la logistique, et l'Avesnois, son bocage et ses forêts.",
+        "Grands rassemblements, entrepôts, usines et ports : le département ne s'arrête jamais. Le carnaval de Dunkerque et les fêtes de géants rassemblent des foules chaque année."
+      ],
+      "sites": [
+        [
+          "Métropole lilloise",
+          "Braderie, matchs, concerts et salons : accueil, palpation, filtrage."
+        ],
+        [
+          "Port et industrie de Dunkerque",
+          "Terminaux, entrepôts et parkings, en dehors des zones classées : rondes cynophiles."
+        ],
+        [
+          "Plateformes du bassin minier",
+          "Entrepôts, quais et remorques : rondes de nuit et de week-end."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Braderie, carnaval, matchs et salons.",
+        "cyno": "Rondes de nuit sur les plateformes et les zones portuaires.",
+        "ssiap": "Sécurité incendie des sièges, des salles et des centres commerciaux.",
+        "industrie": "Sites de l'automobile et du ferroviaire."
+      },
+      "villes": [
+        "Lille",
+        "Roubaix",
+        "Tourcoing",
+        "Dunkerque",
+        "Valenciennes",
+        "Douai"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous renforcer la sécurité de la braderie de Lille ?",
+          "Oui : agents et maîtres-chiens pour l'accueil, le contrôle des abords et la garde du matériel."
+        ],
+        [
+          "Venez-vous jusqu'à Lille ?",
+          "Oui, en grand déplacement, transport et hébergement organisés par nos soins."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-lille",
+          "Maître-chien à Lille"
+        ],
+        [
+          "/maitre-chien-amiens",
+          "Maître-chien à Amiens"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-oise",
+      "nom": "Oise",
+      "code": "60",
+      "dans": "dans l'Oise",
+      "description": "Sécurité privée dans l'Oise : Beauvais, Compiègne, Chantilly, Creil, aéroport et courses hippiques. Maîtres-chiens, agents et événementiel.",
+      "intro": [
+        "L'Oise associe Chantilly, son château, ses grandes écuries et son hippodrome, Compiègne, son palais et sa forêt, Beauvais, sa cathédrale et son aéroport, et la vallée de l'Oise, autour de Creil, avec ses usines, sa chimie et ses entrepôts. Les grandes plaines du Valois et du Vexin restent agricoles.",
+        "Courses hippiques, grandes propriétés, entrepôts et zone aéroportuaire : les besoins y sont variés. Les entraîneurs et les écuries de Chantilly accueillent des chevaux de grande valeur. Le parc Astérix, à Plailly, attire chaque année de nombreuses familles, tandis que les forêts d'Ermenonville, de Chantilly et de Compiègne entourent des domaines, des manoirs et des villages très recherchés. Les zones d'activités le long de l'autoroute du Nord accueillent entrepôts et transporteurs."
+      ],
+      "sites": [
+        [
+          "Hippodrome et écuries",
+          "Courses, ventes et entraînements : accueil, contrôle des accès, rondes de nuit."
+        ],
+        [
+          "Zone aéroportuaire de Beauvais",
+          "Parkings, hôtels et entrepôts : rondes et sécurité incendie."
+        ],
+        [
+          "Vallée de l'Oise",
+          "Usines et entrepôts : rondes cynophiles de nuit."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Courses hippiques et grandes réceptions.",
+        "cyno": "Rondes autour des écuries et des entrepôts.",
+        "residence": "Grandes propriétés du sud de l'Oise.",
+        "industrie": "Sites chimiques et industriels de la vallée."
+      },
+      "villes": [
+        "Beauvais",
+        "Compiègne",
+        "Creil",
+        "Chantilly",
+        "Senlis",
+        "Noyon"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous sécuriser une journée de courses à Chantilly ?",
+          "Oui : accueil, contrôle des accès, gestion des parkings et garde des écuries."
+        ],
+        [
+          "Venez-vous jusque dans l'Oise ?",
+          "Oui, en grand déplacement, comme pour nos missions de Paris et d'Amiens."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-paris",
+          "Maître-chien à Paris"
+        ],
+        [
+          "/maitre-chien-amiens",
+          "Maître-chien à Amiens"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-pas-de-calais",
+      "nom": "Pas-de-Calais",
+      "code": "62",
+      "dans": "dans le Pas-de-Calais",
+      "description": "Sécurité privée dans le Pas-de-Calais : Calais, Boulogne-sur-Mer, Arras, Lens, Le Touquet, port et tunnel. Maîtres-chiens et agents.",
+      "intro": [
+        "Le Pas-de-Calais associe le port de Calais et le tunnel sous la Manche, par où passent chaque jour camions et voyageurs vers l'Angleterre, Boulogne-sur-Mer, premier port de pêche de France, Arras et sa grand-place, le bassin minier de Lens et de Béthune, avec son stade et son musée, et la côte d'Opale, du Touquet à Wissant.",
+        "Parkings de poids lourds, plateformes logistiques, grands matchs et villas de la côte : un département aux besoins très variés. Les festivals d'été d'Arras attirent un public nombreux. Le Louvre-Lens et les terrils classés attirent aussi des visiteurs."
+      ],
+      "sites": [
+        [
+          "Port de Calais et tunnel",
+          "Parkings de poids lourds, zones de fret et entrepôts : rondes cynophiles et contrôle des accès."
+        ],
+        [
+          "Bassin minier",
+          "Stade, salles et plateformes logistiques : accueil, filtrage et rondes de nuit."
+        ],
+        [
+          "Côte d'Opale",
+          "Villas du Touquet, résidences et ports : rondes hors saison."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des parkings de poids lourds et des entrepôts.",
+        "evenementiel": "Matchs, festivals et grands rassemblements.",
+        "residence": "Villas de la côte d'Opale.",
+        "industrie": "Ports de pêche et sites agroalimentaires."
+      },
+      "villes": [
+        "Calais",
+        "Boulogne-sur-Mer",
+        "Arras",
+        "Lens",
+        "Béthune",
+        "Le Touquet-Paris-Plage"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller un parking de poids lourds ?",
+          "Oui : rondes cynophiles de nuit autour des remorques et des clôtures."
+        ],
+        [
+          "Venez-vous jusque dans le Pas-de-Calais ?",
+          "Oui, en grand déplacement, comme pour nos missions de Lille et d'Amiens."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-lille",
+          "Maître-chien à Lille"
+        ],
+        [
+          "/maitre-chien-amiens",
+          "Maître-chien à Amiens"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-somme",
+      "nom": "Somme",
+      "code": "80",
+      "dans": "dans la Somme",
+      "description": "Sécurité privée dans la Somme : Amiens, Abbeville, baie de Somme, Péronne, sites de mémoire. Maîtres-chiens, agents et événementiel.",
+      "intro": [
+        "La Somme associe Amiens, sa cathédrale, ses hortillonnages, son université et ses grands salons, la baie de Somme, ses phoques, Le Crotoy et Saint-Valery, Abbeville, et les champs de bataille de la Grande Guerre autour de Péronne et d'Albert, où se tiennent chaque année des cérémonies internationales.",
+        "MTJ Sécurité Privée a déjà travaillé à Amiens. Cérémonies, salons, sites agroalimentaires et entrepôts le long de l'autoroute du Nord : la sécurité s'y adapte à chaque besoin. La baie attire promeneurs et photographes en toute saison. Les grandes fêtes de la Saint-Jean et le marché sur l'eau des hortillonnages, la réderie d'Amiens et les fêtes médiévales des villages rassemblent un public nombreux."
+      ],
+      "sites": [
+        [
+          "Amiens et ses grands rendez-vous",
+          "Salons, festivals, matchs : accueil, filtrage et sécurité incendie."
+        ],
+        [
+          "Cérémonies et sites de mémoire",
+          "Accueil des délégations et du public, contrôle des accès."
+        ],
+        [
+          "Plateformes et sites agroalimentaires",
+          "Entrepôts, sucreries et silos : rondes cynophiles."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Cérémonies, salons et festivals.",
+        "cyno": "Rondes de nuit autour des entrepôts et des silos.",
+        "ssiap": "Sécurité incendie des salles et des établissements de santé."
+      },
+      "villes": [
+        "Amiens",
+        "Abbeville",
+        "Péronne",
+        "Albert",
+        "Saint-Valery-sur-Somme",
+        "Le Crotoy"
+      ],
+      "deja": [
+        "Amiens"
+      ],
+      "faq": [
+        [
+          "Avez-vous déjà travaillé à Amiens ?",
+          "Oui : MTJ Sécurité Privée y a déjà travaillé."
+        ],
+        [
+          "Pouvez-vous renforcer l'accueil lors d'une cérémonie internationale ?",
+          "Oui : accueil des délégations, contrôle des accès et gestion des flux, en lien avec l'organisation."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-amiens",
+          "Maître-chien à Amiens"
+        ],
+        [
+          "/maitre-chien-rouen",
+          "Maître-chien à Rouen"
+        ]
+      ]
+    }
+  ]
+}
