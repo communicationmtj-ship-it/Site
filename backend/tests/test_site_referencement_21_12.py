@@ -106,7 +106,8 @@ def test_aucune_promesse_non_prouvee():
 
 
 # Noms propres et qualifications qui contiennent des chiffres (pas des affirmations sur MTJ).
-CHIFFRES_PERMIS = ["SSIAP 1, 2 et 3", "Cap 3000", "E-1027"]
+# 21/12/2026 : références données par Théo (appel vers 01:15, relayé par le pilote) : « 24 Heures du Mans ».
+CHIFFRES_PERMIS = ["SSIAP 1, 2 et 3", "Cap 3000", "E-1027", "24 Heures du Mans"]
 
 
 def test_aucun_chiffre_dans_les_textes_locaux():

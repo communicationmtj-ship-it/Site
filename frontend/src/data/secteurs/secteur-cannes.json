@@ -17,7 +17,8 @@
       "zone": ["Cannes", "Le Cannet", "Mougins", "Mandelieu-la-Napoule", "Vallauris", "Antibes", "Valbonne", "Grasse", "Biot", "Villeneuve-Loubet", "Cagnes-sur-Mer", "Saint-Laurent-du-Var", "Théoule-sur-Mer"],
       "intro": [
         "Ville phare de la Côte d'Azur, Cannes vit au rythme du Palais des Festivals et des Congrès, sur la Croisette : Festival de Cannes en mai, MIPIM en mars, Festival international des jeux en février, MIPCOM, congrès et salons tout au long de l'année. Autour, le Suquet, le marché Forville, le Vieux-Port, les plages et les palaces de la Croisette reçoivent une clientèle internationale, face aux îles de Lérins.",
-        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Cannes et dans toutes les communes situées à vingt kilomètres ou moins, d'Antibes à Mandelieu-la-Napoule et de Grasse à Cagnes-sur-Mer : maîtres-chiens, agents de sécurité, agents SSIAP et équipes pour les événements."
+        "MTJ Sécurité Privée, dont le siège est à Toulon, intervient à Cannes et dans toutes les communes situées à vingt kilomètres ou moins, d'Antibes à Mandelieu-la-Napoule et de Grasse à Cagnes-sur-Mer : maîtres-chiens, agents de sécurité, agents SSIAP et équipes pour les événements.",
+        "Références : gala de l'amfAR pendant le Festival de Cannes, Grand Prix de Monaco, 24 Heures du Mans."
       ],
       "lieux": {
         "h2": "Cannes : congrès, festivals et villégiature",
@@ -71,10 +72,7 @@
         }
       ],
       "conclusion": "Festivals, salons, villas ou chantiers : à Cannes, nous adaptons le dispositif à chaque lieu et à chaque date. Demandez votre devis gratuit à MTJ Sécurité Privée.",
-      "voisines": ["/securite-privee-frejus-saint-raphael", "/securite-privee-monaco", "/securite-privee-saint-tropez"],
-      "aValider": [
-        "Références d'événements à Cannes (Festival, MIPIM, Yachting Festival) : aucune mission passée publiée sans pièce. À VALIDER PAR THÉO si MTJ Sécurité Privée y a travaillé (avec l'accord du client)."
-      ]
+      "voisines": ["/securite-privee-frejus-saint-raphael", "/securite-privee-monaco", "/securite-privee-saint-tropez"]
     },
     {
       "slug": "/securite-privee-le-cannet",

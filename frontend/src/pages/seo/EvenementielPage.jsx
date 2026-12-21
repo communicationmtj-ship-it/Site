@@ -15,7 +15,7 @@ const data = {
   areaServed: ZONE_DESSERVIE,
 
   h1: 'Sécurité Événementielle — Protection de vos Événements',
-  introduction: `MTJ Sécurité Privée est votre partenaire de confiance pour la sécurisation de tous types d'événements de Bordeaux à Nice jusqu'à Annecy et sur l'ensemble du territoire national. Concerts, festivals, compétitions sportives, salons professionnels, réceptions privées : nous déployons des dispositifs de sécurité sur mesure adaptés à la taille, la nature et les risques spécifiques de chaque manifestation.\n\nNotre expertise couvre l'ensemble de la chaîne de sécurité événementielle : étude préalable des risques, planification du dispositif, déploiement opérationnel et retour d'expérience.`,
+  introduction: `MTJ Sécurité Privée est votre partenaire de confiance pour la sécurisation de tous types d'événements de Bordeaux à Nice jusqu'à Annecy et sur l'ensemble du territoire national. Concerts, festivals, compétitions sportives, salons professionnels, réceptions privées : nous déployons des dispositifs de sécurité sur mesure adaptés à la taille, la nature et les risques spécifiques de chaque manifestation.\n\nNotre expertise couvre l'ensemble de la chaîne de sécurité événementielle : étude préalable des risques, planification du dispositif, déploiement opérationnel et retour d'expérience.\n\nRéférences : Grand Prix de Monaco, 24 Heures du Mans, gala de l'amfAR pendant le Festival de Cannes.`,
 
   sections: [
     {
