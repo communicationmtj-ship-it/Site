@@ -93,7 +93,7 @@ const data = {
     { href: '/securite-privee-toulon', label: 'Sécurité privée à Toulon' },
     { href: '/securite-privee-nice-monaco', label: 'Sécurité privée Nice & Monaco' },
     { href: '/surveillance-chantier-site', label: 'Surveillance de chantiers' },
-    { href: '/securite-privee-monaco', label: 'Sécurité cynophile autour de Monaco' },
+    { href: '/securite-privee-monaco', label: 'Sécurité cynophile à Monaco et alentours' },
     { href: '/securite-privee-cannes', label: 'Sécurité cynophile à Cannes' },
     { href: '/securite-privee-saint-tropez', label: 'Sécurité cynophile à Saint-Tropez' },
   ]

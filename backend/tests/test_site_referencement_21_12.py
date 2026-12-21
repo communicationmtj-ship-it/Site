@@ -7,7 +7,8 @@ de ces villes. » Ces essais gardent les règles de contenu :
 - titres, descriptions et titres de page uniques, de bonne longueur ;
 - aucun texte copié d'une page à l'autre, assez de texte propre à chaque page ;
 - rien sur MTJ qui ne soit prouvé : aucun chiffre, aucune agence locale, aucun « leader », aucune
-  certification ; Monaco est un autre État : aucune phrase publiée sur le droit d'y exercer ;
+  certification ; Monaco : « nous intervenons à Monaco » (Théo, 21/12/2026 vers 01:20, « On est agréé pour
+  travailler en France et la loi nous permet de travailler à Monaco »), sans rien inventer autour ;
 - les phrases qui attendent Théo (champ « aValider ») portent la mention et ne sont jamais affichées.
 """
 import itertools
@@ -137,14 +138,18 @@ def test_assez_de_texte_propre_a_chaque_page():
         assert len(mots) >= minimum[p["role"]], (p["slug"], len(mots))
 
 
-def test_monaco_aucune_phrase_sur_le_droit_d_y_exercer():
-    monaco = [p for p in _pages() if p["secteur"] == "monaco"]
-    for p in monaco:
-        texte = _tout_affiche(p).lower()
-        for phrase in ["intervient à monaco", "intervenons à monaco", "en principauté", "sur le territoire monégasque",
-                       "intervient dans la principauté", "intervient aussi sur le territoire", "transfrontali"]:
-            assert phrase not in texte, (p["slug"], phrase)
-        assert "Monaco" not in (p.get("zone") or []), p["slug"]
+def test_monaco_la_phrase_decidee_par_theo_et_rien_de_plus():
+    """Théo, 21/12/2026 vers 01:20 (relayé par le pilote) : « On est agréé pour travailler en France et la loi
+    nous permet de travailler à Monaco ». La page le dit, sans numéro d'autorisation ni nom de loi inventés."""
+    page = next(p for p in _pages() if p["slug"] == "/securite-privee-monaco")
+    texte = _tout_affiche(page)
+    assert "nous intervenons à Monaco" in texte
+    assert "Monaco" in page["zone"]
+    for p in _pages():
+        bas = _tout_affiche(p).lower()
+        for phrase in ["autorisation monégasque", "ordonnance souveraine", "loi n", "agrément monégasque",
+                       "transfrontali"]:
+            assert phrase not in bas, (p["slug"], phrase)
 
 
 def test_phrases_a_valider_marquees_et_jamais_affichees():
