@@ -1,6 +1,7 @@
 import React from 'react';
 import SeoPageLayout from './SeoPageLayout';
 import { ZONE_DESSERVIE } from '../../data/perimetre';
+import { companyInfo } from '../../data/mock';
 
 // 15/11/2026 (règle de Théo, 05:56 : « soit tu met pas soit tu laisse ce qui etait ») : texte du site en
 // ligne (04/11/2026), sauf les décisions de Théo : secteur « de Bordeaux à Nice jusqu'à Annecy » à la place
@@ -18,7 +19,7 @@ const data = {
   areaServed: ZONE_DESSERVIE,
 
   h1: 'Sécurité Cynophile et Maître-Chien d\'Intervention',
-  introduction: `MTJ Sécurité Privée dispose d'une unité cynophile d'élite spécialisée dans la surveillance renforcée et l'intervention rapide. Nos binômes maître-chien sont formés aux techniques les plus avancées de détection, de dissuasion et d'intervention.\n\nLa présence d'un chien de sécurité multiplie l'efficacité dissuasive d'un agent seul. C'est une solution de sécurité éprouvée, particulièrement adaptée aux sites étendus, aux rondes de nuit et aux environnements à haut risque.\n\nIntervention rapide et réponse 24 h/24 : demandez votre devis gratuit.`,
+  introduction: `MTJ Sécurité Privée dispose d'une unité cynophile d'élite spécialisée dans la surveillance renforcée et l'intervention rapide. Nos binômes maître-chien sont formés aux techniques les plus avancées de détection, de dissuasion et d'intervention.\n\nLa présence d'un chien de sécurité multiplie l'efficacité dissuasive d'un agent seul. C'est une solution de sécurité éprouvée, particulièrement adaptée aux sites étendus, aux rondes de nuit et aux environnements à haut risque.\n\nIntervention rapide ; permanence joignable 24 h/24 au ${companyInfo.phone}.`,
 
   sections: [
     {

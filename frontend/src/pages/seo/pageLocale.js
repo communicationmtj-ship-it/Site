@@ -76,7 +76,7 @@ const faqCommune = () => [
   },
   {
     question: 'Comment obtenir un devis pour une mission de sécurité ?',
-    answer: `Pour obtenir un devis gratuit et personnalisé, vous pouvez nous contacter par téléphone au ${companyInfo.phone}, par email à ${companyInfo.email}, ou via notre formulaire de devis en ligne. Nous vous répondons 24 h/24 et établissons une proposition adaptée à vos besoins.`,
+    answer: `Pour obtenir un devis gratuit et personnalisé, vous pouvez nous contacter par téléphone au ${companyInfo.phone} (permanence joignable 24 h/24), par email à ${companyInfo.email}, ou via notre formulaire de devis en ligne. Nous vous répondons sous 24h et établissons une proposition adaptée à vos besoins.`,
   },
 ];
 
