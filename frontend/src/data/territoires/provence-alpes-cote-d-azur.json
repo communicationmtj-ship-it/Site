@@ -1,0 +1,164 @@
+{
+  "region": {
+    "slug": "/securite-privee-region-provence-alpes-cote-d-azur", "nom": "Provence-Alpes-Côte d'Azur", "dans": "en Provence-Alpes-Côte d'Azur",
+    "titre": "Sécurité privée en région Sud PACA | MTJ Sécurité Privée",
+    "description": "Agents de sécurité, maîtres-chiens, SSIAP et sécurité événementielle en Provence-Alpes-Côte d'Azur, de Marseille à Nice et aux Alpes du Sud.",
+    "intro": [
+      "La région de notre siège, Toulon, est aussi l'une des plus exigeantes de France en matière de sécurité : le grand port de Marseille et la zone industrielle de Fos, la Côte d'Azur et ses villas, ses palaces et ses festivals, la Provence intérieure et ses domaines, et les Alpes du Sud avec leurs stations.",
+      "C'est ici que nos équipes travaillent le plus souvent, des grands événements de la côte aux rondes de nuit sur les sites industriels de l'étang de Berre."
+    ],
+    "sites": [
+      ["Ports, zone de Fos et étang de Berre", "Terminaux, entrepôts, dépôts et parkings de poids lourds, en dehors des zones classées : rondes cynophiles et contrôle des accès."],
+      ["Côte d'Azur et propriétés de prestige", "Villas, hôtels, yachts à quai et résidences fermées hors saison : surveillance discrète, de jour comme de nuit."],
+      ["Festivals et grands rassemblements", "Festivals de cinéma, de théâtre et de musique, épreuves sportives, salons : accueil, filtrage et garde du matériel."]
+    ],
+    "metiers": {
+      "cyno": "Rondes de nuit sur les zones industrielles, les chantiers et les domaines isolés de l'arrière-pays.",
+      "cynodex": "Contrôle des salles, des scènes et des véhicules avant les grands rassemblements de la côte.",
+      "evenementiel": "Accueil, filtrage et contrôle des abords des festivals et des compétitions, du montage au démontage.",
+      "residence": "Surveillance des villas et des résidences secondaires, de Cassis à Menton et dans le Luberon.",
+      "ssiap": "Sécurité incendie des hôtels, des centres commerciaux et des établissements qui reçoivent du public."
+    },
+    "faq": [
+      ["Intervenez-vous dans toute la région ?", "Oui : c'est la région de notre siège, à Toulon. Nos équipes interviennent régulièrement des Bouches-du-Rhône aux Alpes-Maritimes, et jusque dans les Alpes du Sud."],
+      ["Pouvez-vous sécuriser un événement sur la côte en plein été ?", "Oui : le dispositif est préparé avec l'organisation, des accès au démontage, en tenant compte de l'affluence et de la chaleur."]
+    ],
+    "liens": [["/securite-privee-sud-france", "Sécurité privée dans le Sud de la France"], ["/securite-privee-var", "Sécurité privée dans tout le Var"], ["/securite-privee-toulon", "Sécurité privée à Toulon"], ["/securite-privee-marseille", "Sécurité privée à Marseille"], ["/securite-privee-nice-monaco", "Sécurité privée Nice et Monaco"], ["/securite-privee-avignon", "Sécurité privée à Avignon"]]
+  },
+  "departements": [
+    {
+      "slug": "/securite-privee-departement-alpes-de-haute-provence", "nom": "Alpes-de-Haute-Provence", "code": "04", "dans": "dans les Alpes-de-Haute-Provence",
+      "titre": "Sécurité privée en Haute-Provence (04) | MTJ Sécurité Privée",
+      "description": "Sécurité privée en Haute-Provence : maîtres-chiens et agents pour la vallée de la Durance, Manosque, Digne-les-Bains, le Verdon et les stations.",
+      "dansVilles": "de Haute-Provence",
+      "intro": [
+        "Département de lavande et de montagnes, les Alpes-de-Haute-Provence suivent la vallée de la Durance, de Sisteron à Manosque. Le plateau de Valensole, les gorges du Verdon et le lac de Sainte-Croix attirent les visiteurs l'été ; la plateforme chimique de Saint-Auban, les zones d'activités de Manosque et les stations de l'Ubaye font vivre le reste de l'année.",
+        "Les sites y sont souvent étendus et isolés : distilleries, exploitations, campings, parcs solaires et chantiers le long de la vallée."
+      ],
+      "sites": [
+        ["Vallée de la Durance", "Zones d'activités de Manosque et de Sisteron, entrepôts et transporteurs le long de l'autoroute : rondes autour des quais et des clôtures."],
+        ["Parcs solaires et exploitations isolées", "Panneaux, câbles et matériel sur de grandes surfaces sans voisinage : le chien repère une présence bien avant l'agent."],
+        ["Verdon et stations de l'Ubaye", "Campings, bases nautiques, résidences de station : surveillance pendant les saisons et les fermetures."]
+      ],
+      "metiers": {
+        "cyno": "Rondes de nuit sur les parcs solaires, les distilleries et les dépôts isolés du plateau.",
+        "chantier": "Garde des engins et des matériaux sur les chantiers de la vallée de la Durance.",
+        "evenementiel": "Fêtes de la lavande, festivals d'été et rassemblements autour du lac de Sainte-Croix.",
+        "industrie": "Abords des sites industriels de la vallée, en dehors des zones classées."
+      },
+      "villes": ["Digne-les-Bains", "Manosque", "Sisteron", "Forcalquier", "Oraison", "Barcelonnette"],
+      "faq": [
+        ["Pouvez-vous surveiller un parc solaire isolé ?", "Oui : rondes cynophiles de nuit le long des clôtures et entre les rangées de panneaux, à la fréquence convenue avec vous."],
+        ["Intervenez-vous dans la vallée de l'Ubaye ?", "Oui, comme dans tout le département : nos équipes viennent de Toulon et organisent leur hébergement sur place pour les missions longues."]
+      ],
+      "liens": [["/maitre-chien-aix-en-provence", "Maître-chien à Aix-en-Provence"], ["/securite-privee-sud-france", "Sécurité privée dans le Sud de la France"]]
+    },
+    {
+      "slug": "/securite-privee-departement-hautes-alpes", "nom": "Hautes-Alpes", "code": "05", "dans": "dans les Hautes-Alpes",
+      "description": "Sécurité privée dans les Hautes-Alpes : maîtres-chiens et agents pour Gap, Briançon, Serre-Ponçon et les stations de ski, hiver comme été.",
+      "intro": [
+        "Département le plus haut de France, les Hautes-Alpes vivent au rythme des saisons. L'hiver, les stations de Serre Chevalier, de Vars, de Risoul, de Montgenèvre ou d'Orcières remplissent résidences et hôtels ; l'été, le lac de Serre-Ponçon, les cols et les festivals prennent le relais. Gap et Briançon concentrent commerces, hôpitaux et zones d'activités.",
+        "Entre deux saisons, les stations se vident : c'est là que la surveillance compte le plus."
+      ],
+      "sites": [
+        ["Stations de ski", "Résidences de tourisme, magasins de location, garages d'engins de damage : rondes pendant les intersaisons et les nuits d'hiver."],
+        ["Lac de Serre-Ponçon", "Bases nautiques, campings et ports de plaisance : surveillance l'été et pendant la fermeture."],
+        ["Gap, Briançon et leurs zones d'activités", "Commerces, entrepôts et chantiers : rondes de nuit autour des bâtiments."]
+      ],
+      "metiers": {
+        "cyno": "Rondes dans les stations vides entre deux saisons, autour des résidences et des garages d'engins.",
+        "residence": "Chalets et résidences secondaires fermés une partie de l'année.",
+        "evenementiel": "Compétitions de ski, arrivées de courses cyclistes et festivals d'été.",
+        "chantier": "Chantiers d'altitude, qui ne se font que l'été et restent seuls la nuit."
+      },
+      "villes": ["Gap", "Briançon", "Embrun", "Laragne-Montéglin", "Serre Chevalier", "Orcières"],
+      "deja": ["Orcières"],
+      "faq": [
+        ["Pouvez-vous surveiller une station pendant l'intersaison ?", "Oui : rondes de nuit autour des résidences, des commerces et des garages, de la fermeture de printemps à l'ouverture d'hiver."],
+        ["Vos maîtres-chiens travaillent-ils dans la neige ?", "Oui : le binôme s'équipe pour le froid, et les rondes sont définies avec vous selon l'accès au site."]
+      ],
+      "liens": [["/maitre-chien-grenoble", "Maître-chien à Grenoble"], ["/securite-privee-grenoble", "Sécurité privée à Grenoble"]]
+    },
+    {
+      "slug": "/securite-privee-departement-alpes-maritimes", "nom": "Alpes-Maritimes", "code": "06", "dans": "dans les Alpes-Maritimes",
+      "titre": "Sécurité privée Alpes-Maritimes (06) | MTJ Sécurité Privée",
+      "description": "Sécurité privée dans les Alpes-Maritimes : maîtres-chiens, agents, SSIAP et événementiel à Nice, Cannes, Antibes, Grasse et Sophia Antipolis.",
+      "intro": [
+        "De Cannes à Menton, les Alpes-Maritimes concentrent ce que la Côte d'Azur a de plus exposé : festivals et congrès de Cannes, carnaval de Nice, palaces de la Promenade des Anglais, yachts du port d'Antibes, villas du Cap d'Antibes et du Cap-Ferrat. En retrait de la côte, la technopole de Sophia Antipolis, les parfumeries de Grasse et les vallées de l'arrière-pays complètent le tableau.",
+        "Monaco, à la frontière, fait l'objet de sa propre page, comme chaque commune de nos secteurs de Nice et de Cannes."
+      ],
+      "sites": [
+        ["Congrès, festivals et soirées privées", "Palais des festivals, plages privées, hôtels : accueil, filtrage, contrôle des accès de service et garde du matériel."],
+        ["Villas et propriétés de la côte", "Caps, collines de Mougins et de Saint-Paul : rondes discrètes la nuit et surveillance pendant l'absence des propriétaires."],
+        ["Technopole et zones d'activités", "Sophia Antipolis, plaine du Var, zones de Carros et de Grasse : rondes de nuit autour des bâtiments."]
+      ],
+      "metiers": {
+        "evenementiel": "Accueil et filtrage des grands rendez-vous de Cannes et de Nice, avec des équipes habituées à la discrétion.",
+        "cynodex": "Contrôle des salles et des véhicules avant les soirées et les congrès.",
+        "residence": "Surveillance des villas des caps et des collines, de jour comme de nuit.",
+        "cyno": "Rondes cynophiles dans les grands jardins et sur les sites de l'arrière-pays.",
+        "ssiap": "Sécurité incendie des palaces, des salles et des centres commerciaux."
+      },
+      "villes": ["Nice", "Cannes", "Antibes", "Grasse", "Menton", "Cagnes-sur-Mer", "Valbonne"],
+      "deja": ["Nice", "Cannes", "Antibes"],
+      "faq": [
+        ["Pouvez-vous sécuriser une soirée privée pendant un festival à Cannes ?", "Oui : accueil des invités, filtrage, contrôle des accès de service et, si besoin, contrôle cynophile des lieux avant l'ouverture."],
+        ["Intervenez-vous dans l'arrière-pays niçois ?", "Oui : des vallées de la Vésubie et de la Roya au pays de Grasse, nos équipes couvrent tout le département."]
+      ],
+      "liens": [["/securite-privee-nice-monaco", "Sécurité privée Nice et Monaco"], ["/securite-privee-nice", "Sécurité cynophile à Nice"], ["/securite-privee-cannes", "Sécurité cynophile à Cannes"], ["/securite-privee-monaco", "Sécurité cynophile à Monaco"], ["/securite-privee-antibes-juan-les-pins", "Sécurité cynophile à Antibes"], ["/securite-privee-grasse", "Sécurité cynophile à Grasse"]]
+    },
+    {
+      "slug": "/securite-privee-departement-bouches-du-rhone", "nom": "Bouches-du-Rhône", "code": "13", "dans": "dans les Bouches-du-Rhône",
+      "titre": "Sécurité privée Bouches-du-Rhône (13) | MTJ Sécurité Privée",
+      "description": "Sécurité privée dans les Bouches-du-Rhône : maîtres-chiens, agents, SSIAP pour Marseille, Fos, l'étang de Berre, Aix, Arles et La Ciotat.",
+      "intro": [
+        "Les Bouches-du-Rhône réunissent le premier port de France, la zone industrialo-portuaire de Fos-sur-Mer et les raffineries de l'étang de Berre, la ville universitaire d'Aix-en-Provence, la Camargue et Arles, les chantiers de grande plaisance de La Ciotat et le centre de recherche de Cadarache. Marseille accueille aussi un stade, des salles de concert et de grands salons.",
+        "Ports, usines, chantiers et foules : peu de départements demandent autant de métiers de la sécurité à la fois."
+      ],
+      "sites": [
+        ["Port, Fos et étang de Berre", "Terminaux, hangars, dépôts et parkings de poids lourds, en dehors des zones classées : rondes cynophiles le long des clôtures."],
+        ["Stade, salles et salons de Marseille", "Abords, parkings, zones techniques et montage des événements : accueil, filtrage et garde de nuit."],
+        ["Chantiers navals et grands projets", "Navires en arrêt technique, bases vie, engins et matériaux : garde de nuit et de week-end."]
+      ],
+      "metiers": {
+        "cyno": "Rondes de nuit sur les zones industrielles de Fos et de Berre, et dans les entrepôts de l'arrière-port.",
+        "industrie": "Contrôle des accès et des véhicules sur les sites d'activité, selon leurs règles de sûreté.",
+        "evenementiel": "Concerts, matchs et salons de Marseille, ferias et fêtes d'Arles.",
+        "chantier": "Chantiers urbains d'Euroméditerranée et chantiers navals de La Ciotat.",
+        "ssiap": "Sécurité incendie des centres commerciaux, des hôtels et des immeubles de bureaux."
+      },
+      "villes": ["Marseille", "Aix-en-Provence", "Arles", "Martigues", "Aubagne", "Salon-de-Provence", "La Ciotat", "Istres"],
+      "deja": ["Marseille", "Eyguières", "Peyrolles-en-Provence"],
+      "faq": [
+        ["Pouvez-vous intervenir sur la zone de Fos ?", "Oui, en dehors des zones classées et selon les règles d'accès des sites, que nous reprenons dans les consignes de la mission."],
+        ["Pouvez-vous sécuriser une feria ou une fête en Camargue ?", "Oui : accueil, filtrage, contrôle des abords et garde du matériel, en lien avec l'organisation."]
+      ],
+      "liens": [["/securite-privee-marseille", "Sécurité privée à Marseille"], ["/maitre-chien-marseille", "Maître-chien à Marseille"], ["/maitre-chien-aix-en-provence", "Maître-chien à Aix-en-Provence"], ["/maitre-chien-martigues-fos", "Maître-chien à Martigues et Fos-sur-Mer"]]
+    },
+    {
+      "slug": "/securite-privee-departement-vaucluse", "nom": "Vaucluse", "code": "84", "dans": "dans le Vaucluse",
+      "description": "Sécurité privée dans le Vaucluse : festival d'Avignon, Chorégies d'Orange, villas du Luberon, domaines viticoles et marchés agricoles.",
+      "intro": [
+        "Le Vaucluse vit au rythme de ses festivals : le festival d'Avignon et ses centaines de compagnies chaque juillet, les Chorégies au théâtre antique d'Orange. Le reste de l'année, ce sont les vignobles de Châteauneuf-du-Pape et des Côtes du Rhône, les vergers et le marché agricole de Cavaillon, les villas du Luberon et le Mont Ventoux.",
+        "Foules en ville l'été, propriétés isolées à la campagne : deux visages qui demandent deux manières de protéger."
+      ],
+      "sites": [
+        ["Festivals et salles d'Avignon et d'Orange", "Théâtres, cloîtres, scènes en plein air : accueil, filtrage, contrôle des abords et garde du matériel la nuit."],
+        ["Villas et mas du Luberon", "Propriétés fermées une partie de l'année, grands jardins, piscines : rondes discrètes la nuit."],
+        ["Domaines viticoles et exploitations", "Caves, chais, matériel agricole et stations fruitières : surveillance renforcée pendant les vendanges et les récoltes."]
+      ],
+      "metiers": {
+        "evenementiel": "Accueil et contrôle des lieux de spectacle pendant les festivals d'été.",
+        "residence": "Surveillance des mas et des villas du Luberon et des Dentelles de Montmirail.",
+        "cyno": "Rondes cynophiles autour des domaines, des caves et des exploitations isolées.",
+        "erp": "Agents et sécurité incendie des salles, des théâtres et des musées."
+      },
+      "villes": ["Avignon", "Orange", "Carpentras", "Cavaillon", "Pertuis", "Apt", "L'Isle-sur-la-Sorgue"],
+      "faq": [
+        ["Pouvez-vous sécuriser un lieu de spectacle pendant le festival d'Avignon ?", "Oui : accueil du public, contrôle des accès, gestion des files et garde du matériel la nuit, pendant toute la durée du festival."],
+        ["Pouvez-vous surveiller un mas du Luberon toute l'année ?", "Oui : rondes de nuit à la fréquence convenue avec vous, renforcées pendant vos absences."]
+      ],
+      "liens": [["/securite-privee-avignon", "Sécurité privée à Avignon"], ["/maitre-chien-avignon", "Maître-chien à Avignon"]]
+    }
+  ]
+}

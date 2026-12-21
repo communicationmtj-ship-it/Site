@@ -1,0 +1,792 @@
+{
+  "region": {
+    "slug": "/securite-privee-region-nouvelle-aquitaine",
+    "nom": "Nouvelle-Aquitaine",
+    "dans": "en Nouvelle-Aquitaine",
+    "description": "Sécurité privée en Nouvelle-Aquitaine : maîtres-chiens, agents, SSIAP et événementiel de Bordeaux à Biarritz, Limoges, Poitiers et La Rochelle.",
+    "intro": [
+      "Plus grande région de France, la Nouvelle-Aquitaine va de la Loire aux Pyrénées et de l'Atlantique au Limousin. Bordeaux et son vignoble, la côte basque et ses grands événements, la forêt des Landes, La Rochelle et l'île de Ré, Poitiers et le Futuroscope, Limoges et sa porcelaine : chaque territoire a ses sites à protéger.",
+      "Bordeaux marque l'extrémité ouest de notre secteur, de Bordeaux à Nice jusqu'à Annecy. Nos équipes y viennent régulièrement, et partent de là vers le reste de la région."
+    ],
+    "sites": [
+      [
+        "Châteaux et chais du Bordelais",
+        "Caves, stocks de bouteilles, matériel et réceptions : surveillance pendant les vendanges, les ventes et la nuit."
+      ],
+      [
+        "Côte atlantique",
+        "Villas, résidences, campings et plages, du bassin d'Arcachon à la côte basque : rondes l'été et pendant la fermeture."
+      ],
+      [
+        "Industrie et logistique",
+        "Aéronautique, papeterie, agroalimentaire, plateformes de l'autoroute : rondes cynophiles de nuit."
+      ]
+    ],
+    "metiers": {
+      "cyno": "Rondes de nuit sur les sites logistiques, les chais et les propriétés isolées.",
+      "evenementiel": "Festivals, fêtes de Bayonne, grands matchs et salons de Bordeaux.",
+      "residence": "Villas du bassin d'Arcachon, de la côte basque et de l'île de Ré.",
+      "ssiap": "Sécurité incendie des hôtels, des centres commerciaux et des salles."
+    },
+    "faq": [
+      [
+        "Intervenez-vous dans toute la Nouvelle-Aquitaine ?",
+        "Oui : Bordeaux fait partie de notre secteur, et nos équipes partent en grand déplacement vers les autres départements de la région."
+      ],
+      [
+        "Pouvez-vous surveiller un château pendant les vendanges ?",
+        "Oui : rondes autour des chais et des stocks, contrôle des accès et garde de nuit pendant toute la période."
+      ]
+    ],
+    "liens": [
+      [
+        "/securite-privee-bordeaux",
+        "Sécurité privée à Bordeaux"
+      ],
+      [
+        "/maitre-chien-bordeaux",
+        "Maître-chien à Bordeaux"
+      ],
+      [
+        "/maitre-chien-bayonne-biarritz",
+        "Maître-chien à Bayonne et Biarritz"
+      ],
+      [
+        "/maitre-chien-limoges",
+        "Maître-chien à Limoges"
+      ],
+      [
+        "/maitre-chien-poitiers",
+        "Maître-chien à Poitiers"
+      ]
+    ]
+  },
+  "departements": [
+    {
+      "slug": "/securite-privee-departement-charente",
+      "nom": "Charente",
+      "code": "16",
+      "dans": "en Charente",
+      "description": "Sécurité privée en Charente : maîtres-chiens et agents pour Angoulême, Cognac et ses maisons, les chais, les festivals et les zones d'activités.",
+      "intro": [
+        "La Charente vit du cognac : maisons de négoce, chais de vieillissement et distilleries s'étendent autour de Cognac et de Jarnac, avec des stocks de grande valeur. Angoulême, sa préfecture, est la capitale de la bande dessinée et accueille chaque hiver un festival international, ainsi qu'un circuit automobile historique dans ses remparts.",
+        "Papeteries, sites de l'électrotechnique et coopératives agricoles complètent un tissu d'entreprises souvent installées à la campagne, où les bâtiments restent seuls la nuit et le week-end. Le Festival des musiques métisses et les grandes fêtes du cognac complètent un calendrier chargé dès le printemps."
+      ],
+      "sites": [
+        [
+          "Chais et distilleries",
+          "Stocks d'eaux-de-vie, alambics et entrepôts : rondes de nuit et contrôle des fermetures."
+        ],
+        [
+          "Festivals d'Angoulême",
+          "Bulles, musique et circuit des remparts : accueil, filtrage et garde du matériel."
+        ],
+        [
+          "Zones d'activités",
+          "Ateliers, entrepôts et papeteries : rondes autour des bâtiments."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des chais et des distilleries isolées.",
+        "evenementiel": "Festival de la bande dessinée et circuit des remparts.",
+        "industrie": "Papeteries, électrotechnique et coopératives."
+      },
+      "villes": [
+        "Angoulême",
+        "Cognac",
+        "Jarnac",
+        "Soyaux",
+        "La Couronne",
+        "Ruffec"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller un chai de cognac ?",
+          "Oui : rondes cynophiles de nuit autour des chais, des portes et des clôtures, et contrôle des fermetures."
+        ],
+        [
+          "Venez-vous jusqu'en Charente ?",
+          "Oui, en grand déplacement depuis Toulon ou depuis nos missions bordelaises."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-bordeaux",
+          "Maître-chien à Bordeaux"
+        ],
+        [
+          "/maitre-chien-la-rochelle",
+          "Maître-chien à La Rochelle"
+        ],
+        [
+          "/maitre-chien-poitiers",
+          "Maître-chien à Poitiers"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-charente-maritime",
+      "nom": "Charente-Maritime",
+      "code": "17",
+      "dans": "en Charente-Maritime",
+      "titre": "Sécurité privée Charente-Maritime (17) | MTJ Sécurité Privée",
+      "description": "Sécurité privée en Charente-Maritime : La Rochelle, île de Ré, Oléron, Royan, Rochefort. Maîtres-chiens, agents et sécurité des festivals d'été.",
+      "intro": [
+        "La Charente-Maritime vit de la mer : le port de La Rochelle et ses grands festivals de musique, l'île de Ré et ses villas, Oléron et ses ostréiculteurs, Royan et ses plages, Rochefort et son arsenal. Le port de commerce de La Pallice expédie céréales et bois, et l'industrie ferroviaire et aéronautique s'est installée dans l'agglomération rochelaise.",
+        "La population du littoral se multiplie l'été ; l'hiver, les résidences secondaires restent fermées. Deux saisons, deux façons de protéger."
+      ],
+      "sites": [
+        [
+          "Festivals et grands rassemblements",
+          "Concerts sur le port, courses au large, fêtes d'été : accueil, filtrage, contrôle des abords."
+        ],
+        [
+          "Villas de l'île de Ré et d'Oléron",
+          "Maisons fermées une partie de l'année : rondes discrètes et surveillance pendant les absences."
+        ],
+        [
+          "Port de La Pallice et zones d'activités",
+          "Silos, entrepôts et ateliers : rondes cynophiles de nuit."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Festivals de musique et fêtes d'été du littoral.",
+        "residence": "Villas des îles et du littoral.",
+        "cyno": "Rondes de nuit sur les zones portuaires et industrielles.",
+        "chantier": "Chantiers navals et de construction sur le littoral."
+      },
+      "villes": [
+        "La Rochelle",
+        "Rochefort",
+        "Royan",
+        "Saintes",
+        "Saint-Martin-de-Ré",
+        "Saint-Pierre-d'Oléron"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous sécuriser un festival à La Rochelle ?",
+          "Oui : accueil, contrôle des accès, gestion des flux et garde du matériel la nuit, en lien avec l'organisation."
+        ],
+        [
+          "Pouvez-vous surveiller une villa de l'île de Ré l'hiver ?",
+          "Oui : rondes de nuit à la fréquence convenue avec vous, et compte rendu après chaque passage."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-la-rochelle",
+          "Maître-chien à La Rochelle"
+        ],
+        [
+          "/maitre-chien-bordeaux",
+          "Maître-chien à Bordeaux"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-correze",
+      "nom": "Corrèze",
+      "code": "19",
+      "dans": "en Corrèze",
+      "description": "Sécurité privée en Corrèze : maîtres-chiens et agents pour Brive-la-Gaillarde, Tulle, Ussel, les zones d'activités et les sites isolés.",
+      "intro": [
+        "La Corrèze descend du plateau de Millevaches jusqu'au bassin de Brive. Brive-la-Gaillarde, carrefour autoroutier, accueille entreprises agroalimentaires, plateformes logistiques, une foire du livre réputée et un club de rugby suivi ; Tulle est la ville de l'accordéon et de l'armurerie ; Ussel et la haute Corrèze vivent de la forêt et de l'élevage.",
+        "Des entrepôts du bassin de Brive aux scieries du plateau, les sites isolés sont nombreux et restent souvent sans personne la nuit. Le département accueille aussi des festivals de musique, des courses hippiques à Pompadour, cité du cheval, et de grands chantiers routiers sur l'autoroute qui relie Clermont-Ferrand à Bordeaux."
+      ],
+      "sites": [
+        [
+          "Carrefour logistique de Brive",
+          "Entrepôts, quais et transporteurs : rondes cynophiles autour des bâtiments."
+        ],
+        [
+          "Scieries et forêts du plateau",
+          "Stocks de bois, engins et ateliers : rondes de nuit."
+        ],
+        [
+          "Fêtes et matchs",
+          "Foire du livre, festivals d'été, matchs de rugby : accueil et filtrage."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes de nuit autour des entrepôts et des scieries.",
+        "evenementiel": "Fêtes, festivals et matchs du bassin de Brive.",
+        "industrie": "Sites agroalimentaires et ateliers."
+      },
+      "villes": [
+        "Brive-la-Gaillarde",
+        "Tulle",
+        "Ussel",
+        "Malemort",
+        "Objat",
+        "Égletons"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous garder un entrepôt près de Brive ?",
+          "Oui : rondes autour des quais, des remorques et des clôtures, de nuit et le week-end."
+        ],
+        [
+          "Venez-vous jusqu'en Corrèze ?",
+          "Oui, en grand déplacement, comme pour nos missions dans le Limousin voisin."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-limoges",
+          "Maître-chien à Limoges"
+        ],
+        [
+          "/maitre-chien-clermont-ferrand",
+          "Maître-chien à Clermont-Ferrand"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-creuse",
+      "nom": "Creuse",
+      "code": "23",
+      "dans": "en Creuse",
+      "description": "Sécurité privée en Creuse : maîtres-chiens et agents pour Guéret, Aubusson, La Souterraine et les propriétés isolées du plateau de Millevaches.",
+      "intro": [
+        "Département rural du Limousin, la Creuse est connue pour la tapisserie d'Aubusson, ses lacs, ses landes et ses forêts. Guéret, sa préfecture, et La Souterraine concentrent commerces et entreprises ; le reste du territoire vit de l'élevage, du bois et d'un tourisme vert tourné vers les maisons de campagne.",
+        "Les maisons achetées comme résidences secondaires, les fermes et les bâtiments agricoles sont souvent éloignés de tout voisin : c'est là qu'une ronde de nuit fait la différence."
+      ],
+      "sites": [
+        [
+          "Résidences secondaires",
+          "Maisons de pierre, granges et dépendances : rondes pendant les absences."
+        ],
+        [
+          "Bâtiments agricoles et scieries",
+          "Matériel, carburant et stocks de bois : rondes cynophiles de nuit."
+        ],
+        [
+          "Lieux de visite et festivals",
+          "Cité de la tapisserie, lacs et fêtes d'été : accueil et garde du matériel."
+        ]
+      ],
+      "metiers": {
+        "residence": "Maisons de campagne fermées une partie de l'année.",
+        "cyno": "Rondes autour des fermes et des scieries isolées.",
+        "evenementiel": "Fêtes et festivals de village."
+      },
+      "villes": [
+        "Guéret",
+        "La Souterraine",
+        "Aubusson",
+        "Bourganeuf",
+        "Boussac",
+        "Felletin"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller une maison de campagne en Creuse ?",
+          "Oui : rondes à la fréquence convenue avec vous et compte rendu après chaque passage."
+        ],
+        [
+          "Venez-vous jusqu'en Creuse ?",
+          "Oui, en grand déplacement, transport et hébergement organisés par nos soins."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-limoges",
+          "Maître-chien à Limoges"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-dordogne",
+      "nom": "Dordogne",
+      "code": "24",
+      "dans": "en Dordogne",
+      "description": "Sécurité privée en Dordogne : Périgueux, Bergerac, Sarlat, vallée de la Vézère, châteaux et maisons du Périgord. Maîtres-chiens et agents.",
+      "intro": [
+        "La Dordogne, c'est le Périgord : la vallée de la Vézère et ses grottes ornées, Sarlat et ses marchés, les châteaux de la vallée de la Dordogne, les vignobles de Bergerac et de Monbazillac. Périgueux concentre administrations et entreprises ; le reste du département vit du tourisme, de l'agriculture et de l'agroalimentaire.",
+        "De très nombreuses maisons et propriétés y sont des résidences secondaires, vides une grande partie de l'année. Les foires aux noix et aux truffes, les fêtes médiévales et le festival des jeux du théâtre de Sarlat attirent un public nombreux, tandis que les vols de matériel agricole, de carburant ou d'outillage frappent les exploitations éloignées."
+      ],
+      "sites": [
+        [
+          "Châteaux et grandes propriétés",
+          "Demeures, parcs et dépendances : rondes discrètes la nuit et surveillance pendant les absences."
+        ],
+        [
+          "Marchés et festivals d'été",
+          "Sarlat, Bergerac et villages de la vallée : accueil, filtrage et garde du matériel."
+        ],
+        [
+          "Vignobles et conserveries",
+          "Chais, stocks et ateliers : surveillance pendant les vendanges et la nuit."
+        ]
+      ],
+      "metiers": {
+        "residence": "Maisons et châteaux du Périgord.",
+        "cyno": "Rondes autour des propriétés isolées et des chais.",
+        "evenementiel": "Festivals et grands marchés d'été."
+      },
+      "villes": [
+        "Périgueux",
+        "Bergerac",
+        "Sarlat-la-Canéda",
+        "Montignac",
+        "Nontron",
+        "Ribérac"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller une maison du Périgord pendant l'hiver ?",
+          "Oui : rondes de nuit à la fréquence convenue avec vous, renforcées pendant les fêtes et les absences longues."
+        ],
+        [
+          "Venez-vous jusqu'en Dordogne ?",
+          "Oui, en grand déplacement depuis Toulon ou depuis nos missions bordelaises."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-bordeaux",
+          "Maître-chien à Bordeaux"
+        ],
+        [
+          "/maitre-chien-limoges",
+          "Maître-chien à Limoges"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-gironde",
+      "nom": "Gironde",
+      "code": "33",
+      "dans": "en Gironde",
+      "description": "Sécurité privée en Gironde : Bordeaux, Mérignac, bassin d'Arcachon, Médoc, Saint-Émilion. Maîtres-chiens, agents, SSIAP et événementiel.",
+      "intro": [
+        "La Gironde s'organise autour de Bordeaux, de son port, de son stade, de ses salles et de son parc des expositions, et de l'aéronautique de Mérignac. Les vignobles du Médoc, de Saint-Émilion et de l'Entre-deux-Mers comptent des châteaux parmi les plus connus du monde ; le bassin d'Arcachon et la côte d'Argent attirent les vacanciers l'été.",
+        "Bordeaux fait partie de notre secteur, et nos équipes y travaillent régulièrement, des grands rendez-vous de la ville aux propriétés du vignoble."
+      ],
+      "sites": [
+        [
+          "Grands rendez-vous bordelais",
+          "Matchs, concerts, salons et fêtes du vin : accueil, filtrage et sécurité incendie."
+        ],
+        [
+          "Châteaux du vignoble",
+          "Chais, stocks de grands vins et réceptions : surveillance de nuit et pendant les vendanges."
+        ],
+        [
+          "Bassin d'Arcachon",
+          "Villas, ports et résidences : rondes l'été et pendant la fermeture."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Matchs, concerts et salons de la métropole.",
+        "cyno": "Rondes autour des chais et des plateformes logistiques.",
+        "ssiap": "Sécurité incendie des hôtels et des centres commerciaux.",
+        "residence": "Villas du bassin d'Arcachon et du Cap Ferret.",
+        "industrie": "Sites de l'aéronautique, en respectant leurs règles d'accès."
+      },
+      "villes": [
+        "Bordeaux",
+        "Mérignac",
+        "Pessac",
+        "Libourne",
+        "Arcachon",
+        "Saint-Émilion",
+        "Pauillac"
+      ],
+      "deja": [
+        "Bordeaux"
+      ],
+      "faq": [
+        [
+          "Bordeaux fait-elle partie de votre secteur ?",
+          "Oui : nos équipes y interviennent régulièrement, et MTJ Sécurité Privée y a déjà travaillé."
+        ],
+        [
+          "Pouvez-vous sécuriser une réception dans un château ?",
+          "Oui : accueil des invités, contrôle des accès, surveillance du parking et garde de nuit."
+        ]
+      ],
+      "liens": [
+        [
+          "/securite-privee-bordeaux",
+          "Sécurité privée à Bordeaux"
+        ],
+        [
+          "/maitre-chien-bordeaux",
+          "Maître-chien à Bordeaux"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-landes",
+      "nom": "Landes",
+      "code": "40",
+      "dans": "dans les Landes",
+      "description": "Sécurité privée dans les Landes : Mont-de-Marsan, Dax, Capbreton, Hossegor, côte landaise et forêt. Maîtres-chiens, agents et sécurité des ferias.",
+      "intro": [
+        "Les Landes associent la plus grande forêt cultivée d'Europe, ses scieries et ses papeteries, à une côte très fréquentée l'été, de Biscarrosse à Hossegor et Capbreton, où se déroulent de grandes compétitions de surf. Mont-de-Marsan et Dax, ville thermale, ont leurs ferias et leurs arènes ; les vignobles de Tursan et les conserveries du foie gras complètent le tableau.",
+        "MTJ Sécurité Privée connaît la côte landaise, où ses équipes ont déjà été appelées. Les courses landaises, les fêtes patronales et les festivals de plage s'enchaînent de juin à septembre, puis les stations retrouvent leur calme."
+      ],
+      "sites": [
+        [
+          "Côte landaise et stations",
+          "Résidences, campings, ports et plages : surveillance l'été et pendant la fermeture."
+        ],
+        [
+          "Ferias et compétitions",
+          "Arènes de Dax et de Mont-de-Marsan, compétitions de surf : accueil, filtrage et contrôle des abords."
+        ],
+        [
+          "Forêt, scieries et papeteries",
+          "Stocks de bois, engins et ateliers : rondes cynophiles de nuit."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Ferias, fêtes de village et compétitions de surf.",
+        "residence": "Villas et résidences du littoral.",
+        "cyno": "Rondes autour des scieries et des sites isolés de la forêt.",
+        "ssiap": "Sécurité incendie des établissements thermaux et des hôtels."
+      },
+      "villes": [
+        "Mont-de-Marsan",
+        "Dax",
+        "Capbreton",
+        "Hossegor",
+        "Biscarrosse",
+        "Mimizan"
+      ],
+      "deja": [
+        "Capbreton",
+        "Le Penon"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous sécuriser une feria ?",
+          "Oui : accueil, contrôle des abords et des bodegas, gestion des flux et garde du matériel la nuit."
+        ],
+        [
+          "Intervenez-vous sur la côte landaise ?",
+          "Oui : MTJ Sécurité Privée y a déjà travaillé, à Capbreton et au Penon."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-bayonne-biarritz",
+          "Maître-chien à Bayonne et Biarritz"
+        ],
+        [
+          "/maitre-chien-bordeaux",
+          "Maître-chien à Bordeaux"
+        ],
+        [
+          "/maitre-chien-pau",
+          "Maître-chien à Pau"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-lot-et-garonne",
+      "nom": "Lot-et-Garonne",
+      "code": "47",
+      "dans": "en Lot-et-Garonne",
+      "description": "Sécurité privée en Lot-et-Garonne : maîtres-chiens et agents pour Agen, Villeneuve-sur-Lot, Marmande, les vergers et les stations fruitières.",
+      "intro": [
+        "Le Lot-et-Garonne est un grand jardin : pruneaux d'Agen, fraises, tomates de Marmande, noisettes et vergers couvrent les vallées du Lot et de la Garonne. Agen, sa préfecture, accueille agroalimentaire, pharmacie et logistique le long de l'autoroute ; Villeneuve-sur-Lot et Marmande complètent le réseau des villes. Le parc d'attractions de Walibi, près d'Agen, et le circuit de Nogaro voisin animent aussi la saison.",
+        "Stations fruitières, chambres froides, serres et matériel d'irrigation sont des cibles fréquentes, surtout pendant les récoltes. Le canal de Garonne, les bastides et les festivals d'été, comme celui de Garorock à Marmande, attirent aussi un large public venu de toute la région."
+      ],
+      "sites": [
+        [
+          "Stations fruitières et serres",
+          "Chambres froides, matériel et stocks : rondes de nuit pendant les récoltes."
+        ],
+        [
+          "Plateformes de l'autoroute",
+          "Entrepôts et transporteurs autour d'Agen : rondes cynophiles."
+        ],
+        [
+          "Sites pharmaceutiques et agroalimentaires",
+          "Ateliers et entrepôts : agents et rondes, selon les règles des sites."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des stations fruitières et des entrepôts.",
+        "industrie": "Sites agroalimentaires et pharmaceutiques.",
+        "evenementiel": "Fêtes du pruneau, festivals et marchés d'été."
+      },
+      "villes": [
+        "Agen",
+        "Villeneuve-sur-Lot",
+        "Marmande",
+        "Nérac",
+        "Tonneins",
+        "Fumel"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller une station fruitière pendant la récolte ?",
+          "Oui : rondes renforcées autour des chambres froides, des quais et du matériel."
+        ],
+        [
+          "Venez-vous jusqu'à Agen ?",
+          "Oui, en grand déplacement, depuis Toulon ou depuis nos missions de Bordeaux et de Toulouse."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-bordeaux",
+          "Maître-chien à Bordeaux"
+        ],
+        [
+          "/maitre-chien-toulouse",
+          "Maître-chien à Toulouse"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-pyrenees-atlantiques",
+      "nom": "Pyrénées-Atlantiques",
+      "code": "64",
+      "dans": "dans les Pyrénées-Atlantiques",
+      "titre": "Sécurité privée Pyrénées-Atlantiques (64) | MTJ Sécurité Privée",
+      "description": "Sécurité privée dans les Pyrénées-Atlantiques : Pau, Bayonne, Biarritz, côte basque, fêtes de Bayonne, Béarn. Maîtres-chiens, agents, événementiel.",
+      "intro": [
+        "Les Pyrénées-Atlantiques réunissent le Pays basque et le Béarn. Sur la côte, Biarritz, Bayonne, Anglet et Saint-Jean-de-Luz accueillent palaces, villas, compétitions de surf et les grandes fêtes de Bayonne ; dans l'intérieur, Pau vit de l'énergie, de l'aéronautique et de ses grands événements sportifs, et le bassin de Lacq garde son industrie chimique.",
+        "Grandes fêtes, propriétés de prestige et sites industriels : la sécurité y demande des équipes à l'aise partout. Les stations de ski de la vallée d'Ossau et de la Pierre-Saint-Martin, les fêtes de village et les grands marchés de Noël prolongent la saison au-delà de l'été."
+      ],
+      "sites": [
+        [
+          "Fêtes et grands événements",
+          "Fêtes de Bayonne, festivals, grands prix et compétitions : accueil, filtrage et contrôle des abords."
+        ],
+        [
+          "Villas et palaces de la côte basque",
+          "Propriétés, hôtels et résidences : rondes discrètes et surveillance pendant les absences."
+        ],
+        [
+          "Industrie du Béarn",
+          "Sites de Lacq et de l'agglomération paloise, en dehors des zones classées : rondes de nuit."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Fêtes de Bayonne, festivals et grandes compétitions.",
+        "cynodex": "Contrôle des espaces avant les grands rassemblements.",
+        "residence": "Villas et propriétés de la côte basque.",
+        "cyno": "Rondes de nuit sur les sites industriels du Béarn.",
+        "ssiap": "Sécurité incendie des palaces et des centres de congrès."
+      },
+      "villes": [
+        "Pau",
+        "Bayonne",
+        "Biarritz",
+        "Anglet",
+        "Saint-Jean-de-Luz",
+        "Oloron-Sainte-Marie",
+        "Orthez"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous renforcer la sécurité pendant les fêtes de Bayonne ?",
+          "Oui : agents et maîtres-chiens pour l'accueil, le filtrage, le contrôle des abords et la garde du matériel."
+        ],
+        [
+          "Intervenez-vous dans le Béarn ?",
+          "Oui, de Pau à Oloron et au bassin de Lacq, comme sur la côte basque."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-bayonne-biarritz",
+          "Maître-chien à Bayonne et Biarritz"
+        ],
+        [
+          "/maitre-chien-pau",
+          "Maître-chien à Pau"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-deux-sevres",
+      "nom": "Deux-Sèvres",
+      "code": "79",
+      "dans": "dans les Deux-Sèvres",
+      "description": "Sécurité privée dans les Deux-Sèvres : maîtres-chiens et agents pour Niort, Bressuire, Parthenay, le Marais poitevin et les zones d'activités.",
+      "intro": [
+        "Les Deux-Sèvres sont connues pour Niort, capitale des mutuelles d'assurance, avec ses grands sièges et leurs bureaux, et pour le Marais poitevin, la Venise verte, qui attire visiteurs et bateliers l'été. Au nord, le bocage de Bressuire et de Parthenay accueille agroalimentaire, mécanique et élevage.",
+        "Grands immeubles de bureaux, entreprises de campagne et sites touristiques : chaque lieu a ses horaires et ses risques. Les foires, les festivals d'été, les concerts en plein air et les grands rendez-vous agricoles, comme les foires aux bestiaux de Parthenay, rassemblent régulièrement un large public."
+      ],
+      "sites": [
+        [
+          "Sièges et immeubles de bureaux de Niort",
+          "Accueil, contrôle des accès, rondes de nuit et sécurité incendie."
+        ],
+        [
+          "Bocage et zones d'activités",
+          "Ateliers, abattoirs, entrepôts : rondes cynophiles autour des bâtiments."
+        ],
+        [
+          "Marais poitevin",
+          "Embarcadères, gîtes et sites de visite : surveillance l'été et pendant la fermeture."
+        ]
+      ],
+      "metiers": {
+        "ssiap": "Sécurité incendie des immeubles de bureaux et des sièges.",
+        "securite": "Accueil et contrôle des accès des sites tertiaires.",
+        "cyno": "Rondes de nuit dans les zones d'activités du bocage."
+      },
+      "villes": [
+        "Niort",
+        "Bressuire",
+        "Parthenay",
+        "Thouars",
+        "Melle",
+        "Coulon"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous assurer l'accueil et la sécurité d'un siège à Niort ?",
+          "Oui : agents d'accueil et de sécurité, rondes, sécurité incendie, de jour comme de nuit."
+        ],
+        [
+          "Venez-vous jusque dans les Deux-Sèvres ?",
+          "Oui, en grand déplacement, comme pour nos missions de Poitiers et de La Rochelle."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-poitiers",
+          "Maître-chien à Poitiers"
+        ],
+        [
+          "/maitre-chien-la-rochelle",
+          "Maître-chien à La Rochelle"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-vienne",
+      "nom": "Vienne",
+      "code": "86",
+      "dans": "dans la Vienne",
+      "description": "Sécurité privée dans la Vienne : Poitiers, Châtellerault, le Futuroscope et ses abords. Maîtres-chiens, agents, SSIAP et sécurité événementielle.",
+      "intro": [
+        "La Vienne s'organise autour de Poitiers, ville universitaire et administrative, et du Futuroscope, grand parc de loisirs entouré d'hôtels, d'un palais des congrès et d'une technopole. Châtellerault garde son industrie mécanique et automobile ; le reste du département vit de l'agriculture, de la logistique le long de l'autoroute et du tourisme, de Chauvigny à Montmorillon.",
+        "MTJ Sécurité Privée a déjà travaillé à Poitiers, et ses équipes connaissent bien les grands sites du département. Les festivals d'été, les grands salons et les rencontres sportives de l'agglomération rassemblent aussi un public venu de toute la région."
+      ],
+      "sites": [
+        [
+          "Parc de loisirs et technopole",
+          "Hôtels, palais des congrès, parkings : accueil, filtrage et sécurité incendie."
+        ],
+        [
+          "Industrie de Châtellerault",
+          "Ateliers mécaniques et entrepôts : rondes de nuit pendant les arrêts."
+        ],
+        [
+          "Plateformes de l'autoroute",
+          "Entrepôts et transporteurs : rondes cynophiles autour des bâtiments."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Congrès, spectacles et grands rassemblements.",
+        "ssiap": "Sécurité incendie des hôtels et des établissements qui reçoivent du public.",
+        "cyno": "Rondes de nuit sur les zones logistiques et industrielles.",
+        "securite": "Accueil et rondes des sites universitaires et administratifs."
+      },
+      "villes": [
+        "Poitiers",
+        "Châtellerault",
+        "Chasseneuil-du-Poitou",
+        "Loudun",
+        "Montmorillon",
+        "Chauvigny"
+      ],
+      "deja": [
+        "Poitiers"
+      ],
+      "faq": [
+        [
+          "Avez-vous déjà travaillé à Poitiers ?",
+          "Oui : MTJ Sécurité Privée y a déjà travaillé, et ses équipes interviennent dans tout le département."
+        ],
+        [
+          "Pouvez-vous sécuriser un congrès près du Futuroscope ?",
+          "Oui : accueil des participants, contrôle des accès, sécurité incendie et garde du matériel la nuit."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-poitiers",
+          "Maître-chien à Poitiers"
+        ],
+        [
+          "/maitre-chien-tours",
+          "Maître-chien à Tours"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-haute-vienne",
+      "nom": "Haute-Vienne",
+      "code": "87",
+      "dans": "en Haute-Vienne",
+      "description": "Sécurité privée en Haute-Vienne : Limoges, Saint-Junien, Bessines-sur-Gartempe, monts d'Ambazac. Maîtres-chiens, agents, SSIAP et événementiel.",
+      "intro": [
+        "La Haute-Vienne, c'est d'abord Limoges, capitale des arts du feu, de la porcelaine et de l'émail, ville universitaire, hospitalière et de grands événements sportifs. Autour, Saint-Junien et sa ganterie, les monts d'Ambazac, le lac de Vassivière, et le nord du département, autour de Bessines-sur-Gartempe, marqué par son passé minier.",
+        "MTJ Sécurité Privée a déjà travaillé dans le département, à Limoges comme dans le nord haut-viennois. Le festival des francophonies, les foires et les rencontres sportives animent la ville toute l'année."
+      ],
+      "sites": [
+        [
+          "Manufactures et ateliers",
+          "Porcelaine, cuir et mécanique : rondes de nuit autour des ateliers et des stocks."
+        ],
+        [
+          "Salles et grands événements",
+          "Matchs, concerts et congrès de Limoges : accueil, filtrage et sécurité incendie."
+        ],
+        [
+          "Anciens sites miniers et zones isolées",
+          "Bâtiments, clôtures et accès : rondes cynophiles contre les intrusions."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Matchs et concerts de l'agglomération de Limoges.",
+        "cyno": "Rondes autour des ateliers et des sites isolés.",
+        "ssiap": "Sécurité incendie des hôpitaux, des salles et des hôtels.",
+        "industrie": "Manufactures et entrepôts."
+      },
+      "villes": [
+        "Limoges",
+        "Saint-Junien",
+        "Panazol",
+        "Couzeix",
+        "Bessines-sur-Gartempe",
+        "Saint-Yrieix-la-Perche"
+      ],
+      "deja": [
+        "Limoges",
+        "Bessines-sur-Gartempe"
+      ],
+      "faq": [
+        [
+          "Avez-vous déjà travaillé à Limoges ?",
+          "Oui : MTJ Sécurité Privée y a déjà travaillé, ainsi qu'à Bessines-sur-Gartempe."
+        ],
+        [
+          "Pouvez-vous sécuriser un match ou un concert à Limoges ?",
+          "Oui : accueil, palpation, filtrage, contrôle des abords et des parkings, en lien avec l'organisateur."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-limoges",
+          "Maître-chien à Limoges"
+        ],
+        [
+          "/maitre-chien-poitiers",
+          "Maître-chien à Poitiers"
+        ]
+      ]
+    }
+  ]
+}

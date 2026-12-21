@@ -1,0 +1,829 @@
+{
+  "region": {
+    "slug": "/securite-privee-region-auvergne-rhone-alpes",
+    "nom": "Auvergne-Rhône-Alpes",
+    "dans": "en Auvergne-Rhône-Alpes",
+    "titre": "Sécurité privée Auvergne-Rhône-Alpes | MTJ Sécurité Privée",
+    "description": "Agents de sécurité, maîtres-chiens, SSIAP et sécurité événementielle en Auvergne-Rhône-Alpes : métropole lyonnaise, Alpes, Auvergne. Devis gratuit.",
+    "intro": [
+      "Auvergne-Rhône-Alpes réunit des mondes très différents : la métropole lyonnaise, ses plateformes logistiques et sa vallée de la chimie ; les Alpes, de Grenoble à Annecy et Chambéry, avec leurs stations, leurs ateliers de mécanique de précision et leurs grands chantiers ; l'Auvergne volcanique, autour de Clermont-Ferrand ; et la vallée du Rhône, de Lyon à Valence, axe de passage vers la Méditerranée.",
+      "Lyon, Grenoble et Annecy font partie de notre secteur. Ailleurs dans la région, nos équipes interviennent en grand déplacement depuis Toulon, avec leur équipement et, pour les maîtres-chiens, leur chien."
+    ],
+    "sites": [
+      [
+        "Plateformes logistiques et industrie",
+        "Est lyonnais, plaine de l'Ain, vallée du Rhône, sillon alpin : rondes de nuit autour des quais, des remorques et des clôtures, en dehors des zones classées."
+      ],
+      [
+        "Stations et sites de montagne",
+        "Résidences fermées entre deux saisons, chantiers d'été en altitude, garages d'engins et remontées mécaniques."
+      ],
+      [
+        "Grands événements",
+        "Fêtes et festivals de la métropole lyonnaise, compétitions sportives en montagne, salons et concerts : accueil, filtrage et contrôle des abords."
+      ]
+    ],
+    "metiers": {
+      "cyno": "Rondes de nuit sur les grands sites logistiques et les chantiers alpins.",
+      "cynodex": "Contrôle des salles et des espaces avant un grand rassemblement.",
+      "ssiap": "Sécurité incendie des établissements recevant du public et des immeubles de grande hauteur de la métropole.",
+      "evenementiel": "Accueil, filtrage et contrôle des abords des concerts et festivals.",
+      "chantier": "Engins et matériaux des grands projets urbains et des ouvrages de montagne.",
+      "securite": "Sites industriels, commerces et résidences."
+    },
+    "faq": [
+      [
+        "Intervenez-vous dans toute la région ?",
+        "Oui : Lyon, Grenoble et Annecy font partie de notre secteur ; ailleurs, nos équipes partent en grand déplacement, transport et hébergement organisés par nos soins."
+      ],
+      [
+        "Pouvez-vous travailler en montagne l'hiver ?",
+        "Oui : les rondes et l'accès au site sont définis avec vous avant la mission, selon la neige et le terrain."
+      ]
+    ],
+    "liens": [
+      [
+        "/securite-privee-lyon",
+        "Sécurité privée à Lyon"
+      ],
+      [
+        "/securite-privee-grenoble",
+        "Sécurité privée à Grenoble"
+      ],
+      [
+        "/securite-privee-annecy",
+        "Sécurité privée à Annecy"
+      ],
+      [
+        "/maitre-chien-lyon",
+        "Maître-chien à Lyon"
+      ],
+      [
+        "/maitre-chien-clermont-ferrand",
+        "Maître-chien à Clermont-Ferrand"
+      ]
+    ]
+  },
+  "departements": [
+    {
+      "slug": "/securite-privee-departement-ain",
+      "nom": "Ain",
+      "code": "01",
+      "dans": "dans l'Ain",
+      "description": "Sécurité privée dans l'Ain : maîtres-chiens et agents pour la plaine de l'Ain, Bourg-en-Bresse, Oyonnax, le pays de Gex et le Bugey.",
+      "intro": [
+        "L'Ain s'étend de la Bresse au pays de Gex, aux portes de Genève. La plaine de l'Ain accueille l'un des grands parcs industriels de la région, Oyonnax et sa vallée concentrent la plasturgie, Bourg-en-Bresse vit de l'agroalimentaire et des services, et le Bugey garde ses vignes, ses forêts et ses barrages sur le Rhône.",
+        "Entre la métropole lyonnaise et la Suisse, le département est traversé par les autoroutes et les flux de marchandises : entrepôts, ateliers et chantiers y restent souvent seuls la nuit. Les stations du pays de Gex et du Jura voisin complètent un territoire très varié."
+      ],
+      "sites": [
+        [
+          "Parc industriel de la plaine de l'Ain",
+          "Entrepôts, ateliers et parkings de transporteurs : rondes cynophiles autour des bâtiments et des clôtures."
+        ],
+        [
+          "Plasturgie d'Oyonnax",
+          "Moules, machines et stocks de matière : surveillance pendant les arrêts et les week-ends."
+        ],
+        [
+          "Pays de Gex",
+          "Villas, résidences et zones d'activités proches de Genève : rondes de nuit et surveillance pendant les absences."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes de nuit sur les grands entrepôts de la plaine de l'Ain.",
+        "industrie": "Ateliers de plasturgie et sites agroalimentaires.",
+        "residence": "Villas et résidences du pays de Gex.",
+        "chantier": "Garde des chantiers de l'est lyonnais qui débordent sur l'Ain."
+      },
+      "villes": [
+        "Bourg-en-Bresse",
+        "Oyonnax",
+        "Ambérieu-en-Bugey",
+        "Gex",
+        "Ferney-Voltaire",
+        "Belley"
+      ],
+      "deja": [
+        "Gex"
+      ],
+      "faq": [
+        [
+          "Intervenez-vous dans le pays de Gex ?",
+          "Oui : MTJ Sécurité Privée y a déjà travaillé, et nos équipes interviennent dans tout le département."
+        ],
+        [
+          "Pouvez-vous garder un entrepôt de la plaine de l'Ain le week-end ?",
+          "Oui : rondes cynophiles du vendredi soir au lundi matin, à la fréquence convenue avec vous."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-lyon",
+          "Maître-chien à Lyon"
+        ],
+        [
+          "/securite-privee-lyon",
+          "Sécurité privée à Lyon"
+        ],
+        [
+          "/maitre-chien-annecy",
+          "Maître-chien à Annecy"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-allier",
+      "nom": "Allier",
+      "code": "03",
+      "dans": "dans l'Allier",
+      "description": "Sécurité privée dans l'Allier : maîtres-chiens et agents pour Moulins, Vichy, Montluçon, les sites industriels et les propriétés du Bourbonnais.",
+      "intro": [
+        "Au nord de l'Auvergne, l'Allier réunit trois villes aux visages très différents : Moulins, ancienne capitale des ducs de Bourbon ; Vichy, ville thermale, de congrès et de sport ; Montluçon, ville industrielle de la pneumatique, de la mécanique et de la défense. Autour, le bocage bourbonnais, les forêts de chênes de Tronçais et de grandes exploitations d'élevage.",
+        "Un département rural, aux sites souvent étendus : usines, châteaux, haras et fermes isolées, où la ronde cynophile est la manière la plus sûre de voir ce qui se passe la nuit."
+      ],
+      "sites": [
+        [
+          "Industrie de Montluçon et de Commentry",
+          "Ateliers, entrepôts et parkings : rondes de nuit, selon les règles d'accès des sites."
+        ],
+        [
+          "Vichy, ses congrès et ses compétitions",
+          "Centres de congrès, hôtels, stades et hippodrome : accueil, filtrage et sécurité incendie."
+        ],
+        [
+          "Châteaux et grandes propriétés",
+          "Domaines, haras et maisons de maître : surveillance pendant les absences."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des usines et des propriétés isolées du bocage.",
+        "evenementiel": "Compétitions sportives et congrès de Vichy.",
+        "ssiap": "Sécurité incendie des hôtels et des établissements thermaux.",
+        "industrie": "Sites mécaniques et de la défense, avec des agents formés aux consignes."
+      },
+      "villes": [
+        "Moulins",
+        "Vichy",
+        "Montluçon",
+        "Commentry",
+        "Cusset",
+        "Yzeure"
+      ],
+      "faq": [
+        [
+          "Venez-vous jusqu'à Montluçon ?",
+          "Oui, en grand déplacement depuis Toulon ou depuis nos missions de Clermont-Ferrand, transport et hébergement organisés par nos soins."
+        ],
+        [
+          "Pouvez-vous sécuriser un congrès à Vichy ?",
+          "Oui : accueil des participants, contrôle des accès, sécurité incendie et garde du matériel la nuit."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-clermont-ferrand",
+          "Maître-chien à Clermont-Ferrand"
+        ],
+        [
+          "/maitre-chien-limoges",
+          "Maître-chien à Limoges"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-ardeche",
+      "nom": "Ardèche",
+      "code": "07",
+      "dans": "en Ardèche",
+      "description": "Sécurité privée en Ardèche : gorges de l'Ardèche, campings, vallée du Rhône et plateaux. Maîtres-chiens et agents, été comme hiver.",
+      "intro": [
+        "L'Ardèche est d'abord une destination d'été : les gorges et le pont d'Arc, la grotte Chauvet, les rivières où l'on descend en canoë, les campings et les villages de caractère. La vallée du Rhône, d'Annonay au Teil, concentre l'industrie et les zones d'activités, et les plateaux du nord, autour du mont Gerbier-de-Jonc, gardent leurs fermes et leurs forêts.",
+        "La population double pendant les vacances, puis les sites ferment : campings, bases de loisirs et résidences demandent alors une surveillance discrète jusqu'au printemps."
+      ],
+      "sites": [
+        [
+          "Campings et bases de loisirs",
+          "Mobil-homes, canoës, piscines et accueil : surveillance l'été et pendant la fermeture."
+        ],
+        [
+          "Vallée du Rhône",
+          "Usines, entrepôts et chantiers d'Annonay, de Tournon et du Teil : rondes de nuit autour des bâtiments."
+        ],
+        [
+          "Festivals et rassemblements d'été",
+          "Concerts, fêtes et événements sportifs en plein air : accueil, filtrage et garde du matériel."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des campings fermés et des sites isolés des plateaux.",
+        "evenementiel": "Festivals d'été et descentes sportives des rivières.",
+        "industrie": "Sites industriels de la vallée du Rhône.",
+        "residence": "Maisons de village et résidences secondaires."
+      },
+      "villes": [
+        "Privas",
+        "Annonay",
+        "Aubenas",
+        "Tournon-sur-Rhône",
+        "Le Teil",
+        "Vallon-Pont-d'Arc"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller un camping fermé l'hiver ?",
+          "Oui : rondes de nuit autour des mobil-homes, des bâtiments d'accueil et du matériel, jusqu'à la réouverture."
+        ],
+        [
+          "Intervenez-vous dans les gorges de l'Ardèche en été ?",
+          "Oui : accueil, contrôle des parkings et surveillance de nuit pendant la saison."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-valence",
+          "Maître-chien à Valence"
+        ],
+        [
+          "/maitre-chien-avignon",
+          "Maître-chien à Avignon"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-cantal",
+      "nom": "Cantal",
+      "code": "15",
+      "dans": "dans le Cantal",
+      "description": "Sécurité privée dans le Cantal : maîtres-chiens et agents pour Aurillac, Saint-Flour, les monts du Cantal, la station du Lioran et les sites isolés.",
+      "intro": [
+        "Au cœur du Massif central, le Cantal est un pays de volcans, de pâturages et de fromages. Aurillac, sa préfecture, accueille chaque été un grand festival de théâtre de rue ; Saint-Flour domine la Planèze ; la station du Lioran attire les skieurs l'hiver, et les burons, les estives et les barrages de la Dordogne et de la Truyère marquent le paysage.",
+        "Département peu peuplé, aux distances longues : les sites isolés, fermes, chantiers ou installations électriques, y restent souvent sans personne la nuit."
+      ],
+      "sites": [
+        [
+          "Festival de théâtre de rue d'Aurillac",
+          "Scènes, rues, parkings et matériel : accueil, filtrage et garde de nuit pendant le festival."
+        ],
+        [
+          "Station du Lioran",
+          "Résidences, garages d'engins et remontées mécaniques : rondes pendant les nuits d'hiver et l'intersaison."
+        ],
+        [
+          "Fromageries et coopératives",
+          "Caves d'affinage, stocks et camions : rondes autour des bâtiments."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Festival de théâtre de rue et grands rassemblements d'été.",
+        "cyno": "Rondes autour des coopératives, des scieries et des installations isolées.",
+        "chantier": "Garde des chantiers routiers et des ouvrages hydrauliques."
+      },
+      "villes": [
+        "Aurillac",
+        "Saint-Flour",
+        "Mauriac",
+        "Murat",
+        "Ytrac",
+        "Arpajon-sur-Cère"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous renforcer la sécurité pendant le festival d'Aurillac ?",
+          "Oui : accueil du public, contrôle des accès, garde du matériel et rondes de nuit autour des lieux de spectacle."
+        ],
+        [
+          "Venez-vous jusque dans le Cantal ?",
+          "Oui, en grand déplacement : le binôme arrive avec son chien et son équipement, hébergement organisé par nos soins."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-clermont-ferrand",
+          "Maître-chien à Clermont-Ferrand"
+        ],
+        [
+          "/maitre-chien-limoges",
+          "Maître-chien à Limoges"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-drome",
+      "nom": "Drôme",
+      "code": "26",
+      "dans": "dans la Drôme",
+      "description": "Sécurité privée dans la Drôme : maîtres-chiens et agents pour Valence, Montélimar, Romans, la vallée du Rhône, le Vercors et la Drôme provençale.",
+      "intro": [
+        "La Drôme suit la vallée du Rhône, de Saint-Vallier à Pierrelatte, avec Valence, Romans-sur-Isère et Montélimar, ses zones logistiques et ses grands sites industriels. À l'est, le Vercors et le Diois offrent stations et grands espaces ; au sud, la Drôme provençale vit de la lavande, de l'olive, de la truffe et du vin.",
+        "Les entrepôts de l'autoroute du Soleil, les vergers de la plaine et les domaines du sud demandent chacun une protection différente, de nuit comme pendant les récoltes. Le département accueille aussi de grands rendez-vous, comme les fêtes et festivals de Valence ou les courses cyclistes qui traversent le Diois, et une industrie nucléaire à Tricastin, dont les abords et les sous-traitants demandent des agents rigoureux."
+      ],
+      "sites": [
+        [
+          "Zones logistiques de la vallée du Rhône",
+          "Entrepôts, quais, remorques et parkings de poids lourds : rondes cynophiles de nuit."
+        ],
+        [
+          "Vergers et stations fruitières",
+          "Chambres froides, matériel agricole et irrigation : surveillance pendant les récoltes."
+        ],
+        [
+          "Vercors et Drôme provençale",
+          "Résidences secondaires, domaines, gîtes et sites de loisirs : rondes pendant les absences."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes de nuit sur les plateformes logistiques et autour des stations fruitières.",
+        "industrie": "Sites industriels de la vallée, en dehors des zones classées.",
+        "residence": "Mas et propriétés de la Drôme provençale.",
+        "evenementiel": "Festivals d'été et marchés de Nyons, de Dieulefit et de Valence."
+      },
+      "villes": [
+        "Valence",
+        "Montélimar",
+        "Romans-sur-Isère",
+        "Pierrelatte",
+        "Nyons",
+        "Die",
+        "Crest"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller un entrepôt sur l'autoroute du Soleil ?",
+          "Oui : rondes autour des quais, des remorques et des clôtures, de nuit et le week-end."
+        ],
+        [
+          "Intervenez-vous dans le Vercors ?",
+          "Oui, comme dans tout le département, pour les stations, les chantiers et les propriétés isolées."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-valence",
+          "Maître-chien à Valence"
+        ],
+        [
+          "/maitre-chien-avignon",
+          "Maître-chien à Avignon"
+        ],
+        [
+          "/maitre-chien-grenoble",
+          "Maître-chien à Grenoble"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-isere",
+      "nom": "Isère",
+      "code": "38",
+      "dans": "en Isère",
+      "description": "Sécurité privée en Isère : Grenoble, Vienne, Bourgoin, Voiron, stations de Chamrousse et des Alpes. Maîtres-chiens, agents, SSIAP et chantiers.",
+      "intro": [
+        "L'Isère associe Grenoble, ville de recherche, d'électronique et d'industrie, la vallée du Grésivaudan et ses sites de haute technologie, le nord Isère et ses plateformes logistiques autour de Bourgoin-Jallieu et de L'Isle-d'Abeau, et Vienne, au bord du Rhône, avec son festival de jazz dans le théâtre antique. Les massifs de Belledonne, de Chartreuse et de l'Oisans accueillent stations et chantiers de montagne.",
+        "Nos équipes connaissent bien le département : laboratoires, entrepôts, stations et événements d'été y demandent des métiers très différents."
+      ],
+      "sites": [
+        [
+          "Plateformes du nord Isère",
+          "Entrepôts, quais et remorques autour de Saint-Quentin-Fallavier : rondes cynophiles de nuit."
+        ],
+        [
+          "Recherche et industrie grenobloises",
+          "Bâtiments de recherche, ateliers et parkings : agents et rondes, selon les règles de sûreté des sites."
+        ],
+        [
+          "Stations et massifs",
+          "Chamrousse, Chartreuse, Oisans : résidences, garages d'engins et chantiers d'altitude."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes de nuit sur les grands entrepôts du nord Isère.",
+        "industrie": "Sites de recherche et d'industrie, avec des agents formés aux consignes de sûreté.",
+        "evenementiel": "Festival de jazz de Vienne et grands concerts de l'agglomération grenobloise.",
+        "chantier": "Chantiers urbains et ouvrages de montagne.",
+        "ssiap": "Sécurité incendie des immeubles et des établissements qui reçoivent du public."
+      },
+      "villes": [
+        "Grenoble",
+        "Vienne",
+        "Bourgoin-Jallieu",
+        "Voiron",
+        "Échirolles",
+        "Saint-Martin-d'Hères",
+        "Chamrousse"
+      ],
+      "deja": [
+        "Vienne",
+        "Reventin-Vaugris",
+        "Chamrousse",
+        "Le Sappey-en-Chartreuse"
+      ],
+      "faq": [
+        [
+          "Grenoble fait-elle partie de votre secteur ?",
+          "Oui : nos équipes y interviennent régulièrement, comme dans tout l'Isère."
+        ],
+        [
+          "Pouvez-vous sécuriser un concert dans un théâtre antique ?",
+          "Oui : accueil, filtrage, contrôle des abords et des zones techniques, en lien avec l'organisation."
+        ]
+      ],
+      "liens": [
+        [
+          "/securite-privee-grenoble",
+          "Sécurité privée à Grenoble"
+        ],
+        [
+          "/maitre-chien-grenoble",
+          "Maître-chien à Grenoble"
+        ],
+        [
+          "/maitre-chien-lyon",
+          "Maître-chien à Lyon"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-loire",
+      "nom": "Loire",
+      "code": "42",
+      "dans": "dans la Loire",
+      "description": "Sécurité privée dans la Loire : Saint-Étienne, Roanne, Montbrison. Maîtres-chiens, agents et sécurité événementielle pour stades, usines et entrepôts.",
+      "intro": [
+        "La Loire est marquée par son histoire industrielle : la mine, l'armurerie, le cycle et la métallurgie ont façonné Saint-Étienne, aujourd'hui ville du design, de l'optique et de la santé. Roanne garde son textile et sa mécanique, la plaine du Forez ses entreprises agroalimentaires, et le stade stéphanois attire chaque saison un public fervent.",
+        "Usines anciennes ou neuves, friches en reconversion, entrepôts et grands matchs : un département qui demande à la fois des maîtres-chiens et des équipes d'événementiel."
+      ],
+      "sites": [
+        [
+          "Stade et salles stéphanoises",
+          "Matchs, concerts et salons : accueil, filtrage, contrôle des abords et des parkings."
+        ],
+        [
+          "Friches et reconversions",
+          "Bâtiments industriels vides en attente de travaux : rondes contre les intrusions et les vols de métaux."
+        ],
+        [
+          "Zones d'activités du Forez et du Roannais",
+          "Ateliers, entrepôts et transporteurs : rondes de nuit autour des bâtiments."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Matchs et concerts de Saint-Étienne.",
+        "cyno": "Rondes dans les friches et autour des entrepôts.",
+        "chantier": "Garde des chantiers de reconversion des anciens sites industriels.",
+        "industrie": "Ateliers de mécanique et sites agroalimentaires."
+      },
+      "villes": [
+        "Saint-Étienne",
+        "Roanne",
+        "Saint-Chamond",
+        "Firminy",
+        "Montbrison",
+        "Andrézieux-Bouthéon"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous sécuriser un match à Saint-Étienne ?",
+          "Oui : accueil, palpation, filtrage, contrôle des abords et des parkings, en lien avec l'organisateur."
+        ],
+        [
+          "Pouvez-vous garder une friche industrielle ?",
+          "Oui : le chien repère une présence dans les grands bâtiments vides, et chaque ronde dissuade les intrusions."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-saint-etienne",
+          "Maître-chien à Saint-Étienne"
+        ],
+        [
+          "/maitre-chien-lyon",
+          "Maître-chien à Lyon"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-haute-loire",
+      "nom": "Haute-Loire",
+      "code": "43",
+      "dans": "en Haute-Loire",
+      "description": "Sécurité privée en Haute-Loire : maîtres-chiens et agents pour Le Puy-en-Velay, Yssingeaux, Brioude, les fêtes et les sites isolés du Velay.",
+      "intro": [
+        "La Haute-Loire est le pays du Velay : Le Puy-en-Velay, ses rochers volcaniques et sa cathédrale, point de départ d'un grand chemin de pèlerinage vers Compostelle ; Yssingeaux et Monistrol-sur-Loire, tournés vers Saint-Étienne et leurs entreprises de plasturgie ; Brioude et la vallée de l'Allier au nord-ouest.",
+        "Les fêtes Renaissance du Puy, les festivals de plein air et les marchés attirent du monde, tandis que fermes, scieries et ateliers isolés restent seuls la nuit. Les dentelles, les lentilles vertes et la verveine du Velay font partie de son identité."
+      ],
+      "sites": [
+        [
+          "Fêtes et rassemblements du Puy",
+          "Fêtes historiques, pèlerinages et grandes manifestations : accueil, filtrage et garde du matériel."
+        ],
+        [
+          "Ateliers de l'Yssingelais",
+          "Plasturgie, mécanique et entrepôts : rondes pendant les arrêts et les week-ends."
+        ],
+        [
+          "Sites isolés du plateau",
+          "Scieries, exploitations et installations électriques : rondes cynophiles de nuit."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Fêtes historiques et festivals d'été.",
+        "cyno": "Rondes autour des scieries et des ateliers isolés.",
+        "industrie": "Ateliers de plasturgie et de mécanique."
+      },
+      "villes": [
+        "Le Puy-en-Velay",
+        "Yssingeaux",
+        "Monistrol-sur-Loire",
+        "Brioude",
+        "Sainte-Sigolène",
+        "Langeac"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous sécuriser une grande fête au Puy-en-Velay ?",
+          "Oui : accueil, contrôle des accès, gestion des flux et garde du matériel la nuit."
+        ],
+        [
+          "Venez-vous jusqu'en Haute-Loire ?",
+          "Oui, en grand déplacement depuis Toulon, transport et hébergement organisés par nos soins."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-saint-etienne",
+          "Maître-chien à Saint-Étienne"
+        ],
+        [
+          "/maitre-chien-clermont-ferrand",
+          "Maître-chien à Clermont-Ferrand"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-puy-de-dome",
+      "nom": "Puy-de-Dôme",
+      "code": "63",
+      "dans": "dans le Puy-de-Dôme",
+      "description": "Sécurité privée dans le Puy-de-Dôme : Clermont-Ferrand, Riom, Thiers, Issoire, stations du Sancy. Maîtres-chiens, agents, SSIAP et événementiel.",
+      "intro": [
+        "Le Puy-de-Dôme s'organise autour de Clermont-Ferrand, capitale du pneumatique, ville universitaire et de grands rendez-vous, comme son festival du court métrage. Autour, Riom et la Limagne, Thiers et sa coutellerie, Issoire et son aéronautique, et la chaîne des Puys, avec les stations du massif du Sancy et le lac Chambon.",
+        "Grandes usines, salles de congrès, stades et stations : la sécurité y couvre des métiers très variés, en ville comme en montagne."
+      ],
+      "sites": [
+        [
+          "Industrie clermontoise",
+          "Sites industriels, entrepôts et parkings : agents et rondes, selon les règles de sûreté des sites."
+        ],
+        [
+          "Salles, stade et congrès",
+          "Concerts, matchs de rugby et festivals : accueil, filtrage et sécurité incendie."
+        ],
+        [
+          "Stations du Sancy",
+          "Résidences, garages d'engins et remontées : rondes pendant la saison et l'intersaison."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Festivals, concerts et matchs de l'agglomération clermontoise.",
+        "ssiap": "Sécurité incendie des salles, des hôtels et des centres commerciaux.",
+        "cyno": "Rondes de nuit sur les zones d'activités et dans les stations.",
+        "industrie": "Sites de la coutellerie, de la métallurgie et de l'aéronautique."
+      },
+      "villes": [
+        "Clermont-Ferrand",
+        "Riom",
+        "Thiers",
+        "Issoire",
+        "Cournon-d'Auvergne",
+        "Ambert"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous intervenir à Clermont-Ferrand ?",
+          "Oui, en grand déplacement depuis Toulon, pour des missions ponctuelles comme pour des missions longues."
+        ],
+        [
+          "Pouvez-vous surveiller une station du Sancy hors saison ?",
+          "Oui : rondes de nuit autour des résidences, des commerces et des garages d'engins."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-clermont-ferrand",
+          "Maître-chien à Clermont-Ferrand"
+        ],
+        [
+          "/maitre-chien-limoges",
+          "Maître-chien à Limoges"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-rhone",
+      "nom": "Rhône",
+      "code": "69",
+      "dans": "dans le Rhône",
+      "description": "Sécurité privée dans le Rhône : Lyon, Villeurbanne, Villefranche, vallée de la chimie, est lyonnais, Beaujolais. Maîtres-chiens, agents, SSIAP.",
+      "intro": [
+        "Le Rhône, c'est la métropole lyonnaise, son centre historique, son quartier d'affaires de la Part-Dieu, ses stades, ses salles et ses salons, ses hôpitaux et ses universités. Au sud, la vallée de la chimie longe le fleuve ; à l'est, les plateformes logistiques s'étendent vers l'aéroport ; au nord, le Beaujolais et Villefranche-sur-Saône vivent de la vigne et de l'industrie.",
+        "Lyon fait partie de notre secteur, et le département est l'un de ceux où nos équipes ont déjà le plus travaillé, des coteaux du Rhône aux grands événements de la métropole."
+      ],
+      "sites": [
+        [
+          "Grands événements lyonnais",
+          "Fête des lumières, matchs, concerts et salons : accueil, filtrage, contrôle des abords et des parkings."
+        ],
+        [
+          "Plateformes de l'est lyonnais",
+          "Entrepôts, quais et remorques autour de l'aéroport : rondes cynophiles de nuit."
+        ],
+        [
+          "Vignobles et coteaux",
+          "Caves, chais et domaines du Beaujolais et des côtes du Rhône : surveillance pendant les vendanges."
+        ]
+      ],
+      "metiers": {
+        "evenementiel": "Matchs, concerts, salons et grandes fêtes de la métropole.",
+        "cynodex": "Contrôle des salles et des espaces avant les grands rassemblements.",
+        "ssiap": "Sécurité incendie des tours, des hôpitaux et des centres commerciaux.",
+        "cyno": "Rondes de nuit sur les plateformes logistiques et les chantiers.",
+        "industrie": "Abords des sites de la vallée de la chimie, en dehors des zones classées."
+      },
+      "villes": [
+        "Lyon",
+        "Villeurbanne",
+        "Vénissieux",
+        "Villefranche-sur-Saône",
+        "Givors",
+        "Condrieu",
+        "Ampuis"
+      ],
+      "deja": [
+        "Lyon",
+        "Condrieu",
+        "Ampuis"
+      ],
+      "faq": [
+        [
+          "Lyon fait-elle partie de votre secteur ?",
+          "Oui : nos équipes y interviennent régulièrement, et MTJ Sécurité Privée a déjà travaillé à Lyon et sur les coteaux du Rhône."
+        ],
+        [
+          "Pouvez-vous fournir des agents SSIAP pour une tour de bureaux ?",
+          "Oui : agents SSIAP pour la sécurité incendie, l'accueil et les rondes, de jour comme de nuit."
+        ]
+      ],
+      "liens": [
+        [
+          "/securite-privee-lyon",
+          "Sécurité privée à Lyon"
+        ],
+        [
+          "/maitre-chien-lyon",
+          "Maître-chien à Lyon"
+        ],
+        [
+          "/maitre-chien-saint-etienne",
+          "Maître-chien à Saint-Étienne"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-savoie",
+      "nom": "Savoie",
+      "code": "73",
+      "dans": "en Savoie",
+      "description": "Sécurité privée en Savoie : Chambéry, Aix-les-Bains, Albertville, Tarentaise, Maurienne et grandes stations. Maîtres-chiens, agents, chantiers.",
+      "intro": [
+        "La Savoie compte certaines des plus grandes stations de ski du monde, en Tarentaise et en Maurienne, avec leurs résidences, leurs hôtels et leurs chalets. Chambéry et Aix-les-Bains, au bord du lac du Bourget, concentrent services, commerces et zones d'activités ; Albertville garde le souvenir des Jeux olympiques ; la Maurienne accueille industrie et grands chantiers ferroviaires.",
+        "L'hiver, les stations débordent de monde ; entre deux saisons, elles se vident. Les deux moments demandent une présence sérieuse. Les sommets accueillent aussi de grandes compétitions de ski, de cyclisme et de trail, suivies par un public nombreux venu de toute l'Europe."
+      ],
+      "sites": [
+        [
+          "Grandes stations",
+          "Résidences, chalets, magasins, garages d'engins : rondes pendant les nuits d'hiver et l'intersaison."
+        ],
+        [
+          "Grands chantiers de Maurienne",
+          "Bases vie, engins, matériaux et tunnels : garde de nuit et de week-end."
+        ],
+        [
+          "Lac du Bourget et Chambéry",
+          "Villas, résidences et zones d'activités : rondes de nuit et surveillance pendant les absences."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes dans les stations et autour des bases vie de chantier.",
+        "chantier": "Garde des grands chantiers de vallée et d'altitude.",
+        "residence": "Chalets et résidences fermés entre deux séjours.",
+        "evenementiel": "Compétitions de ski et festivals d'été."
+      },
+      "villes": [
+        "Chambéry",
+        "Aix-les-Bains",
+        "Albertville",
+        "Saint-Jean-de-Maurienne",
+        "Bourg-Saint-Maurice",
+        "Moûtiers",
+        "Fontcouverte-la-Toussuire"
+      ],
+      "deja": [
+        "Fontcouverte-la-Toussuire"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller un chalet en Tarentaise ?",
+          "Oui : rondes de nuit autour du chalet, de ses accès et de ses garages, à la fréquence convenue avec vous."
+        ],
+        [
+          "Pouvez-vous garder un chantier en Maurienne ?",
+          "Oui : rondes cynophiles de nuit autour des engins, des conteneurs et des matériaux."
+        ]
+      ],
+      "liens": [
+        [
+          "/maitre-chien-chambery",
+          "Maître-chien à Chambéry"
+        ],
+        [
+          "/maitre-chien-annecy",
+          "Maître-chien à Annecy"
+        ],
+        [
+          "/maitre-chien-grenoble",
+          "Maître-chien à Grenoble"
+        ]
+      ]
+    },
+    {
+      "slug": "/securite-privee-departement-haute-savoie",
+      "nom": "Haute-Savoie",
+      "code": "74",
+      "dans": "en Haute-Savoie",
+      "description": "Sécurité privée en Haute-Savoie : maîtres-chiens, agents, SSIAP pour le bassin annécien, la vallée de l'Arve, le Chablais et le pays du Mont-Blanc.",
+      "intro": [
+        "La Haute-Savoie va du lac d'Annecy au Mont-Blanc. Le bassin annécien vit de ses entreprises, de son lac et de son festival du film d'animation ; la vallée de l'Arve concentre une multitude d'ateliers de décolletage ; le Genevois français, d'Annemasse à Saint-Julien, tourne autour de Genève ; le Chablais borde le Léman ; et les stations, des Aravis au pays du Mont-Blanc, remplissent chalets et résidences l'hiver.",
+        "Annecy fait partie de notre secteur, et nos équipes connaissent bien les vallées du département, des bords du lac aux pentes du Mont-Blanc."
+      ],
+      "sites": [
+        [
+          "Ateliers de la vallée de l'Arve",
+          "Machines et stocks de pièces de précision, la nuit et pendant les fermetures."
+        ],
+        [
+          "Stations et chalets",
+          "Résidences de tourisme, chalets fermés entre deux séjours, garages d'engins de damage."
+        ],
+        [
+          "Bords du lac et Genevois",
+          "Villas, propriétés et parcs d'activités proches de la frontière suisse."
+        ]
+      ],
+      "metiers": {
+        "cyno": "Rondes autour des ateliers de l'Arve et des chalets inoccupés.",
+        "evenementiel": "Festivals d'été et compétitions de montagne.",
+        "ssiap": "Hôtels et résidences de tourisme des stations.",
+        "chantier": "Chantiers de station et ouvrages de montagne, avec leurs bases vie.",
+        "residence": "Propriétés autour du lac et dans les stations.",
+        "securite": "Commerces et sites d'entreprises."
+      },
+      "villes": [
+        "Annecy",
+        "Annemasse",
+        "Thonon-les-Bains",
+        "Cluses",
+        "Sallanches",
+        "Chamonix-Mont-Blanc"
+      ],
+      "deja": [
+        "Annecy",
+        "Chamonix-Mont-Blanc",
+        "Magland"
+      ],
+      "faq": [
+        [
+          "Pouvez-vous surveiller un chalet tout l'hiver ?",
+          "Oui : rondes de nuit autour du chalet et de ses accès, à la fréquence convenue avec vous."
+        ],
+        [
+          "Intervenez-vous près de la frontière suisse ?",
+          "Oui, côté français, du Genevois au Chablais."
+        ]
+      ],
+      "liens": [
+        [
+          "/securite-privee-annecy",
+          "Sécurité privée à Annecy"
+        ],
+        [
+          "/maitre-chien-annecy",
+          "Maître-chien à Annecy"
+        ],
+        [
+          "/maitre-chien-chambery",
+          "Maître-chien à Chambéry"
+        ]
+      ]
+    }
+  ]
+}
