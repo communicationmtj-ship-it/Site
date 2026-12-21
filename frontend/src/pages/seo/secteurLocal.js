@@ -43,6 +43,8 @@ const PRESTATIONS = [
   'Agents SSIAP 1, 2 et 3 pour la sécurité incendie',
   'Sécurité événementielle : accueil, filtrage, contrôle périmétrique',
   'Surveillance de chantiers et de sites',
+  // Théo, appel du 21/12/2026 vers 01:25 (relayé par le pilote) : « intervention rapide et aussi tu peux mettre réponse 24-24 ».
+  'Intervention rapide et réponse 24 h/24',
 ];
 
 const lien = (p) => ({ href: p.slug, label: p.fil });
@@ -56,7 +58,7 @@ const faqCommune = (p) => [
   },
   {
     question: 'Comment obtenir un devis pour une mission de sécurité ?',
-    answer: `Pour obtenir un devis gratuit et personnalisé, vous pouvez nous contacter par téléphone au ${companyInfo.phone}, par email à ${companyInfo.email}, ou via notre formulaire de devis en ligne. Nous vous répondons sous 24h et établissons une proposition adaptée à vos besoins.`,
+    answer: `Pour obtenir un devis gratuit et personnalisé, vous pouvez nous contacter par téléphone au ${companyInfo.phone}, par email à ${companyInfo.email}, ou via notre formulaire de devis en ligne. Nous vous répondons 24 h/24 et établissons une proposition adaptée à vos besoins.`,
   },
 ];
 

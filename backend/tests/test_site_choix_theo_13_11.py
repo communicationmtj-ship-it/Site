@@ -87,6 +87,9 @@ def _marques(texte: str) -> str:
         texte = texte.replace(ancien, "«SECTEUR»")
     texte = re.sub(r"(?:(?:notre|nos|l'|les|son|ses) )?(?:unité|équipes?|maîtres-chiens(?: diplômés)?) CYNODEX",
                    "«CYNODEX»", texte)
+    # 21/12/2026 : Théo (appel vers 01:25, relayé par le pilote) : « intervention rapide et aussi tu peux mettre
+    # réponse 24-24 » ; la question du devis dit « Nous vous répondons 24 h/24 » au lieu de « sous 24h ».
+    texte = re.sub(r"Nous vous répondons (?:sous 24h|24 h/24)", "«RÉPONSE»", texte)
     return re.sub(r"\s+", " ", texte).strip()
 
 
