@@ -20,9 +20,10 @@ def test_les_icones_ont_leurs_tailles_et_un_fond():
     for nom, n in attendu.items():
         im = Image.open(PUBLIC / nom).convert("RGBA")
         assert im.size == (n, n), nom
-        centre_bord = im.getpixel((n // 2, max(1, n // 12)))
-        assert centre_bord[3] == 255 and max(centre_bord[:3]) < 40, (nom, "fond noir opaque attendu")
-        assert any(p[0] > 200 and p[3] > 200 for p in im.getdata()), (nom, "trident blanc attendu")
+        pixels = list(im.getdata())
+        noirs = sum(1 for p in pixels if p[3] == 255 and max(p[:3]) < 40)
+        assert noirs > 0.3 * len(pixels), (nom, "fond noir opaque attendu")
+        assert any(p[0] > 200 and p[3] > 200 for p in pixels), (nom, "motif blanc attendu")
     assert Image.open(PUBLIC / "apple-touch-icon.png").mode == "RGB"
 
 
