@@ -1,0 +1,549 @@
+{
+  "pages": [
+    {
+      "slug": "/maitre-chien-strasbourg",
+      "role": "ville",
+      "region": "est",
+      "nom": "Strasbourg",
+      "dans": "à Strasbourg",
+      "fil": "Maître-chien à Strasbourg",
+      "departement": "Bas-Rhin",
+      "code": "67",
+      "zone": [
+        "Strasbourg",
+        "Schiltigheim",
+        "Illkirch-Graffenstaden",
+        "Entzheim"
+      ],
+      "titre": "Maître-chien à Strasbourg (67) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Strasbourg : port rhénan, zones industrielles de la plaine du Rhin, marché de Noël, congrès et grands événements.",
+      "h1": "Maître-chien à Strasbourg et en Alsace du Nord",
+      "intro": [
+        "Ville européenne au bord du Rhin, Strasbourg possède l'un des grands ports fluviaux du pays, entouré de zones industrielles et logistiques. Elle accueille congrès, salons et sommets, et chaque hiver, son marché de Noël attire une foule venue de toute l'Europe.",
+        "Port, entrepôts et grands rassemblements : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Les sites strasbourgeois que protège le maître-chien",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Port rhénan et zones logistiques",
+            "texte": "Bassins, entrepôts, conteneurs et cours camions : rondes cynophiles le long des quais et des clôtures."
+          },
+          {
+            "h3": "Industrie de la plaine du Rhin",
+            "texte": "Ateliers, dépôts et parkings des zones industrielles, en dehors des zones classées : rondes de nuit autour des bâtiments."
+          },
+          {
+            "h3": "Marché de Noël, congrès et salons",
+            "texte": "Chalets, stands, matériel et zones de livraison : garde de nuit pendant toute la durée de l'événement."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Strasbourg",
+        "texte": "Par exemple :",
+        "liste": [
+          "Garde de nuit des chalets et des stocks pendant le marché de Noël",
+          "Rondes sur un entrepôt de la zone portuaire",
+          "Surveillance du matériel pendant le montage d'un congrès",
+          "Protection d'un chantier de bureaux le week-end"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous garder des chalets de marché la nuit ?",
+          "r": "Oui : rondes cynophiles entre les chalets et autour des stocks, de la fermeture du soir à l'ouverture du lendemain."
+        },
+        {
+          "q": "Intervenez-vous en Alsace depuis Toulon ?",
+          "r": "Oui, en grand déplacement : le binôme part avec son chien et son équipement ; transport et hébergement sont organisés par nos soins."
+        }
+      ],
+      "conclusion": "Port, entrepôt ou grand événement en Alsace : demandez votre devis gratuit pour un maître-chien à Strasbourg.",
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-mulhouse",
+        "/maitre-chien-metz",
+        "/maitre-chien-nancy"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-evenementiel",
+        "/maitre-chien-entrepot-logistique",
+        "/maitre-chien-detection-explosifs"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-metz",
+      "role": "ville",
+      "region": "est",
+      "nom": "Metz",
+      "dans": "à Metz",
+      "fil": "Maître-chien à Metz",
+      "departement": "Moselle",
+      "code": "57",
+      "zone": [
+        "Metz",
+        "Woippy",
+        "Ennery",
+        "Thionville"
+      ],
+      "titre": "Maître-chien à Metz (57) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Metz : plateformes logistiques du sillon mosellan, port sur la Moselle, anciens sites sidérurgiques, salons et concerts.",
+      "h1": "Maître-chien à Metz et dans le sillon mosellan",
+      "intro": [
+        "Au carrefour de la France, du Luxembourg et de l'Allemagne, Metz est entourée de grandes plateformes logistiques le long de l'autoroute qui file vers Thionville. Sa Moselle porte un port fluvial, ses vallées gardent la trace de la sidérurgie, et la ville accueille salons, concerts et expositions.",
+        "Entrepôts, friches industrielles et événements : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Ce que protège un maître-chien en Moselle",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Plateformes du sillon mosellan",
+            "texte": "Entrepôts, cours camions et remorques le long de l'autoroute : rondes autour des quais et des clôtures."
+          },
+          {
+            "h3": "Anciens sites sidérurgiques",
+            "texte": "Friches, halles vides et terrains en reconversion : rondes cynophiles contre les intrusions et les vols de métaux."
+          },
+          {
+            "h3": "Salons, concerts et expositions",
+            "texte": "Montage, démontage et abords des événements : garde du matériel et contrôle des zones techniques."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Metz",
+        "texte": "Par exemple :",
+        "liste": [
+          "Rondes de nuit sur une plateforme logistique du nord de Metz",
+          "Garde d'une friche sidérurgique avant travaux",
+          "Surveillance du matériel d'un salon",
+          "Contrôle des abords d'un concert"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous garder une friche industrielle ?",
+          "r": "Oui : le chien repère une présence dans les grands bâtiments vides et les terrains en friche, et le binôme dissuade les intrusions."
+        },
+        {
+          "q": "Intervenez-vous jusqu'à Thionville ?",
+          "r": "Oui, dans toute la Moselle, en grand déplacement depuis Toulon."
+        },
+        {
+          "q": "Pouvez-vous surveiller des remorques sur un parking de transporteur ?",
+          "r": "Oui : contrôle des remorques, des réservoirs et des scellés sur les parkings des transporteurs du nord mosellan, de nuit comme le week-end."
+        }
+      ],
+      "conclusion": "Plateforme, friche ou événement en Moselle : demandez votre devis gratuit pour un maître-chien à Metz.",
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-nancy",
+        "/maitre-chien-strasbourg",
+        "/maitre-chien-reims"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-entrepot-logistique",
+        "/maitre-chien-site-industriel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-nancy",
+      "role": "ville",
+      "region": "est",
+      "nom": "Nancy",
+      "dans": "à Nancy",
+      "fil": "Maître-chien à Nancy",
+      "departement": "Meurthe-et-Moselle",
+      "code": "54",
+      "zone": [
+        "Nancy",
+        "Vandœuvre-lès-Nancy",
+        "Ludres",
+        "Laxou"
+      ],
+      "titre": "Maître-chien à Nancy (54) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Nancy : campus et hôpitaux, parcs d'activités du sud, fêtes de Saint-Nicolas, parc des expositions. Rondes cynophiles.",
+      "h1": "Maître-chien à Nancy et en Lorraine",
+      "intro": [
+        "Ville de la place Stanislas et de l'Art nouveau, Nancy est une grande ville universitaire et hospitalière, avec ses campus, son centre hospitalier et ses parcs d'activités au sud de l'agglomération. Chaque hiver, les fêtes de Saint-Nicolas remplissent les rues, et le parc des expositions accueille foires et salons.",
+        "Campus, hôpitaux en travaux, parcs d'activités : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Les sites nancéiens que protège le maître-chien",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Campus et chantiers hospitaliers",
+            "texte": "Bâtiments en construction ou en rénovation, engins et matériaux : garde de nuit et de week-end des chantiers."
+          },
+          {
+            "h3": "Parcs d'activités du sud de l'agglomération",
+            "texte": "Entrepôts, concessions, ateliers : rondes autour des bâtiments, des parkings et des aires de stockage."
+          },
+          {
+            "h3": "Fêtes, foires et salons",
+            "texte": "Chars, stands, matériel et parkings : garde de nuit et contrôle des abords pendant les événements."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Nancy",
+        "texte": "Par exemple :",
+        "liste": [
+          "Garde d'un chantier hospitalier pendant les congés",
+          "Rondes de nuit dans un parc d'activités du sud",
+          "Surveillance des chars et du matériel avant un défilé",
+          "Contrôle des abords d'une foire"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller un chantier sur un site occupé, comme un hôpital ?",
+          "r": "Oui : les rondes se limitent à l'emprise du chantier et suivent les règles d'accès et de circulation du site."
+        },
+        {
+          "q": "Intervenez-vous dans toute la Meurthe-et-Moselle ?",
+          "r": "Oui, de Nancy à Lunéville et Toul, en grand déplacement depuis Toulon."
+        }
+      ],
+      "conclusion": "Chantier, parc d'activités ou fête en Lorraine : demandez votre devis gratuit pour un maître-chien à Nancy.",
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-metz",
+        "/maitre-chien-strasbourg",
+        "/maitre-chien-besancon"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-chantier",
+        "/maitre-chien-evenementiel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-mulhouse",
+      "role": "ville",
+      "region": "est",
+      "nom": "Mulhouse",
+      "dans": "à Mulhouse",
+      "fil": "Maître-chien à Mulhouse",
+      "departement": "Haut-Rhin",
+      "code": "68",
+      "zone": [
+        "Mulhouse",
+        "Saint-Louis",
+        "Illzach",
+        "Colmar"
+      ],
+      "titre": "Maître-chien à Mulhouse (68) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Mulhouse : industrie automobile et chimique, aéroport binational, zones logistiques des trois frontières. Devis gratuit.",
+      "h1": "Maître-chien à Mulhouse et dans le Haut-Rhin",
+      "intro": [
+        "Aux portes de la Suisse et de l'Allemagne, Mulhouse est une ville d'industrie : automobile, chimie, mécanique, et de nombreux musées techniques qui racontent ce passé. L'aéroport binational de Bâle-Mulhouse et les zones logistiques des trois frontières complètent ce territoire très actif.",
+        "Sites industriels, parkings de véhicules et entrepôts : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Ce que protège un maître-chien dans le Haut-Rhin",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Industrie automobile et parcs de véhicules",
+            "texte": "Véhicules neufs, pièces, quais d'expédition : rondes cynophiles entre les rangées et le long des clôtures."
+          },
+          {
+            "h3": "Chimie et mécanique",
+            "texte": "Parkings, dépôts et bâtiments annexes, en dehors des zones classées : rondes de nuit pendant les arrêts."
+          },
+          {
+            "h3": "Logistique des trois frontières",
+            "texte": "Entrepôts et transporteurs autour de l'aéroport et des autoroutes : contrôle des quais et des remorques."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Mulhouse",
+        "texte": "Par exemple :",
+        "liste": [
+          "Rondes de nuit sur un parc de véhicules neufs",
+          "Surveillance d'un dépôt pendant un arrêt technique",
+          "Garde d'un entrepôt près de la frontière",
+          "Contrôle des abords d'un événement à Colmar"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller un parc de véhicules neufs ?",
+          "r": "Oui : le chien repère une présence entre les véhicules, là où les caméras voient mal, et le binôme contrôle les clôtures."
+        },
+        {
+          "q": "Intervenez-vous jusqu'à Colmar ?",
+          "r": "Oui, dans tout le Haut-Rhin, en grand déplacement depuis Toulon."
+        }
+      ],
+      "conclusion": "Site industriel, parc de véhicules ou entrepôt dans le Haut-Rhin : demandez votre devis gratuit pour un maître-chien à Mulhouse.",
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-strasbourg",
+        "/maitre-chien-besancon",
+        "/maitre-chien-nancy"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-site-industriel",
+        "/maitre-chien-entrepot-logistique"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-reims",
+      "role": "ville",
+      "region": "est",
+      "nom": "Reims",
+      "dans": "à Reims",
+      "fil": "Maître-chien à Reims",
+      "departement": "Marne",
+      "code": "51",
+      "zone": [
+        "Reims",
+        "Épernay",
+        "Bezannes",
+        "Tinqueux"
+      ],
+      "titre": "Maître-chien à Reims (51) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Reims et en Champagne : maisons de champagne et crayères, coopératives, entrepôts, parc d'affaires de la gare.",
+      "h1": "Maître-chien à Reims et en Champagne",
+      "intro": [
+        "Ville des sacres, Reims est surtout la capitale du champagne : grandes maisons, crayères creusées sous la ville, coopératives et vignobles qui s'étendent jusqu'à Épernay. L'agglomération compte aussi des entrepôts et un parc d'affaires autour de la gare à grande vitesse de Bezannes.",
+        "Caves pleines de bouteilles de valeur, domaines dans les vignes, entrepôts : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Les sites champenois que protège le maître-chien",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Maisons de champagne et crayères",
+            "texte": "Caves souterraines, stocks de bouteilles, lieux de réception : rondes de nuit autour des entrées et des bâtiments."
+          },
+          {
+            "h3": "Coopératives et domaines",
+            "texte": "Pressoirs, cuveries, matériel de vendange : surveillance renforcée avant et pendant les vendanges."
+          },
+          {
+            "h3": "Entrepôts et parc d'affaires",
+            "texte": "Plateformes de stockage, bureaux et parkings : rondes autour des quais et des bâtiments."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types en Champagne",
+        "texte": "Par exemple :",
+        "liste": [
+          "Surveillance d'une coopérative pendant les vendanges",
+          "Rondes de nuit autour d'une cave et de ses entrées",
+          "Contrôle des abords d'une réception dans une maison de champagne",
+          "Garde d'un entrepôt de bouteilles pendant les fêtes de fin d'année"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous renforcer la surveillance pendant les vendanges ?",
+          "r": "Oui : rondes supplémentaires autour des pressoirs, des cuveries et du matériel pendant toute la période."
+        },
+        {
+          "q": "Intervenez-vous à Épernay et dans le vignoble ?",
+          "r": "Oui, dans toute la Marne et le vignoble champenois, en grand déplacement depuis Toulon."
+        }
+      ],
+      "conclusion": "Maison de champagne, coopérative ou entrepôt : demandez votre devis gratuit pour un maître-chien à Reims.",
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-metz",
+        "/maitre-chien-paris",
+        "/maitre-chien-dijon"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-villa-residence",
+        "/maitre-chien-entrepot-logistique"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-dijon",
+      "role": "ville",
+      "region": "est",
+      "nom": "Dijon",
+      "dans": "à Dijon",
+      "fil": "Maître-chien à Dijon",
+      "departement": "Côte-d'Or",
+      "code": "21",
+      "zone": [
+        "Dijon",
+        "Longvic",
+        "Chenôve",
+        "Beaune"
+      ],
+      "titre": "Maître-chien à Dijon (21) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Dijon : domaines et grands crus de la Côte, foire gastronomique, plateformes logistiques et zones d'activités de Bourgogne.",
+      "h1": "Maître-chien à Dijon et en Bourgogne",
+      "intro": [
+        "Capitale de la Bourgogne, Dijon ouvre la route des grands crus, qui file vers Nuits-Saint-Georges et Beaune entre villages et domaines prestigieux. La ville accueille chaque automne une grande foire gastronomique, et son agglomération, bien placée sur les autoroutes vers Paris, Lyon et l'est, compte de nombreuses zones logistiques.",
+        "Domaines aux stocks précieux, foires et entrepôts : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Ce que protège un maître-chien en Bourgogne",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Domaines et caves de la Côte",
+            "texte": "Cuveries, caves voûtées, bouteilles de grande valeur : rondes de nuit autour des domaines et des entrées de caves."
+          },
+          {
+            "h3": "Foires, salons et événements",
+            "texte": "Stands, matériel, zones de livraison et parkings : garde de nuit pendant toute la durée de l'événement."
+          },
+          {
+            "h3": "Zones logistiques de l'agglomération",
+            "texte": "Entrepôts, transporteurs et cours camions : rondes autour des quais et des remorques."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types en Côte-d'Or",
+        "texte": "Par exemple :",
+        "liste": [
+          "Surveillance d'un domaine de la Côte pendant les vendanges",
+          "Garde de nuit des stands pendant une foire",
+          "Rondes sur une plateforme logistique au sud de Dijon",
+          "Contrôle des abords d'une vente de vins"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller une cave de grands vins ?",
+          "r": "Oui : rondes autour du domaine et des entrées de caves, et contrôle des fermetures à chaque passage."
+        },
+        {
+          "q": "Intervenez-vous jusqu'à Beaune ?",
+          "r": "Oui, dans toute la Côte-d'Or, en grand déplacement depuis Toulon."
+        }
+      ],
+      "conclusion": "Domaine, foire ou entrepôt en Bourgogne : demandez votre devis gratuit pour un maître-chien à Dijon.",
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-besancon",
+        "/maitre-chien-lyon",
+        "/maitre-chien-reims"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-villa-residence",
+        "/maitre-chien-evenementiel",
+        "/maitre-chien-entrepot-logistique"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-besancon",
+      "role": "ville",
+      "region": "est",
+      "nom": "Besançon",
+      "dans": "à Besançon",
+      "fil": "Maître-chien à Besançon",
+      "departement": "Doubs",
+      "code": "25",
+      "zone": [
+        "Besançon",
+        "Montbéliard",
+        "Pontarlier",
+        "École-Valentin"
+      ],
+      "titre": "Maître-chien à Besançon (25) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Besançon : microtechniques et horlogerie, industrie du pays de Montbéliard, sites du massif du Jura. Rondes cynophiles.",
+      "h1": "Maître-chien à Besançon et en Franche-Comté",
+      "intro": [
+        "Dans une boucle du Doubs, au pied de sa citadelle, Besançon est la ville de l'horlogerie et des microtechniques. Plus au nord, le pays de Montbéliard est une grande terre industrielle, et le massif du Jura, vers Pontarlier et la Suisse, aligne fromageries, scieries et stations.",
+        "Ateliers de précision, usines et sites de montagne : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Les sites francs-comtois que protège le maître-chien",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Ateliers d'horlogerie et de microtechniques",
+            "texte": "Petites pièces de grande valeur, machines de précision : rondes de nuit autour des ateliers, selon les règles d'accès."
+          },
+          {
+            "h3": "Industrie du pays de Montbéliard",
+            "texte": "Parcs de véhicules, entrepôts de pièces, quais d'expédition : rondes cynophiles le long des clôtures."
+          },
+          {
+            "h3": "Sites du massif du Jura",
+            "texte": "Scieries, fromageries, résidences de station : rondes sur des sites isolés, en hiver comme en été."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types en Franche-Comté",
+        "texte": "Par exemple :",
+        "liste": [
+          "Rondes de nuit autour d'un atelier de microtechniques",
+          "Surveillance d'un parc de véhicules dans le pays de Montbéliard",
+          "Garde d'une scierie isolée",
+          "Contrôle des abords d'un festival d'été"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller un atelier aux pièces de grande valeur ?",
+          "r": "Oui : rondes de nuit autour de l'atelier et contrôle des accès, dans le respect des consignes de confidentialité du site."
+        },
+        {
+          "q": "Intervenez-vous dans le Haut-Doubs ?",
+          "r": "Oui, de Besançon à Pontarlier et au massif du Jura, en grand déplacement depuis Toulon."
+        }
+      ],
+      "conclusion": "Atelier, usine ou site isolé en Franche-Comté : demandez votre devis gratuit pour un maître-chien à Besançon.",
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-dijon",
+        "/maitre-chien-mulhouse",
+        "/maitre-chien-nancy"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-site-industriel",
+        "/maitre-chien-entrepot-logistique"
+      ]
+    }
+  ]
+}

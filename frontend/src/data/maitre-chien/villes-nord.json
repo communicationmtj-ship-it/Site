@@ -1,0 +1,136 @@
+{
+  "pages": [
+    {
+      "slug": "/maitre-chien-paris", "role": "ville", "region": "nord", "nom": "Paris", "dans": "à Paris", "fil": "Maître-chien à Paris",
+      "departement": "Paris et Île-de-France", "code": "75", "zone": ["Paris", "Saint-Denis", "Villepinte", "Rungis", "Roissy-en-France"],
+      "titre": "Maître-chien à Paris (75) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Paris et en Île-de-France : chantiers du métro du Grand Paris, plateformes de Roissy et Rungis, salons, hôtels particuliers.",
+      "h1": "Maître-chien à Paris et en Île-de-France",
+      "intro": [
+        "Paris et sa région concentrent tout à la fois : les chantiers du nouveau métro du Grand Paris, les plateformes logistiques autour de Roissy et de Rungis, les grands parcs des expositions de Villepinte et de la porte de Versailles, les stades et les salles de concert, et des hôtels particuliers et propriétés de prestige.",
+        "Sur ces sites immenses ou très sensibles, le maître-chien de MTJ Sécurité Privée intervient en grand déplacement depuis Toulon, pour des missions ponctuelles ou récurrentes."
+      ],
+      "sites": {
+        "h2": "Les sites franciliens que protège le maître-chien",
+        "intro": "Trois familles :",
+        "items": [
+          { "h3": "Chantiers du Grand Paris", "texte": "Gares en construction, puits, bases vie, stocks de câbles et d'engins : garde de nuit et de week-end, selon les règles d'accès du chantier." },
+          { "h3": "Plateformes de Roissy, Rungis et de la grande couronne", "texte": "Entrepôts, cours camions, remorques et parkings poids lourds : rondes cynophiles autour des quais et des clôtures." },
+          { "h3": "Salons, stades et propriétés de prestige", "texte": "Montage et démontage des salons, abords des stades, hôtels particuliers et propriétés de l'ouest parisien : garde de nuit et rondes discrètes." }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types en Île-de-France",
+        "texte": "Par exemple :",
+        "liste": ["Garde de nuit d'une base vie sur un chantier du nouveau métro", "Rondes autour d'une plateforme logistique près de Roissy", "Surveillance des stands pendant le montage d'un grand salon", "Protection d'un hôtel particulier pendant des travaux"]
+      },
+      "faq": [
+        { "q": "Comment intervenez-vous en Île-de-France depuis Toulon ?", "r": "En grand déplacement : le binôme part avec son chien et son équipement ; transport et hébergement sont organisés par nos soins." },
+        { "q": "Pouvez-vous surveiller un hôtel particulier en travaux ?", "r": "Oui : rondes de nuit autour du bâtiment, de la cour et des accès de chantier, en toute discrétion pour le voisinage." }
+      ],
+      "conclusion": "Chantier, plateforme, salon ou propriété en Île-de-France : demandez votre devis gratuit pour un maître-chien à Paris.",
+      "existantes": [{ "href": "/grand-deplacement-securite-france", "label": "Grand déplacement partout en France" }],
+      "proches": ["/maitre-chien-orleans", "/maitre-chien-rouen", "/maitre-chien-reims", "/maitre-chien-lille"],
+      "missionsLiees": ["/maitre-chien-chantier", "/maitre-chien-entrepot-logistique", "/maitre-chien-detection-explosifs"]
+    },
+    {
+      "slug": "/maitre-chien-lille", "role": "ville", "region": "nord", "nom": "Lille", "dans": "à Lille", "fil": "Maître-chien à Lille",
+      "departement": "Nord", "code": "59", "zone": ["Lille", "Roubaix", "Lesquin", "Villeneuve-d'Ascq"],
+      "titre": "Maître-chien à Lille (59) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Lille : plateformes logistiques du Nord, friches textiles, grande braderie, stade et salles de spectacle. Rondes cynophiles.",
+      "h1": "Maître-chien à Lille et dans la métropole lilloise",
+      "intro": [
+        "À la frontière belge, Lille est un nœud logistique : autoroutes vers Paris, Bruxelles et l'Angleterre, plateformes autour de Lesquin et dans tout le bassin minier. La métropole garde aussi de grandes friches textiles à Roubaix et Tourcoing, et sa grande braderie de septembre attire chaque année des foules immenses.",
+        "Entrepôts, friches et grands rassemblements : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Ce que protège un maître-chien dans le Nord",
+        "intro": "Trois familles :",
+        "items": [
+          { "h3": "Plateformes logistiques de la métropole", "texte": "Entrepôts, cours camions et remorques : rondes autour des quais et le long des clôtures." },
+          { "h3": "Friches textiles en reconversion", "texte": "Anciennes filatures, bâtiments vides en attente de travaux : rondes cynophiles contre les intrusions et les vols." },
+          { "h3": "Braderie, stade et grands événements", "texte": "Abords, parkings, zones techniques et matériel : garde de nuit et contrôle des espaces que le public ne doit pas atteindre." }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Lille",
+        "texte": "Par exemple :",
+        "liste": ["Rondes de nuit sur une plateforme près de Lesquin", "Garde d'une ancienne filature avant sa transformation", "Contrôle des zones techniques pendant un grand rassemblement", "Surveillance du matériel d'un concert au stade"]
+      },
+      "faq": [
+        { "q": "Pouvez-vous garder un bâtiment industriel vide ?", "r": "Oui : le chien repère une présence dans les grands volumes vides, et le binôme dissuade les intrusions à chaque ronde." },
+        { "q": "Intervenez-vous dans le bassin minier ?", "r": "Oui, dans toute la métropole lilloise et le bassin minier, en grand déplacement depuis Toulon." }
+      ],
+      "conclusion": "Plateforme, friche ou grand événement dans le Nord : demandez votre devis gratuit pour un maître-chien à Lille.",
+      "existantes": [{ "href": "/grand-deplacement-securite-france", "label": "Grand déplacement partout en France" }],
+      "proches": ["/maitre-chien-paris", "/maitre-chien-reims", "/maitre-chien-rouen"],
+      "missionsLiees": ["/maitre-chien-entrepot-logistique", "/maitre-chien-evenementiel"]
+    },
+    {
+      "slug": "/maitre-chien-rouen", "role": "ville", "region": "nord", "nom": "Rouen", "dans": "à Rouen", "fil": "Maître-chien à Rouen",
+      "departement": "Seine-Maritime", "code": "76", "zone": ["Rouen", "Le Grand-Quevilly", "Petit-Couronne", "Elbeuf"],
+      "titre": "Maître-chien à Rouen (76) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Rouen : port céréalier sur la Seine, zones industrielles de la boucle, rassemblements de grands voiliers, entrepôts.",
+      "h1": "Maître-chien à Rouen et dans la vallée de la Seine",
+      "intro": [
+        "Rouen est un grand port sur la Seine, tourné vers l'exportation des céréales, entouré de zones industrielles et de dépôts tout au long des boucles du fleuve. La ville accueille aussi, à intervalles réguliers, l'Armada, un immense rassemblement de grands voiliers sur ses quais.",
+        "Quais, silos, dépôts et grands rassemblements : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Les sites rouennais que protège le maître-chien",
+        "intro": "Trois familles :",
+        "items": [
+          { "h3": "Port, silos et quais", "texte": "Silos, hangars, terre-pleins et parkings, en dehors des zones classées : rondes cynophiles le long des quais et des clôtures." },
+          { "h3": "Zones industrielles des boucles de la Seine", "texte": "Ateliers, dépôts, ferrailles et stocks : rondes de nuit pendant les arrêts et les fermetures." },
+          { "h3": "Rassemblements sur les quais", "texte": "Bateaux à quai, scènes, matériel et parkings : garde de nuit pendant toute la durée de l'événement." }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Rouen",
+        "texte": "Par exemple :",
+        "liste": ["Rondes de nuit autour d'un hangar portuaire", "Surveillance d'un dépôt de métaux pendant les congés", "Garde des quais et du matériel pendant un rassemblement de voiliers", "Protection d'un chantier de réhabilitation en centre-ville"]
+      },
+      "faq": [
+        { "q": "Pouvez-vous intervenir sur une zone portuaire ?", "r": "Oui, en dehors des zones classées et selon les règles d'accès du port, que nous reprenons dans les consignes de la mission." },
+        { "q": "Intervenez-vous dans toute la vallée de la Seine ?", "r": "Oui, de Rouen à l'estuaire, en grand déplacement depuis Toulon." }
+      ],
+      "conclusion": "Port, zone industrielle ou grand rassemblement en Normandie : demandez votre devis gratuit pour un maître-chien à Rouen.",
+      "existantes": [{ "href": "/grand-deplacement-securite-france", "label": "Grand déplacement partout en France" }],
+      "proches": ["/maitre-chien-le-havre", "/maitre-chien-paris", "/maitre-chien-lille"],
+      "missionsLiees": ["/maitre-chien-site-industriel", "/maitre-chien-evenementiel"]
+    },
+    {
+      "slug": "/maitre-chien-le-havre", "role": "ville", "region": "nord", "nom": "Le Havre", "dans": "au Havre", "fil": "Maître-chien au Havre",
+      "departement": "Seine-Maritime", "code": "76", "zone": ["Le Havre", "Gonfreville-l'Orcher", "Harfleur", "Montivilliers"],
+      "titre": "Maître-chien au Havre (76) | MTJ Sécurité Privée",
+      "description": "Maître-chien au Havre : terminaux à conteneurs, zone industrialo-portuaire de l'estuaire, plateformes logistiques, départ de course au large.",
+      "h1": "Maître-chien au Havre, sur l'estuaire de la Seine",
+      "intro": [
+        "Le Havre est le grand port de conteneurs de la France sur la Manche : terminaux, plateformes logistiques et zone industrielle s'étirent sur des kilomètres le long de l'estuaire de la Seine. La ville accueille aussi le départ d'une grande course transatlantique à la voile, qui remplit ses bassins de bateaux et de visiteurs.",
+        "Conteneurs, entrepôts et grands espaces portuaires : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Ce que protège un maître-chien au Havre",
+        "intro": "Trois familles :",
+        "items": [
+          { "h3": "Plateformes logistiques portuaires", "texte": "Entrepôts, conteneurs vides et pleins, cours camions : rondes autour des quais et le long des clôtures." },
+          { "h3": "Abords de la zone industrielle de l'estuaire", "texte": "Parkings, aires de stockage, bâtiments annexes, en dehors des zones classées : rondes cynophiles de nuit." },
+          { "h3": "Village de course et bassins", "texte": "Bateaux à quai, stands, matériel et parkings : garde de nuit avant le départ de la course." }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types au Havre",
+        "texte": "Par exemple :",
+        "liste": ["Rondes de nuit sur une plateforme logistique du port", "Surveillance d'une aire de stockage de conteneurs", "Garde des stands et du matériel d'un village de course", "Protection d'un chantier d'extension portuaire le week-end"]
+      },
+      "faq": [
+        { "q": "Pouvez-vous surveiller une aire de conteneurs ?", "r": "Oui : le chien repère une présence entre les piles de conteneurs, là où l'œil et les caméras voient mal." },
+        { "q": "Intervenez-vous jusqu'à Gonfreville-l'Orcher ?", "r": "Oui, dans toute la zone de l'estuaire, en grand déplacement depuis Toulon." }
+      ],
+      "conclusion": "Plateforme portuaire, aire de stockage ou événement nautique : demandez votre devis gratuit pour un maître-chien au Havre.",
+      "existantes": [{ "href": "/grand-deplacement-securite-france", "label": "Grand déplacement partout en France" }],
+      "proches": ["/maitre-chien-rouen", "/maitre-chien-paris"],
+      "missionsLiees": ["/maitre-chien-entrepot-logistique", "/maitre-chien-site-industriel"]
+    }
+  ]
+}

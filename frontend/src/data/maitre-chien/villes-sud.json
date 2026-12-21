@@ -1,0 +1,1176 @@
+{
+  "pages": [
+    {
+      "slug": "/maitre-chien-toulon",
+      "role": "ville",
+      "region": "sud",
+      "nom": "Toulon",
+      "dans": "à Toulon",
+      "fil": "Maître-chien à Toulon",
+      "departement": "Var",
+      "code": "83",
+      "zone": [
+        "Toulon",
+        "La Garde",
+        "La Valette-du-Var",
+        "Ollioules"
+      ],
+      "titre": "Maître-chien à Toulon (83) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Toulon, siège de MTJ Sécurité Privée : rondes cynophiles pour zones d'activités, port, chantiers et villas de la rade.",
+      "h1": "Maître-chien à Toulon, au siège de MTJ Sécurité Privée",
+      "intro": [
+        "C'est à Toulon que se trouve le siège de MTJ Sécurité Privée. Autour de la rade, la ville mêle la grande base navale, le port de commerce d'où partent les ferries pour la Corse, des quartiers résidentiels accrochés aux pentes du Faron et des zones d'activités qui s'étirent vers La Garde et La Valette-du-Var.",
+        "C'est d'ici que nous organisons toutes nos missions de maître-chien, celles de la métropole toulonnaise comme celles du reste de la France."
+      ],
+      "sites": {
+        "h2": "Les sites que le maître-chien protège à Toulon",
+        "intro": "De la rade aux collines, trois familles de sites reviennent :",
+        "items": [
+          {
+            "h3": "Zones d'activités de l'est toulonnais",
+            "texte": "Entre La Garde et La Valette-du-Var, entrepôts, concessions, grossistes et ateliers ferment le soir : rondes cynophiles autour des bâtiments, des parcs de véhicules et des aires de stockage."
+          },
+          {
+            "h3": "Port, quais et abords de la rade",
+            "texte": "Hangars, parkings de transit, marinas et chantiers de réparation navale : le binôme contrôle les quais et repère une présence entre les bateaux au sec ou derrière les conteneurs."
+          },
+          {
+            "h3": "Villas du Mourillon, du Cap Brun et des hauteurs",
+            "texte": "Maisons fermées une partie de l'année, jardins en terrasses, accès multiples par des ruelles en pente : rondes de nuit discrètes autour des propriétés."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types d'un maître-chien à Toulon",
+        "texte": "Selon la saison et le site, le binôme assure par exemple :",
+        "liste": [
+          "Rondes de nuit sur une zone d'activités de l'est toulonnais",
+          "Garde d'un chantier de rénovation dans le centre ancien",
+          "Surveillance des parkings et des abords d'un stade un soir de match",
+          "Rondes autour d'une villa fermée pour l'hiver"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Où se trouve votre siège ?",
+          "r": "À Toulon, d'où nous organisons toutes nos missions, celles du Var comme celles des autres régions."
+        },
+        {
+          "q": "Pouvez-vous surveiller un hangar ou un parking sur le port ?",
+          "r": "Oui : rondes autour des hangars, des parkings et des pontons, dans le respect des règles d'accès fixées par le gestionnaire du port."
+        }
+      ],
+      "conclusion": "Un maître-chien pour votre site dans la métropole toulonnaise : demandez votre devis gratuit à MTJ Sécurité Privée.",
+      "existantes": [
+        {
+          "href": "/securite-privee-toulon",
+          "label": "Sécurité privée à Toulon"
+        },
+        {
+          "href": "/securite-privee-var",
+          "label": "Société de sécurité dans le Var"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-la-seyne-sur-mer",
+        "/maitre-chien-hyeres",
+        "/maitre-chien-brignoles",
+        "/maitre-chien-marseille"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-chantier",
+        "/maitre-chien-villa-residence",
+        "/maitre-chien-site-industriel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-hyeres",
+      "role": "ville",
+      "region": "sud",
+      "nom": "Hyères",
+      "dans": "à Hyères",
+      "fil": "Maître-chien à Hyères",
+      "departement": "Var",
+      "code": "83",
+      "zone": [
+        "Hyères",
+        "Giens",
+        "Carqueiranne",
+        "La Londe-les-Maures"
+      ],
+      "titre": "Maître-chien à Hyères (83) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Hyères et sur la presqu'île de Giens : serres, campings fermés, villas, abords de l'aéroport. Rondes cynophiles de nuit.",
+      "h1": "Maître-chien à Hyères et sur la presqu'île de Giens",
+      "intro": [
+        "Hyères s'étend des collines jusqu'à la presqu'île de Giens, face aux îles d'Or. La commune vit des serres et des exploitations horticoles, du tourisme balnéaire, de ses ports de plaisance et des activités nées autour de l'aéroport Toulon-Hyères.",
+        "Ce territoire très étalé, avec ses campings fermés l'hiver, ses exploitations isolées et ses propriétés du bord de mer, se prête bien à la ronde cynophile : le chien couvre de grandes surfaces et repère ce que la végétation cache."
+      ],
+      "sites": {
+        "h2": "Ce que surveille un maître-chien à Hyères",
+        "intro": "Trois types de sites demandent une vigilance de nuit :",
+        "items": [
+          {
+            "h3": "Serres et exploitations horticoles",
+            "texte": "Serres isolées dans la plaine, chambres froides, engins agricoles et cuves de carburant : le binôme fait le tour des exploitations quand tout le monde est rentré."
+          },
+          {
+            "h3": "Presqu'île de Giens et bord de mer",
+            "texte": "Villas fermées hors saison, campings et résidences de vacances, parkings d'embarquement vers les îles : rondes régulières dans les allées et autour des bâtiments."
+          },
+          {
+            "h3": "Zones d'activités et abords de l'aéroport",
+            "texte": "Loueurs de véhicules, entrepôts et commerces de la plaine : contrôle des clôtures, des parcs de véhicules et des aires de livraison."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Hyères",
+        "texte": "Ici, les besoins changent avec les saisons :",
+        "liste": [
+          "Garde d'un camping ou d'une résidence de vacances pendant l'hiver",
+          "Rondes autour d'une exploitation horticole isolée",
+          "Surveillance de nuit d'une villa sur la presqu'île",
+          "Contrôle des parkings lors d'une manifestation d'été"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Surveillez-vous des campings hors saison ?",
+          "r": "Oui : rondes cynophiles de nuit dans les allées, autour des mobil-homes, des sanitaires et des bâtiments d'accueil."
+        },
+        {
+          "q": "Intervenez-vous sur la presqu'île de Giens ?",
+          "r": "Oui, sur toute la commune de Hyères, presqu'île comprise, comme dans le reste du Var."
+        }
+      ],
+      "conclusion": "Serres, campings, villas du bord de mer : confiez vos nuits hyéroises à un maître-chien. Demandez votre devis gratuit.",
+      "existantes": [
+        {
+          "href": "/securite-privee-var",
+          "label": "Société de sécurité dans le Var"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-toulon",
+        "/maitre-chien-la-seyne-sur-mer",
+        "/maitre-chien-draguignan"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-villa-residence",
+        "/maitre-chien-site-industriel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-la-seyne-sur-mer",
+      "role": "ville",
+      "region": "sud",
+      "nom": "La Seyne-sur-Mer",
+      "dans": "à La Seyne-sur-Mer",
+      "fil": "Maître-chien à La Seyne-sur-Mer",
+      "departement": "Var",
+      "code": "83",
+      "zone": [
+        "La Seyne-sur-Mer",
+        "Six-Fours-les-Plages",
+        "Saint-Mandrier-sur-Mer"
+      ],
+      "titre": "Maître-chien à La Seyne-sur-Mer (83) | MTJ Sécurité Privée",
+      "description": "Maître-chien à La Seyne-sur-Mer : zones d'activités, installations portuaires, villas de Tamaris et des Sablettes. Rondes cynophiles de nuit.",
+      "h1": "Maître-chien à La Seyne-sur-Mer, sur la rive ouest de la rade",
+      "intro": [
+        "Sur la rive ouest de la rade de Toulon, La Seyne-sur-Mer a longtemps vécu de ses chantiers navals, dont l'ancien site est devenu le parc de la Navale. La ville a gardé une vocation maritime avec les installations portuaires de Brégaillon, et s'ouvre sur la mer par Tamaris, Les Sablettes et Fabrégas.",
+        "Entre zones d'activités, quais et quartiers balnéaires, le maître-chien trouve ici des sites très différents à protéger, souvent à quelques rues les uns des autres."
+      ],
+      "sites": {
+        "h2": "Les sites seynois les plus exposés la nuit",
+        "intro": "Le maître-chien adapte sa ronde à chacun :",
+        "items": [
+          {
+            "h3": "Zones d'activités de l'intérieur",
+            "texte": "Artisans du bâtiment, négoces, ateliers mécaniques et petits entrepôts : rondes autour des dépôts de matériaux et des véhicules garés la nuit."
+          },
+          {
+            "h3": "Activités maritimes et portuaires",
+            "texte": "Hangars, aires de carénage, stockage de pièces et de bateaux : le chien repère une présence entre les coques et les conteneurs."
+          },
+          {
+            "h3": "Tamaris, Les Sablettes et la corniche",
+            "texte": "Villas anciennes aux grands jardins, résidences secondaires et commerces de bord de mer fermés hors saison : rondes de nuit discrètes."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à La Seyne-sur-Mer",
+        "texte": "Quelques exemples de dispositifs :",
+        "liste": [
+          "Rondes de nuit autour d'une aire de carénage",
+          "Garde d'un chantier de logements pendant les congés",
+          "Surveillance d'une villa de Tamaris pendant l'absence des propriétaires",
+          "Rondes sur le parking d'un commerce de la corniche"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller des bateaux au sec ?",
+          "r": "Oui : rondes autour des bateaux stockés à terre, des hangars et des aires de travail, selon les consignes du chantier ou du port."
+        },
+        {
+          "q": "Intervenez-vous aussi à Six-Fours et à Saint-Mandrier ?",
+          "r": "Oui, sur toute la presqu'île de Saint-Mandrier et le littoral ouest de la rade."
+        }
+      ],
+      "conclusion": "Activités maritimes, chantiers ou villas de la corniche : un maître-chien veille sur votre site seynois. Demandez votre devis gratuit.",
+      "existantes": [
+        {
+          "href": "/securite-privee-toulon",
+          "label": "Sécurité privée à Toulon"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-toulon",
+        "/maitre-chien-hyeres",
+        "/maitre-chien-marseille"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-chantier",
+        "/maitre-chien-villa-residence"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-draguignan",
+      "role": "ville",
+      "region": "sud",
+      "nom": "Draguignan",
+      "dans": "à Draguignan",
+      "fil": "Maître-chien à Draguignan",
+      "departement": "Var",
+      "code": "83",
+      "zone": [
+        "Draguignan",
+        "Trans-en-Provence",
+        "Les Arcs",
+        "Lorgues"
+      ],
+      "titre": "Maître-chien à Draguignan (83) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Draguignan et en Dracénie : zones d'activités, domaines viticoles, mas et villas de l'arrière-pays varois. Devis gratuit.",
+      "h1": "Maître-chien à Draguignan et dans toute la Dracénie",
+      "intro": [
+        "Ancienne préfecture du Var, Draguignan est la ville-centre de la Dracénie, entre la plaine viticole des Arcs, les villages perchés et la route des gorges du Verdon. Autour d'elle, les zones d'activités, les caves et les domaines s'étalent sur un territoire vaste et peu éclairé la nuit.",
+        "C'est le terrain idéal du binôme cynophile : de grandes propriétés, des bâtiments isolés et des accès multiples par des chemins de terre."
+      ],
+      "sites": {
+        "h2": "Les sites dracénois que protège le maître-chien",
+        "intro": "En Dracénie, le maître-chien travaille surtout sur trois types de sites :",
+        "items": [
+          {
+            "h3": "Zones d'activités de la Dracénie",
+            "texte": "Négoces, ateliers, entreprises du bâtiment et commerces de périphérie : rondes autour des dépôts et des véhicules stationnés."
+          },
+          {
+            "h3": "Domaines viticoles et caves",
+            "texte": "Chais, matériel de vendange, stocks de bouteilles : le binôme surveille les domaines, surtout avant et pendant les vendanges."
+          },
+          {
+            "h3": "Mas et villas de l'arrière-pays",
+            "texte": "Propriétés isolées au bout d'un chemin, résidences secondaires fermées l'hiver : rondes de nuit autour des bâtiments et des accès."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types en Dracénie",
+        "texte": "Quelques exemples :",
+        "liste": [
+          "Surveillance d'un domaine viticole pendant les vendanges",
+          "Rondes sur un parc d'activités en périphérie de Draguignan",
+          "Garde d'une bastide en travaux",
+          "Contrôle des abords d'une fête de village ou d'un festival d'été"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Surveillez-vous des domaines viticoles ?",
+          "r": "Oui : rondes autour des chais, du matériel et des stocks, de nuit, avec un renfort possible au moment des vendanges."
+        },
+        {
+          "q": "Pouvez-vous intervenir dans les villages autour de Draguignan ?",
+          "r": "Oui, dans toute la Dracénie et l'arrière-pays varois, du Verdon à la plaine des Arcs."
+        }
+      ],
+      "conclusion": "Domaine, parc d'activités ou propriété isolée en Dracénie : demandez votre devis gratuit pour un maître-chien.",
+      "existantes": [
+        {
+          "href": "/securite-privee-var",
+          "label": "Société de sécurité dans le Var"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-brignoles",
+        "/maitre-chien-toulon",
+        "/maitre-chien-hyeres"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-villa-residence",
+        "/maitre-chien-evenementiel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-brignoles",
+      "role": "ville",
+      "region": "sud",
+      "nom": "Brignoles",
+      "dans": "à Brignoles",
+      "fil": "Maître-chien à Brignoles",
+      "departement": "Var",
+      "code": "83",
+      "zone": [
+        "Brignoles",
+        "Saint-Maximin-la-Sainte-Baume",
+        "Le Val",
+        "Tourves"
+      ],
+      "titre": "Maître-chien à Brignoles (83) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Brignoles et en Provence Verte : parcs d'activités de l'autoroute, domaines viticoles, dépôts et sites isolés. Rondes cynophiles.",
+      "h1": "Maître-chien à Brignoles et en Provence Verte",
+      "intro": [
+        "Au centre du Var, Brignoles est la capitale de la Provence Verte, posée sur l'autoroute qui relie Aix-en-Provence à la Côte d'Azur. Cette position a fait pousser des parcs d'activités et des dépôts au bord de l'autoroute, au milieu d'un pays de vignes, de forêts et de villages.",
+        "Les sites y sont souvent étendus et éloignés des habitations : la ronde cynophile y apporte une détection que la seule caméra n'offre pas."
+      ],
+      "sites": {
+        "h2": "Où intervient un maître-chien en Provence Verte",
+        "intro": "Les sites les plus exposés la nuit :",
+        "items": [
+          {
+            "h3": "Parcs d'activités le long de l'autoroute",
+            "texte": "Plateformes de distribution, transporteurs, négoces de matériaux : rondes autour des quais, des remorques et des aires de stockage."
+          },
+          {
+            "h3": "Caves et domaines",
+            "texte": "Caves coopératives, domaines familiaux, matériel agricole : le binôme protège les chais et les hangars à l'écart des villages."
+          },
+          {
+            "h3": "Dépôts et sites isolés",
+            "texte": "Dépôts de matériaux, centrales solaires au sol, terrains de stockage : la ronde cynophile couvre les grandes surfaces clôturées."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types autour de Brignoles",
+        "texte": "Par exemple :",
+        "liste": [
+          "Rondes de nuit sur une plateforme de distribution au bord de l'autoroute",
+          "Surveillance d'une centrale solaire au sol",
+          "Garde d'une cave coopérative pendant les vendanges",
+          "Protection d'un chantier de lotissement le week-end"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller une centrale solaire isolée ?",
+          "r": "Oui : la ronde cynophile suit les clôtures et les rangées de panneaux, de nuit, là où une présence humaine seule ne voit pas tout."
+        },
+        {
+          "q": "Intervenez-vous à Saint-Maximin et dans les villages voisins ?",
+          "r": "Oui, dans toute la Provence Verte, de Saint-Maximin-la-Sainte-Baume aux villages du Val et de Tourves."
+        }
+      ],
+      "conclusion": "Plateforme, cave ou site isolé en Provence Verte : demandez votre devis gratuit pour un maître-chien à Brignoles.",
+      "existantes": [
+        {
+          "href": "/securite-privee-var",
+          "label": "Société de sécurité dans le Var"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-draguignan",
+        "/maitre-chien-aix-en-provence",
+        "/maitre-chien-toulon"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-entrepot-logistique",
+        "/maitre-chien-site-industriel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-marseille",
+      "role": "ville",
+      "region": "sud",
+      "nom": "Marseille",
+      "dans": "à Marseille",
+      "fil": "Maître-chien à Marseille",
+      "departement": "Bouches-du-Rhône",
+      "code": "13",
+      "zone": [
+        "Marseille",
+        "Aubagne",
+        "Vitrolles",
+        "Marignane"
+      ],
+      "titre": "Maître-chien à Marseille (13) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Marseille : port, zones logistiques des quartiers nord, chantiers d'Euroméditerranée, villas du sud. Rondes cynophiles, devis gratuit.",
+      "h1": "Maître-chien à Marseille, du port aux calanques",
+      "intro": [
+        "Marseille, c'est d'abord un grand port : bassins, terminaux, gares maritimes, et derrière eux des zones logistiques qui remontent vers les quartiers nord. C'est aussi une ville en chantier, d'Euroméditerranée aux nouveaux quartiers, et des quartiers sud plus résidentiels, jusqu'aux portes des calanques.",
+        "Sur ces sites immenses, imbriqués dans la ville, le maître-chien repère une présence dans un entrepôt, sur un quai ou dans un immeuble en construction, et dissuade par sa seule ronde."
+      ],
+      "sites": {
+        "h2": "Les sites marseillais où le binôme fait la différence",
+        "intro": "Trois grands ensembles :",
+        "items": [
+          {
+            "h3": "Quartiers nord et zones logistiques",
+            "texte": "Entrepôts, transporteurs, marchés de gros, parcs de véhicules : rondes cynophiles autour des quais, des remorques et des cours fermées."
+          },
+          {
+            "h3": "Chantiers de la ville qui se transforme",
+            "texte": "Immeubles de bureaux et de logements, réhabilitations, voiries : le binôme garde engins, matériaux et étages ouverts la nuit et le week-end."
+          },
+          {
+            "h3": "Quartiers sud et villas",
+            "texte": "Propriétés des collines, résidences du bord de mer, accès étroits et jardins en terrasses : rondes discrètes autour des maisons."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types d'un maître-chien à Marseille",
+        "texte": "Par exemple :",
+        "liste": [
+          "Rondes de nuit sur une plateforme logistique des quartiers nord",
+          "Garde d'un chantier de bureaux pendant les congés",
+          "Surveillance des parkings et des abords d'un grand concert",
+          "Protection d'une villa des quartiers sud pendant une absence"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Intervenez-vous dans tous les arrondissements de Marseille ?",
+          "r": "Oui, dans toute la ville et sa métropole, d'Aubagne à Vitrolles et Marignane."
+        },
+        {
+          "q": "Pouvez-vous surveiller un entrepôt près du port ?",
+          "r": "Oui : rondes autour de l'entrepôt, de la cour et des remorques, avec les consignes d'accès de votre site."
+        }
+      ],
+      "conclusion": "Entrepôt, chantier ou villa à Marseille : un maître-chien garde votre site la nuit. Demandez votre devis gratuit.",
+      "existantes": [
+        {
+          "href": "/securite-privee-marseille",
+          "label": "Sécurité privée à Marseille"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-aix-en-provence",
+        "/maitre-chien-martigues-fos",
+        "/maitre-chien-toulon",
+        "/maitre-chien-avignon"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-entrepot-logistique",
+        "/maitre-chien-chantier",
+        "/maitre-chien-evenementiel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-aix-en-provence",
+      "role": "ville",
+      "region": "sud",
+      "nom": "Aix-en-Provence",
+      "dans": "à Aix-en-Provence",
+      "fil": "Maître-chien à Aix-en-Provence",
+      "departement": "Bouches-du-Rhône",
+      "code": "13",
+      "zone": [
+        "Aix-en-Provence",
+        "Les Milles",
+        "Gardanne",
+        "Rousset"
+      ],
+      "titre": "Maître-chien à Aix-en-Provence (13) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Aix-en-Provence : pôle d'activités des Milles, bastides et domaines, festivals d'été, chantiers. Rondes cynophiles de nuit.",
+      "h1": "Maître-chien à Aix-en-Provence et dans le pays d'Aix",
+      "intro": [
+        "Ville universitaire et de festivals, Aix-en-Provence s'entoure d'un pays où se côtoient bastides, domaines viticoles au pied de la Sainte-Victoire et grands parcs d'activités, comme le pôle des Milles ou le technopôle de l'Arbois.",
+        "Le maître-chien y protège aussi bien des entreprises que des propriétés de caractère, souvent cachées derrière de hauts murs et de longues allées de platanes."
+      ],
+      "sites": {
+        "h2": "Les sites du pays d'Aix que protège le maître-chien",
+        "intro": "Trois familles de sites :",
+        "items": [
+          {
+            "h3": "Pôle d'activités des Milles et parcs voisins",
+            "texte": "Sièges d'entreprises, laboratoires, entrepôts et concessions : rondes autour des bâtiments, des parkings et des zones de livraison."
+          },
+          {
+            "h3": "Bastides, mas et domaines",
+            "texte": "Grandes propriétés, dépendances, piscines et chais : le binôme fait le tour des murs et des jardins, de nuit, en toute discrétion."
+          },
+          {
+            "h3": "Lieux de festival et de réception",
+            "texte": "Cours, jardins et salles accueillent concerts et réceptions l'été : contrôle des abords, des parkings et des zones techniques."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Aix-en-Provence",
+        "texte": "Par exemple :",
+        "liste": [
+          "Rondes de nuit sur un site d'entreprise du pôle des Milles",
+          "Surveillance d'une bastide fermée hors saison",
+          "Contrôle des abords d'un festival ou d'une réception de mariage",
+          "Garde d'un chantier de résidence étudiante"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller une réception de mariage dans une bastide ?",
+          "r": "Oui : contrôle des abords, du parking et des accès de service, avec un maître-chien présent toute la soirée selon vos consignes."
+        },
+        {
+          "q": "Intervenez-vous jusqu'à Gardanne et Rousset ?",
+          "r": "Oui, dans tout le pays d'Aix et ses zones d'activités."
+        }
+      ],
+      "conclusion": "Entreprise, bastide ou réception dans le pays d'Aix : demandez votre devis gratuit pour un maître-chien.",
+      "existantes": [
+        {
+          "href": "/securite-privee-marseille",
+          "label": "Sécurité privée à Marseille"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-marseille",
+        "/maitre-chien-martigues-fos",
+        "/maitre-chien-brignoles",
+        "/maitre-chien-avignon"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-villa-residence",
+        "/maitre-chien-evenementiel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-martigues-fos",
+      "role": "ville",
+      "region": "sud",
+      "nom": "Martigues et Fos-sur-Mer",
+      "dans": "à Martigues et à Fos-sur-Mer",
+      "fil": "Maître-chien à Martigues et Fos",
+      "departement": "Bouches-du-Rhône",
+      "code": "13",
+      "zone": [
+        "Martigues",
+        "Fos-sur-Mer",
+        "Port-de-Bouc",
+        "Istres"
+      ],
+      "titre": "Maître-chien à Martigues et Fos (13) | MTJ Sécurité Privée",
+      "description": "Maître-chien autour de l'étang de Berre : zone industrialo-portuaire de Fos, plateformes logistiques, dépôts et parcs de stockage. Devis gratuit.",
+      "h1": "Maître-chien à Martigues, Fos-sur-Mer et autour de l'étang de Berre",
+      "intro": [
+        "Autour de l'étang de Berre et du golfe de Fos se trouve l'un des plus grands ensembles industriels et portuaires du pays : terminaux à conteneurs, pétrochimie, sidérurgie, plateformes logistiques et dépôts. Martigues, Fos-sur-Mer, Port-de-Bouc et Istres vivent au rythme de ces installations.",
+        "Les sites y sont immenses, clôturés sur de longues distances et souvent bordés de terrains vagues : la ronde cynophile y couvre ce qu'aucun agent seul ne peut voir."
+      ],
+      "sites": {
+        "h2": "Les sites de l'étang de Berre que surveille le maître-chien",
+        "intro": "En dehors des installations classées, qui ont leurs propres règles, le binôme travaille surtout sur :",
+        "items": [
+          {
+            "h3": "Plateformes logistiques de la zone portuaire",
+            "texte": "Entrepôts géants, cours camions, conteneurs vides et pleins : rondes autour des quais, des remorques et des clôtures."
+          },
+          {
+            "h3": "Abords des sites industriels",
+            "texte": "Parkings, aires de stockage de pièces, ferrailles et câbles, bâtiments annexes : le chien repère une présence le long des clôtures."
+          },
+          {
+            "h3": "Chantiers et arrêts techniques",
+            "texte": "Grands arrêts de maintenance, montages et chantiers d'extension : garde du matériel et des bases vie des entreprises intervenantes."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types autour de l'étang de Berre",
+        "texte": "Par exemple :",
+        "liste": [
+          "Rondes de nuit sur une plateforme logistique de la zone portuaire",
+          "Garde des bases vie pendant un arrêt technique",
+          "Surveillance d'un parc de stockage de câbles et de métaux",
+          "Rondes autour d'un chantier d'extension industrielle"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Le maître-chien peut-il travailler sur un site classé ?",
+          "r": "Il suit les consignes et les règles de sécurité fixées par l'exploitant ; les zones interdites restent interdites, et le parcours est défini avec vous."
+        },
+        {
+          "q": "Intervenez-vous à Istres et à Port-de-Bouc ?",
+          "r": "Oui, tout autour de l'étang de Berre et du golfe de Fos."
+        }
+      ],
+      "conclusion": "Plateforme logistique, chantier ou abords industriels autour de l'étang de Berre : demandez votre devis gratuit pour un maître-chien.",
+      "existantes": [
+        {
+          "href": "/securite-privee-marseille",
+          "label": "Sécurité privée à Marseille"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-marseille",
+        "/maitre-chien-aix-en-provence",
+        "/maitre-chien-nimes"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-site-industriel",
+        "/maitre-chien-entrepot-logistique"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-avignon",
+      "role": "ville",
+      "region": "sud",
+      "nom": "Avignon",
+      "dans": "à Avignon",
+      "fil": "Maître-chien à Avignon",
+      "departement": "Vaucluse",
+      "code": "84",
+      "zone": [
+        "Avignon",
+        "Le Pontet",
+        "Sorgues",
+        "Châteauneuf-du-Pape"
+      ],
+      "titre": "Maître-chien à Avignon (84) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Avignon : festival de juillet, zones d'activités de la vallée du Rhône, domaines viticoles du Vaucluse. Rondes cynophiles.",
+      "h1": "Maître-chien à Avignon et dans le Vaucluse",
+      "intro": [
+        "Chaque été, le festival transforme Avignon en grande scène à ciel ouvert, avec des salles, des cours et des cloîtres pleins de matériel. Le reste de l'année, la ville vit de ses zones d'activités au bord du Rhône et de la Durance, de ses zones d'activités et des domaines viticoles qui l'entourent.",
+        "Le maître-chien s'adapte à ces deux visages : la garde des lieux de spectacle en saison, la surveillance des sites d'activité tout au long de l'année."
+      ],
+      "sites": {
+        "h2": "Les sites avignonnais que protège le maître-chien",
+        "intro": "Trois familles de sites :",
+        "items": [
+          {
+            "h3": "Lieux de spectacle du festival",
+            "texte": "Salles, gradins, régies et décors installés pour la saison : rondes de nuit pour protéger le matériel entre deux représentations."
+          },
+          {
+            "h3": "Zones d'activités du Pontet et de Courtine",
+            "texte": "Commerces, entrepôts, transporteurs et concessions : rondes autour des bâtiments, des quais et des parcs de véhicules."
+          },
+          {
+            "h3": "Domaines viticoles du Vaucluse",
+            "texte": "Chais, caveaux et matériel de vendange, de Châteauneuf-du-Pape aux Côtes du Rhône : rondes autour des domaines isolés."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Avignon",
+        "texte": "Par exemple :",
+        "liste": [
+          "Garde de nuit d'un lieu de spectacle pendant le festival",
+          "Rondes sur une zone d'activités au bord du Rhône",
+          "Surveillance d'un domaine viticole avant les vendanges",
+          "Protection d'un chantier dans l'agglomération"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous garder un lieu de spectacle pendant le festival ?",
+          "r": "Oui : rondes de nuit autour des salles, des régies et du matériel, pendant toute la durée de vos représentations."
+        },
+        {
+          "q": "Intervenez-vous dans les villages du Vaucluse ?",
+          "r": "Oui, dans tout le département, de la vallée du Rhône au pied du Ventoux."
+        }
+      ],
+      "conclusion": "Lieu de spectacle, entrepôt ou domaine dans le Vaucluse : demandez votre devis gratuit pour un maître-chien à Avignon.",
+      "existantes": [
+        {
+          "href": "/securite-privee-avignon",
+          "label": "Sécurité privée à Avignon"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-nimes",
+        "/maitre-chien-aix-en-provence",
+        "/maitre-chien-valence"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-evenementiel",
+        "/maitre-chien-entrepot-logistique"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-nimes",
+      "role": "ville",
+      "region": "sud",
+      "nom": "Nîmes",
+      "dans": "à Nîmes",
+      "fil": "Maître-chien à Nîmes",
+      "departement": "Gard",
+      "code": "30",
+      "zone": [
+        "Nîmes",
+        "Saint-Gilles",
+        "Garons",
+        "Caissargues"
+      ],
+      "titre": "Maître-chien à Nîmes (30) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Nîmes : férias et arènes, zones d'activités, plateformes logistiques du Gard, mas des Costières. Rondes cynophiles de nuit.",
+      "h1": "Maître-chien à Nîmes et dans le Gard",
+      "intro": [
+        "Nîmes vit au rythme de ses arènes et de ses férias, qui attirent une foule immense dans le centre. Autour de la ville, le carrefour des autoroutes vers Montpellier, Arles et Avignon a fait naître des zones d'activités et des plateformes logistiques, et la campagne des Costières aligne mas et domaines.",
+        "Le maître-chien sert ici aussi bien la sécurité des grands rassemblements que la garde des sites d'activité la nuit."
+      ],
+      "sites": {
+        "h2": "Où le maître-chien intervient à Nîmes",
+        "intro": "Trois types de sites :",
+        "items": [
+          {
+            "h3": "Férias et grands rassemblements",
+            "texte": "Abords des arènes, parkings, zones techniques et lieux de stockage des bodegas : contrôle des zones que le public ne doit pas atteindre."
+          },
+          {
+            "h3": "Zones d'activités et logistique",
+            "texte": "Entrepôts, transporteurs et commerces de gros le long des autoroutes : rondes de nuit autour des quais et des remorques."
+          },
+          {
+            "h3": "Mas et domaines des Costières",
+            "texte": "Propriétés viticoles, matériel agricole et résidences isolées : rondes autour des bâtiments et des accès."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Nîmes",
+        "texte": "Par exemple :",
+        "liste": [
+          "Contrôle des abords et des zones techniques pendant une féria",
+          "Rondes de nuit sur une plateforme logistique du sud de Nîmes",
+          "Surveillance d'un domaine des Costières",
+          "Garde d'un chantier de bureaux le week-end"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous intervenir pendant les férias ?",
+          "r": "Oui : le maître-chien contrôle les abords, les parkings et les zones techniques, en lien avec les autres agents du dispositif."
+        },
+        {
+          "q": "Intervenez-vous dans tout le Gard ?",
+          "r": "Oui, de Nîmes à la Camargue gardoise et jusqu'aux Cévennes."
+        }
+      ],
+      "conclusion": "Féria, plateforme logistique ou domaine des Costières : demandez votre devis gratuit pour un maître-chien à Nîmes.",
+      "existantes": [
+        {
+          "href": "/securite-privee-nimes",
+          "label": "Sécurité privée à Nîmes"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-montpellier",
+        "/maitre-chien-avignon",
+        "/maitre-chien-martigues-fos"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-evenementiel",
+        "/maitre-chien-entrepot-logistique"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-montpellier",
+      "role": "ville",
+      "region": "sud",
+      "nom": "Montpellier",
+      "dans": "à Montpellier",
+      "fil": "Maître-chien à Montpellier",
+      "departement": "Hérault",
+      "code": "34",
+      "zone": [
+        "Montpellier",
+        "Pérols",
+        "Lattes",
+        "Castelnau-le-Lez"
+      ],
+      "titre": "Maître-chien à Montpellier (34) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Montpellier : chantiers des nouveaux quartiers, parcs d'activités, parc des expositions, littoral. Rondes cynophiles de nuit.",
+      "h1": "Maître-chien à Montpellier, ville en pleine croissance",
+      "intro": [
+        "Montpellier grandit vite : nouveaux quartiers, lignes de tramway, campus et hôpitaux en extension. Autour d'elle, les parcs d'activités de Garosud, Fréjorgues ou du Millénaire, le parc des expositions et l'aréna de Pérols accueillent entreprises, salons et concerts, tandis que le littoral attire les résidences de vacances.",
+        "Une ville en chantier permanent : le maître-chien y protège d'abord ce qui se construit, puis ce qui s'y installe."
+      ],
+      "sites": {
+        "h2": "Les sites montpelliérains que garde le maître-chien",
+        "intro": "Trois familles de sites :",
+        "items": [
+          {
+            "h3": "Chantiers des nouveaux quartiers",
+            "texte": "Immeubles, équipements publics et voiries : garde des engins, des matériaux et des étages ouverts la nuit et le week-end."
+          },
+          {
+            "h3": "Parcs d'activités et sites tertiaires",
+            "texte": "Bureaux, laboratoires, entrepôts et concessions : rondes autour des bâtiments, des parkings et des zones de livraison."
+          },
+          {
+            "h3": "Salons, concerts et littoral",
+            "texte": "Montage et démontage au parc des expositions et à l'aréna, résidences de vacances fermées hors saison : rondes de nuit adaptées."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Montpellier",
+        "texte": "Par exemple :",
+        "liste": [
+          "Garde d'un chantier de logements pendant les congés du bâtiment",
+          "Rondes sur un parc d'activités de la périphérie",
+          "Surveillance du matériel pendant le montage d'un salon",
+          "Rondes dans une résidence de vacances du littoral en hiver"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller le montage d'un salon ?",
+          "r": "Oui : rondes de nuit autour des stands, du matériel et des zones de livraison, du montage au démontage."
+        },
+        {
+          "q": "Intervenez-vous sur le littoral héraultais ?",
+          "r": "Oui, de Montpellier aux stations du littoral, Palavas, Carnon et La Grande-Motte comprises."
+        }
+      ],
+      "conclusion": "Chantier, parc d'activités ou salon à Montpellier : demandez votre devis gratuit pour un maître-chien.",
+      "existantes": [
+        {
+          "href": "/securite-privee-montpellier",
+          "label": "Sécurité privée à Montpellier"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-nimes",
+        "/maitre-chien-beziers",
+        "/maitre-chien-narbonne"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-chantier",
+        "/maitre-chien-evenementiel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-beziers",
+      "role": "ville",
+      "region": "sud",
+      "nom": "Béziers",
+      "dans": "à Béziers",
+      "fil": "Maître-chien à Béziers",
+      "departement": "Hérault",
+      "code": "34",
+      "zone": [
+        "Béziers",
+        "Agde",
+        "Valras-Plage",
+        "Sérignan"
+      ],
+      "titre": "Maître-chien à Béziers (34) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Béziers et dans le Biterrois : féria, caves et domaines viticoles, zones d'activités, campings du littoral. Devis gratuit.",
+      "h1": "Maître-chien à Béziers et dans le Biterrois",
+      "intro": [
+        "Béziers domine l'Orb et le canal du Midi, au cœur d'un grand vignoble. La ville est connue pour sa féria d'été, et son territoire s'étend jusqu'au littoral, où Valras-Plage, Sérignan et le Cap d'Agde accueillent campings et résidences de vacances.",
+        "Entre vignes, zones d'activités et stations balnéaires, le maître-chien trouve ici des sites étendus, souvent inoccupés une partie de l'année."
+      ],
+      "sites": {
+        "h2": "Les sites du Biterrois que surveille le maître-chien",
+        "intro": "Les plus exposés :",
+        "items": [
+          {
+            "h3": "Caves et domaines viticoles",
+            "texte": "Caves coopératives, chais, stocks de vin et matériel agricole : rondes de nuit, surtout autour des vendanges."
+          },
+          {
+            "h3": "Campings et résidences du littoral",
+            "texte": "Mobil-homes, piscines, bâtiments d'accueil fermés l'hiver : le binôme passe dans les allées et autour des locaux."
+          },
+          {
+            "h3": "Zones d'activités biterroises",
+            "texte": "Artisans, négoces et entrepôts le long des grands axes : rondes autour des dépôts et des véhicules."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Béziers",
+        "texte": "Par exemple :",
+        "liste": [
+          "Contrôle des abords et des parkings pendant la féria",
+          "Garde d'un camping du littoral pendant l'hiver",
+          "Rondes autour d'une cave coopérative",
+          "Surveillance d'un dépôt de matériaux"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Gardez-vous des campings du littoral hors saison ?",
+          "r": "Oui : rondes cynophiles régulières de nuit, de la fermeture à la réouverture."
+        },
+        {
+          "q": "Pouvez-vous intervenir pendant la féria ?",
+          "r": "Oui : contrôle des abords, des parkings et des zones techniques, avec les autres agents du dispositif."
+        },
+        {
+          "q": "Pouvez-vous garder un dépôt isolé au milieu des vignes ?",
+          "r": "Oui : rondes de nuit autour du dépôt, des engins et des clôtures, même loin de toute habitation."
+        }
+      ],
+      "conclusion": "Cave, camping ou zone d'activités dans le Biterrois : demandez votre devis gratuit pour un maître-chien à Béziers.",
+      "existantes": [
+        {
+          "href": "/securite-privee-montpellier",
+          "label": "Sécurité privée à Montpellier"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-narbonne",
+        "/maitre-chien-montpellier",
+        "/maitre-chien-perpignan"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-villa-residence",
+        "/maitre-chien-evenementiel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-perpignan",
+      "role": "ville",
+      "region": "sud",
+      "nom": "Perpignan",
+      "dans": "à Perpignan",
+      "fil": "Maître-chien à Perpignan",
+      "departement": "Pyrénées-Orientales",
+      "code": "66",
+      "zone": [
+        "Perpignan",
+        "Rivesaltes",
+        "Canet-en-Roussillon",
+        "Argelès-sur-Mer"
+      ],
+      "titre": "Maître-chien à Perpignan (66) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Perpignan : marché international de Saint-Charles, transport et logistique, campings de la côte, vignobles du Roussillon.",
+      "h1": "Maître-chien à Perpignan et en Roussillon",
+      "intro": [
+        "À quelques kilomètres de l'Espagne, Perpignan est une ville de passage et d'échanges. Le marché international de Saint-Charles en a fait une grande plateforme de fruits et légumes, entourée de transporteurs et d'entrepôts frigorifiques. La côte, de Canet à Argelès, aligne campings et résidences, et les vignobles du Roussillon couvrent l'arrière-pays.",
+        "Camions, chambres froides, campings fermés l'hiver : autant de sites où le maître-chien rend service la nuit."
+      ],
+      "sites": {
+        "h2": "Les sites roussillonnais que protège le maître-chien",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Logistique et transport",
+            "texte": "Entrepôts frigorifiques, cours camions, remorques chargées en attente : rondes autour des quais et des parkings poids lourds."
+          },
+          {
+            "h3": "Campings et résidences de la côte",
+            "texte": "Canet, Saint-Cyprien, Argelès : rondes de nuit dans les campings et résidences fermés hors saison."
+          },
+          {
+            "h3": "Vignobles et caves",
+            "texte": "Caves, chais et matériel, des Aspres aux Fenouillèdes : surveillance des domaines isolés."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Perpignan",
+        "texte": "Par exemple :",
+        "liste": [
+          "Rondes de nuit sur une plateforme de transport frigorifique",
+          "Garde d'un camping d'Argelès pendant l'hiver",
+          "Surveillance d'une cave coopérative",
+          "Contrôle des abords d'un festival d'été"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller des remorques frigorifiques ?",
+          "r": "Oui : contrôle des remorques, des groupes froids et des quais à chaque ronde, selon les consignes de votre site."
+        },
+        {
+          "q": "Intervenez-vous sur toute la côte catalane ?",
+          "r": "Oui, de Perpignan au littoral, de Canet jusqu'aux abords de la frontière espagnole."
+        },
+        {
+          "q": "Pouvez-vous garder une exposition ou un concert la nuit ?",
+          "r": "Oui : garde de nuit du matériel, des œuvres exposées et des zones techniques, en lien avec l'organisation de l'événement."
+        }
+      ],
+      "conclusion": "Plateforme logistique, camping ou cave en Roussillon : demandez votre devis gratuit pour un maître-chien à Perpignan.",
+      "existantes": [
+        {
+          "href": "/securite-privee-perpignan",
+          "label": "Sécurité privée à Perpignan"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-narbonne",
+        "/maitre-chien-beziers",
+        "/maitre-chien-toulouse"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-entrepot-logistique",
+        "/maitre-chien-villa-residence"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-narbonne",
+      "role": "ville",
+      "region": "sud",
+      "nom": "Narbonne",
+      "dans": "à Narbonne",
+      "fil": "Maître-chien à Narbonne",
+      "departement": "Aude",
+      "code": "11",
+      "zone": [
+        "Narbonne",
+        "Port-la-Nouvelle",
+        "Gruissan",
+        "Lézignan-Corbières"
+      ],
+      "titre": "Maître-chien à Narbonne (11) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Narbonne : carrefour autoroutier, plateformes logistiques, port de Port-la-Nouvelle, domaines des Corbières et de la Clape.",
+      "h1": "Maître-chien à Narbonne et dans l'Aude",
+      "intro": [
+        "Narbonne se trouve à la rencontre de l'autoroute de l'Espagne et de celle de Toulouse. Ce carrefour a attiré transporteurs et plateformes logistiques, tandis que Port-la-Nouvelle, tout proche, accueille un port de commerce. Autour, les vignobles des Corbières et du massif de la Clape, et les stations de Gruissan et de Narbonne-Plage.",
+        "Des sites logistiques au bord des autoroutes aux domaines isolés dans la garrigue, le maître-chien couvre ici des terrains vastes et peu fréquentés la nuit."
+      ],
+      "sites": {
+        "h2": "Les sites narbonnais que surveille le maître-chien",
+        "intro": "Trois ensembles :",
+        "items": [
+          {
+            "h3": "Plateformes logistiques du carrefour autoroutier",
+            "texte": "Entrepôts, transporteurs, cours camions : rondes autour des quais, des remorques et des clôtures."
+          },
+          {
+            "h3": "Port de commerce et zone portuaire",
+            "texte": "Hangars, silos, aires de stockage : rondes de nuit aux abords des installations portuaires."
+          },
+          {
+            "h3": "Domaines des Corbières et de la Clape",
+            "texte": "Chais, caveaux, matériel agricole, souvent loin de tout : surveillance des domaines isolés."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Narbonne",
+        "texte": "Par exemple :",
+        "liste": [
+          "Rondes de nuit sur une plateforme logistique au bord de l'autoroute",
+          "Surveillance d'un dépôt près du port",
+          "Garde d'un domaine viticole des Corbières",
+          "Rondes dans une résidence de Gruissan fermée l'hiver"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Intervenez-vous à Port-la-Nouvelle ?",
+          "r": "Oui, dans toute l'agglomération narbonnaise, du port aux villages des Corbières."
+        },
+        {
+          "q": "Pouvez-vous garder un domaine viticole isolé ?",
+          "r": "Oui : rondes autour des chais et du matériel, de nuit, avec un renfort possible pendant les vendanges."
+        }
+      ],
+      "conclusion": "Plateforme, port ou domaine dans l'Aude : demandez votre devis gratuit pour un maître-chien à Narbonne.",
+      "existantes": [
+        {
+          "href": "/securite-privee-perpignan",
+          "label": "Sécurité privée à Perpignan"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-beziers",
+        "/maitre-chien-perpignan",
+        "/maitre-chien-toulouse"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-entrepot-logistique",
+        "/maitre-chien-site-industriel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-toulouse",
+      "role": "ville",
+      "region": "sud",
+      "nom": "Toulouse",
+      "dans": "à Toulouse",
+      "fil": "Maître-chien à Toulouse",
+      "departement": "Haute-Garonne",
+      "code": "31",
+      "zone": [
+        "Toulouse",
+        "Blagnac",
+        "Colomiers",
+        "Castelnau-d'Estrétefonds"
+      ],
+      "titre": "Maître-chien à Toulouse (31) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Toulouse : aéronautique et espace, plateformes logistiques du nord, parc des expositions, stades et chantiers. Devis gratuit.",
+      "h1": "Maître-chien à Toulouse, capitale de l'aéronautique",
+      "intro": [
+        "Toulouse est la ville de l'aéronautique et de l'espace : usines d'assemblage, sous-traitants, laboratoires et centres d'essais s'étendent de Blagnac à Colomiers et jusqu'au sud-est de la ville. Au nord, de grandes plateformes logistiques bordent l'autoroute de Montauban, et le parc des expositions accueille salons et congrès.",
+        "Sur ces sites étendus et sensibles, le maître-chien apporte une détection précoce le long des clôtures et autour des bâtiments."
+      ],
+      "sites": {
+        "h2": "Les sites toulousains que protège le maître-chien",
+        "intro": "Trois ensembles :",
+        "items": [
+          {
+            "h3": "Sous-traitants de l'aéronautique et de l'espace",
+            "texte": "Ateliers, stocks de pièces, parkings et aires de livraison : rondes cynophiles hors des heures de production, selon les règles d'accès du site."
+          },
+          {
+            "h3": "Plateformes logistiques du nord toulousain",
+            "texte": "Entrepôts, cours camions et remorques : rondes de nuit autour des quais et des clôtures."
+          },
+          {
+            "h3": "Salons, stades et grands équipements",
+            "texte": "Montage, démontage et abords des événements : garde du matériel et contrôle des zones techniques."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Toulouse",
+        "texte": "Par exemple :",
+        "liste": [
+          "Rondes de nuit chez un sous-traitant de l'aéronautique",
+          "Surveillance d'une plateforme logistique au nord de la ville",
+          "Garde du matériel pendant le montage d'un salon",
+          "Protection d'un chantier de bureaux le week-end"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Le maître-chien peut-il travailler sur un site aux accès réglementés ?",
+          "r": "Oui : il suit les règles d'accès, les zones autorisées et les consignes fixées par le site, définies avec vous avant la mission."
+        },
+        {
+          "q": "Intervenez-vous dans toute l'agglomération toulousaine ?",
+          "r": "Oui, de Blagnac et Colomiers aux zones d'activités du nord et du sud-est."
+        }
+      ],
+      "conclusion": "Site industriel, plateforme logistique ou salon à Toulouse : demandez votre devis gratuit pour un maître-chien.",
+      "existantes": [
+        {
+          "href": "/securite-privee-toulouse",
+          "label": "Sécurité privée à Toulouse"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-narbonne",
+        "/maitre-chien-pau",
+        "/maitre-chien-bordeaux"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-site-industriel",
+        "/maitre-chien-entrepot-logistique",
+        "/maitre-chien-evenementiel"
+      ]
+    }
+  ]
+}

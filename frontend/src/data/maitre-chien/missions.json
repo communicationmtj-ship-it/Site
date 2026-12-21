@@ -1,0 +1,454 @@
+{
+  "pages": [
+    {
+      "slug": "/maitre-chien-chantier",
+      "role": "mission",
+      "nom": "chantier",
+      "dans": "sur votre chantier",
+      "fil": "Maître-chien pour chantier",
+      "titre": "Maître-chien pour chantier | MTJ Sécurité Privée",
+      "description": "Maître-chien pour la surveillance de chantier la nuit et le week-end : engins, câbles, matériaux, base vie. Rondes cynophiles partout en France.",
+      "h1": "Maître-chien pour la surveillance de chantier",
+      "intro": [
+        "Un chantier fermé le soir reste plein de choses qui se revendent : cuivre, câbles, outillage, carburant, engins. Les vols et les dégradations y arrivent surtout la nuit et le week-end, quand plus personne n'est là pour les voir.",
+        "Le maître-chien fait le tour du chantier, contrôle clôtures, bungalows et zones de stockage, et repère avec son chien une présence cachée derrière une benne ou dans un bâtiment encore ouvert à tous les vents."
+      ],
+      "parties": [
+        {
+          "h2": "Ce que le maître-chien protège sur un chantier",
+          "intro": "D'un chantier à l'autre, les points sensibles se ressemblent :",
+          "items": [
+            {
+              "h3": "Les engins et le carburant",
+              "texte": "Pelles, nacelles, chariots, groupes électrogènes et cuves de gazole : le binôme contrôle les engins et les réservoirs à chaque passage."
+            },
+            {
+              "h3": "Les métaux et les câbles",
+              "texte": "Tourets de câbles, câbles déjà tirés, gaines et tuyauteries en cuivre : des cibles recherchées, longues et coûteuses à remplacer."
+            },
+            {
+              "h3": "La base vie et l'outillage",
+              "texte": "Bungalows, conteneurs à outils, vestiaires : vérification des fermetures et repérage de toute trace d'effraction."
+            },
+            {
+              "h3": "Le bâtiment en construction",
+              "texte": "Étages ouverts, cages d'escalier, sous-sols : le chien repère une personne cachée là où le faisceau d'une lampe ne porte pas."
+            }
+          ]
+        },
+        {
+          "h2": "Une surveillance qui suit le chantier",
+          "intro": "Un chantier change chaque semaine ; sa surveillance aussi.",
+          "items": [
+            {
+              "h3": "De la démolition à la réception",
+              "texte": "Les rondes s'adaptent aux phases du chantier : terrassement, gros œuvre, second œuvre, puis réception des ouvrages."
+            },
+            {
+              "h3": "Nuits, week-ends et congés",
+              "texte": "Le binôme prend le relais pendant les fermetures, y compris les congés d'été et de fin d'année du bâtiment."
+            },
+            {
+              "h3": "Avec un agent de jour",
+              "texte": "Le maître-chien de nuit peut compléter un agent chargé du contrôle des accès et des livraisons pendant la journée."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Un seul maître-chien suffit-il pour un grand chantier ?",
+          "r": "Tout dépend de la surface, des accès et des points sensibles. Nous le voyons avec vous lors du premier échange, et le devis indique le nombre de binômes proposé."
+        },
+        {
+          "q": "Pouvez-vous surveiller un chantier seulement le week-end ?",
+          "r": "Oui : la surveillance peut ne couvrir que les nuits, les week-ends ou les périodes de fermeture du chantier."
+        },
+        {
+          "q": "Que fait le maître-chien en cas d'intrusion ?",
+          "r": "Il applique les consignes écrites convenues avec vous : alerte, appel des forces de l'ordre si nécessaire, puis compte rendu dans la main courante."
+        }
+      ],
+      "conclusion": "Engins, câbles, matériaux : protégez votre chantier la nuit et le week-end avec un maître-chien. Demandez votre devis gratuit.",
+      "existantes": [
+        { "href": "/surveillance-chantier-site", "label": "Surveillance de chantiers et de sites" }
+      ],
+      "villes": ["/maitre-chien-toulon", "/maitre-chien-marseille", "/maitre-chien-lyon", "/maitre-chien-bordeaux", "/maitre-chien-toulouse", "/maitre-chien-nantes", "/maitre-chien-montpellier", "/maitre-chien-paris"]
+    },
+    {
+      "slug": "/maitre-chien-evenementiel",
+      "role": "mission",
+      "nom": "événement",
+      "dans": "sur votre événement",
+      "fil": "Maître-chien pour événement",
+      "titre": "Maître-chien pour événement | MTJ Sécurité Privée",
+      "description": "Maître-chien pour concerts, festivals, salons et compétitions : périmètre, parkings, zones techniques, montage et démontage. Devis gratuit.",
+      "h1": "Maître-chien pour la sécurité des événements",
+      "intro": [
+        "Un événement, c'est du public, des accès à tenir, des zones techniques à garder et un site souvent ouvert la nuit, entre le montage et le démontage. Le maître-chien sécurise les abords, les parkings et les espaces que le public ne doit pas atteindre.",
+        "Références : Grand Prix de Monaco, gala de l'amfAR pendant le Festival de Cannes, 24 Heures du Mans."
+      ],
+      "parties": [
+        {
+          "h2": "Avant, pendant et après l'événement",
+          "intro": "Le binôme travaille sur toute la durée du dispositif :",
+          "items": [
+            {
+              "h3": "Le montage",
+              "texte": "Scènes, tribunes, régie, matériel son et lumière livrés avant l'ouverture : des rondes de nuit pour que rien ne disparaisse avant le premier jour."
+            },
+            {
+              "h3": "L'ouverture au public",
+              "texte": "Contrôle des abords et des clôtures, présence dissuasive près des entrées, appui aux agents chargés du filtrage."
+            },
+            {
+              "h3": "Le démontage",
+              "texte": "Le public est parti mais le matériel reste : la surveillance continue jusqu'au départ du dernier camion."
+            }
+          ]
+        },
+        {
+          "h2": "Les zones confiées au maître-chien",
+          "intro": "Le binôme est le plus utile là où le public ne passe pas :",
+          "items": [
+            {
+              "h3": "Où le placer",
+              "liste": [
+                "Clôtures et périmètre extérieur",
+                "Parkings du public et des exposants",
+                "Zones techniques, loges et régie",
+                "Aires de stockage et de livraison",
+                "Campings et zones de repos des festivals"
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Inspection avant l'ouverture",
+          "intro": "Pour une inspection des lieux avant l'arrivée du public, ou une levée de doute sur un colis, nos maîtres-chiens diplômés CYNODEX travaillent avec des chiens entraînés à la détection d'explosifs.",
+          "items": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Le maître-chien peut-il s'intégrer à un dispositif plus large ?",
+          "r": "Oui : il travaille avec les agents de filtrage, de contrôle d'accès et les agents SSIAP, sous une même coordination."
+        },
+        {
+          "q": "Intervenez-vous sur des événements loin de Toulon ?",
+          "r": "Oui : en grand déplacement, nos maîtres-chiens partent avec leur chien et leur équipement, partout en France."
+        },
+        {
+          "q": "Quand faut-il réserver un maître-chien pour un événement ?",
+          "r": "Le plus tôt possible, pour préparer ensemble les consignes et le plan des lieux. Contactez-nous dès que vos dates sont connues."
+        }
+      ],
+      "conclusion": "Festival, concert, salon ou compétition : un maître-chien garde votre site du montage au démontage. Demandez votre devis gratuit.",
+      "existantes": [
+        { "href": "/securite-evenementielle", "label": "Sécurité événementielle" },
+        { "href": "/detection-explosifs-cynodex", "label": "Détection d'explosifs CYNODEX" }
+      ],
+      "villes": ["/maitre-chien-le-mans", "/maitre-chien-avignon", "/maitre-chien-nimes", "/maitre-chien-lyon", "/maitre-chien-la-rochelle", "/maitre-chien-strasbourg", "/maitre-chien-bordeaux", "/maitre-chien-paris"]
+    },
+    {
+      "slug": "/maitre-chien-site-industriel",
+      "role": "mission",
+      "nom": "site industriel",
+      "dans": "sur votre site industriel",
+      "fil": "Maître-chien pour site industriel",
+      "titre": "Maître-chien pour site industriel | MTJ Sécurité Privée",
+      "description": "Maître-chien pour usines, dépôts, plateformes chimiques, parcs solaires et éoliens : rondes de périmètre la nuit et le week-end. Devis gratuit.",
+      "h1": "Maître-chien pour la surveillance de sites industriels",
+      "intro": [
+        "Usines, ateliers, dépôts, stations d'épuration, parcs solaires ou éoliens : les sites industriels sont vastes, clôturés sur de longues distances et souvent vides la nuit. Une intrusion peut y coûter bien plus que le matériel volé : arrêt de production, pollution, accident.",
+        "Le maître-chien couvre ces surfaces mieux qu'un agent seul. Son chien repère une présence le long d'une clôture, dans un hangar ou entre des cuves, et le binôme dissuade avant que l'intrus n'atteigne les installations."
+      ],
+      "parties": [
+        {
+          "h2": "Les points sensibles d'un site industriel",
+          "intro": "Les rondes se construisent autour de ce que l'on cherche à protéger :",
+          "items": [
+            {
+              "h3": "Le périmètre",
+              "texte": "Clôtures, portails, embranchements ferrés et berges : les rondes cynophiles suivent le périmètre et repèrent les passages."
+            },
+            {
+              "h3": "Les stocks et les métaux",
+              "texte": "Bobines de cuivre, ferrailles, pièces finies, palettes : des cibles recherchées dès que la production s'arrête."
+            },
+            {
+              "h3": "Les installations",
+              "texte": "Transformateurs, compresseurs, cuves et salles techniques : vérification des accès et des fermetures à chaque passage."
+            }
+          ]
+        },
+        {
+          "h2": "Organiser la surveillance d'un site industriel",
+          "intro": "Le binôme s'insère dans l'organisation du site :",
+          "items": [
+            {
+              "h3": "Hors des heures de production",
+              "texte": "Nuits, week-ends, arrêts techniques et congés : le binôme prend le relais quand le site se vide."
+            },
+            {
+              "h3": "Avec le poste de garde",
+              "texte": "Le maître-chien complète un agent d'accueil ou un agent SSIAP déjà présent sur le site."
+            },
+            {
+              "h3": "Les règles du site",
+              "texte": "Plan de prévention, zones interdites, équipements de protection : le maître-chien suit les règles de sécurité propres à votre site."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Le maître-chien entre-t-il dans les zones à risques ?",
+          "r": "Il suit les consignes et les règles de sécurité du site : les zones interdites le restent, et le parcours des rondes est défini avec vous."
+        },
+        {
+          "q": "Pouvez-vous surveiller un parc solaire ou éolien isolé ?",
+          "r": "Oui : la ronde cynophile convient aux sites étendus et isolés, où un agent seul ne peut pas tout voir."
+        },
+        {
+          "q": "Le binôme remplace-t-il la télésurveillance ?",
+          "r": "Il la complète : la télésurveillance donne l'alerte, le maître-chien sur place vérifie, dissuade et rend compte."
+        }
+      ],
+      "conclusion": "Usine, dépôt ou parc d'énergie : un maître-chien garde votre site quand la production s'arrête. Demandez votre devis gratuit.",
+      "existantes": [
+        { "href": "/securite-sites-industriels-commerciaux", "label": "Sécurité des sites industriels et commerciaux" }
+      ],
+      "villes": ["/maitre-chien-martigues-fos", "/maitre-chien-lyon", "/maitre-chien-grenoble", "/maitre-chien-pau", "/maitre-chien-toulouse", "/maitre-chien-mulhouse", "/maitre-chien-rouen", "/maitre-chien-le-havre"]
+    },
+    {
+      "slug": "/maitre-chien-entrepot-logistique",
+      "role": "mission",
+      "nom": "entrepôt",
+      "dans": "sur votre plateforme logistique",
+      "fil": "Maître-chien pour entrepôt",
+      "titre": "Maître-chien pour entrepôt et logistique | MTJ Sécurité Privée",
+      "description": "Maître-chien pour entrepôts et plateformes logistiques : cour camions, remorques, quais, abords. Rondes cynophiles de nuit, devis gratuit.",
+      "h1": "Maître-chien pour entrepôts et plateformes logistiques",
+      "intro": [
+        "Une plateforme logistique ne dort jamais tout à fait : quais, cour camions, remorques en attente et stocks de valeur. Les vols de marchandises et de carburant visent surtout les remorques stationnées et les quais pendant la nuit.",
+        "Le maître-chien contrôle la cour, les quais, les remorques et les abords du bâtiment, et repère une présence entre deux semi-remorques ou sous un quai."
+      ],
+      "parties": [
+        {
+          "h2": "Ce que surveille le maître-chien",
+          "intro": "Une ronde sur une plateforme logistique suit toujours les mêmes points :",
+          "items": [
+            {
+              "h3": "La cour et les remorques",
+              "texte": "Remorques plombées en attente de départ, bâches, réservoirs : contrôle à chaque passage."
+            },
+            {
+              "h3": "Les quais et les portes",
+              "texte": "Portes sectionnelles, niveleurs de quai, issues de secours : vérification des fermetures."
+            },
+            {
+              "h3": "Les abords et les parkings",
+              "texte": "Parkings des poids lourds et du personnel, clôtures, bassins de rétention : rondes extérieures complètes."
+            }
+          ]
+        },
+        {
+          "h2": "Une surveillance au rythme du site",
+          "intro": "Le binôme couvre les moments où la plateforme est la plus exposée :",
+          "items": [
+            {
+              "h3": "Entre deux équipes",
+              "texte": "Les heures creuses de la nuit, le week-end et les jours fériés, quand les quais sont fermés mais les remorques chargées."
+            },
+            {
+              "h3": "Les pics de saison",
+              "texte": "Un renfort pendant les périodes de forte activité, quand les stocks sont au plus haut."
+            },
+            {
+              "h3": "Avec le poste d'entrée",
+              "texte": "Le maître-chien complète l'agent qui contrôle les entrées et les sorties des camions."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Le chien entre-t-il dans l'entrepôt ?",
+          "r": "Selon vos consignes : les rondes peuvent rester à l'extérieur ou passer aussi dans les allées, quand l'activité et le site le permettent."
+        },
+        {
+          "q": "Intervenez-vous sur les grandes zones logistiques ?",
+          "r": "Oui, partout en France : vallée du Rhône, abords des grandes métropoles, grands axes autoroutiers, en grand déplacement quand le site est loin de Toulon."
+        },
+        {
+          "q": "Pouvez-vous venir après le déclenchement d'une alarme ?",
+          "r": "Oui : intervention rapide, et notre permanence est joignable jour et nuit."
+        }
+      ],
+      "conclusion": "Cour camions, quais, remorques : confiez les nuits de votre plateforme logistique à un maître-chien. Demandez votre devis gratuit.",
+      "existantes": [
+        { "href": "/securite-sites-industriels-commerciaux", "label": "Sécurité des sites industriels et commerciaux" }
+      ],
+      "villes": ["/maitre-chien-orleans", "/maitre-chien-lyon", "/maitre-chien-valence", "/maitre-chien-nimes", "/maitre-chien-perpignan", "/maitre-chien-metz", "/maitre-chien-lille", "/maitre-chien-narbonne"]
+    },
+    {
+      "slug": "/maitre-chien-villa-residence",
+      "role": "mission",
+      "nom": "villa",
+      "dans": "dans votre propriété",
+      "fil": "Maître-chien pour villa",
+      "titre": "Maître-chien pour villa et résidence | MTJ Sécurité Privée",
+      "description": "Maître-chien pour villas, propriétés et résidences : rondes de nuit hors saison, pendant les travaux ou une réception. Discrétion, devis gratuit.",
+      "h1": "Maître-chien pour la protection des villas et des résidences",
+      "intro": [
+        "Une villa vide hors saison, une propriété isolée dans les vignes, une résidence aux grands jardins : ces lieux attirent les cambrioleurs parce qu'ils sont vastes, cachés par la végétation et souvent inoccupés.",
+        "Le maître-chien fait le tour des murs, des jardins, des dépendances et des accès. Son chien repère une présence dans la végétation ou près d'une façade, et le binôme se montre, ce qui suffit souvent à décourager."
+      ],
+      "parties": [
+        {
+          "h2": "Quand faire appel à un maître-chien pour une propriété",
+          "intro": "Les moments où une propriété est la plus exposée :",
+          "items": [
+            {
+              "h3": "Hors saison",
+              "texte": "La maison est fermée pour l'hiver ou entre deux séjours : des rondes de nuit régulières remplacent la présence des propriétaires."
+            },
+            {
+              "h3": "Pendant les travaux",
+              "texte": "Une rénovation ouvre la maison, laisse du matériel sur place et fait entrer beaucoup de monde."
+            },
+            {
+              "h3": "Pendant une réception",
+              "texte": "Mariage, anniversaire, soirée privée : contrôle des abords, du parking et des accès de service."
+            },
+            {
+              "h3": "Résidences et copropriétés",
+              "texte": "Parkings souterrains, caves, jardins et locaux communs : des rondes cynophiles de nuit pour toute la résidence."
+            }
+          ]
+        },
+        {
+          "h2": "Une mission préparée avec vous",
+          "intro": "Une propriété privée se respecte. Avant la première nuit, nous convenons ensemble :",
+          "items": [
+            {
+              "h3": "Ce qui est écrit dans les consignes",
+              "liste": [
+                "Les parties du jardin et des bâtiments à couvrir",
+                "Les heures de passage",
+                "Les personnes autorisées à entrer",
+                "La conduite à tenir en cas d'alerte"
+              ]
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Le chien entre-t-il dans la maison ?",
+          "r": "Les rondes se font autour de la maison, des dépendances et des jardins ; ce qui est couvert est écrit dans les consignes convenues avec vous."
+        },
+        {
+          "q": "Pouvez-vous surveiller une villa seulement quelques nuits ?",
+          "r": "Oui : la mission peut être ponctuelle, pour une absence, une fermeture ou une réception, ou couvrir toute une saison."
+        },
+        {
+          "q": "Intervenez-vous sur la Côte d'Azur et dans le Var ?",
+          "r": "Oui, c'est notre secteur : Saint-Tropez, Cannes, Monaco, l'arrière-pays varois et toute la côte ; ailleurs en France, en grand déplacement."
+        }
+      ],
+      "conclusion": "Villa fermée, propriété isolée, résidence : un maître-chien veille la nuit pendant votre absence. Demandez votre devis gratuit.",
+      "existantes": [
+        { "href": "/securite-residentielle", "label": "Sécurité résidentielle" },
+        { "href": "/securite-privee-saint-tropez", "label": "Sécurité cynophile à Saint-Tropez" },
+        { "href": "/securite-privee-cannes", "label": "Sécurité cynophile à Cannes" },
+        { "href": "/securite-privee-monaco", "label": "Sécurité cynophile à Monaco et alentours" }
+      ],
+      "villes": ["/maitre-chien-toulon", "/maitre-chien-hyeres", "/maitre-chien-aix-en-provence", "/maitre-chien-bayonne-biarritz", "/maitre-chien-annecy", "/maitre-chien-la-rochelle", "/maitre-chien-paris"]
+    },
+    {
+      "slug": "/maitre-chien-detection-explosifs",
+      "role": "mission",
+      "nom": "détection d'explosifs",
+      "dans": "pour votre inspection",
+      "fil": "Maître-chien détection d'explosifs",
+      "titre": "Maître-chien détection d'explosifs | MTJ Sécurité Privée",
+      "description": "Quand faire appel à un maître-chien détecteur d'explosifs : inspection avant un événement, colis suspect, locaux sensibles. Maîtres-chiens CYNODEX.",
+      "h1": "Maître-chien de détection d'explosifs : quand y recourir",
+      "intro": [
+        "Le chien détecteur d'explosifs ne travaille pas comme le chien de patrouille : il est entraîné à reconnaître l'odeur des matières explosives et à signaler sa découverte sans y toucher. Son maître est diplômé CYNODEX.",
+        "Cette page aide à savoir quand faire appel à lui ; la page de notre activité CYNODEX détaille la prestation."
+      ],
+      "parties": [
+        {
+          "h2": "Les situations où il intervient",
+          "intro": "Trois cas reviennent le plus souvent :",
+          "items": [
+            {
+              "h3": "Avant l'ouverture d'un événement",
+              "texte": "Inspection de la salle, des tribunes, des coulisses, des zones techniques et des parkings avant l'arrivée du public."
+            },
+            {
+              "h3": "Un colis ou un objet abandonné",
+              "texte": "Levée de doute sur un objet suspect, en lien avec les forces de l'ordre."
+            },
+            {
+              "h3": "Des locaux avant une réunion sensible",
+              "texte": "Vérification de salles, de véhicules ou de bureaux avant leur occupation."
+            }
+          ]
+        },
+        {
+          "h2": "Comment se passe une inspection",
+          "intro": "Une inspection suit un ordre précis :",
+          "items": [
+            {
+              "h3": "Le déroulé",
+              "liste": [
+                "Le plan des lieux et les zones prioritaires sont définis avec vous",
+                "Le binôme inspecte chaque zone méthodiquement",
+                "Si le chien marque, la zone est tenue à distance et les forces de l'ordre sont alertées",
+                "Un compte rendu vous est remis à la fin"
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Patrouille ou détection : deux chiens, deux métiers",
+          "intro": "On confond souvent les deux :",
+          "items": [
+            {
+              "h3": "Le chien de patrouille",
+              "texte": "Il dissuade et repère une personne : c'est le chien des rondes de nuit sur les sites et les chantiers."
+            },
+            {
+              "h3": "Le chien détecteur",
+              "texte": "Il cherche une odeur précise et la signale : c'est le chien des inspections et des levées de doute."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Le chien détecteur fait-il aussi des rondes ?",
+          "r": "Ce sont deux métiers différents ; selon votre besoin, nous proposons l'un, l'autre ou les deux dans le même dispositif."
+        },
+        {
+          "q": "Intervenez-vous partout en France pour la détection d'explosifs ?",
+          "r": "Oui : nos maîtres-chiens diplômés CYNODEX interviennent sur l'ensemble du territoire national."
+        },
+        {
+          "q": "Que se passe-t-il si le chien marque un objet ?",
+          "r": "La zone est tenue à distance et les forces de l'ordre sont alertées : le maître-chien ne manipule jamais l'objet."
+        }
+      ],
+      "conclusion": "Événement, colis suspect, locaux sensibles : faites appel à un maître-chien diplômé CYNODEX. Demandez votre devis gratuit.",
+      "existantes": [
+        { "href": "/detection-explosifs-cynodex", "label": "Détection d'explosifs CYNODEX" },
+        { "href": "/securite-evenementielle", "label": "Sécurité événementielle" }
+      ],
+      "villes": ["/maitre-chien-paris", "/maitre-chien-lyon", "/maitre-chien-marseille", "/maitre-chien-strasbourg", "/maitre-chien-le-mans", "/maitre-chien-bordeaux"]
+    }
+  ]
+}

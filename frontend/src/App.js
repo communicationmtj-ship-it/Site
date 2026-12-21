@@ -54,6 +54,8 @@ const GrenoblePage = lazy(() => import("./pages/seo/GrenoblePage"));
 const AnnecyPage = lazy(() => import("./pages/seo/AnnecyPage"));
 // Pages locales des secteurs Monaco, Cannes et Saint-Tropez (lot 1 du référencement, 21/12/2026).
 const SecteurLocalPage = lazy(() => import("./pages/seo/SecteurLocalPage"));
+// Pages « maître-chien » : nationale, par type de mission et par ville (lot 2 du référencement, 21/12/2026).
+const MaitreChienPage = lazy(() => import("./pages/seo/MaitreChienPage"));
 
 const homeSchema = [
   {
@@ -269,6 +271,59 @@ export function AppContenu() {
           <Route path="/securite-privee-golfe-de-saint-tropez-arriere-pays" element={<SecteurLocalPage slug="/securite-privee-golfe-de-saint-tropez-arriere-pays" />} />
           <Route path="/securite-privee-frejus-saint-raphael" element={<SecteurLocalPage slug="/securite-privee-frejus-saint-raphael" />} />
           <Route path="/securite-privee-var" element={<SecteurLocalPage slug="/securite-privee-var" />} />
+          <Route path="/maitre-chien-france" element={<MaitreChienPage slug="/maitre-chien-france" />} />
+          <Route path="/maitre-chien-chantier" element={<MaitreChienPage slug="/maitre-chien-chantier" />} />
+          <Route path="/maitre-chien-evenementiel" element={<MaitreChienPage slug="/maitre-chien-evenementiel" />} />
+          <Route path="/maitre-chien-site-industriel" element={<MaitreChienPage slug="/maitre-chien-site-industriel" />} />
+          <Route path="/maitre-chien-entrepot-logistique" element={<MaitreChienPage slug="/maitre-chien-entrepot-logistique" />} />
+          <Route path="/maitre-chien-villa-residence" element={<MaitreChienPage slug="/maitre-chien-villa-residence" />} />
+          <Route path="/maitre-chien-detection-explosifs" element={<MaitreChienPage slug="/maitre-chien-detection-explosifs" />} />
+          <Route path="/maitre-chien-toulon" element={<MaitreChienPage slug="/maitre-chien-toulon" />} />
+          <Route path="/maitre-chien-hyeres" element={<MaitreChienPage slug="/maitre-chien-hyeres" />} />
+          <Route path="/maitre-chien-la-seyne-sur-mer" element={<MaitreChienPage slug="/maitre-chien-la-seyne-sur-mer" />} />
+          <Route path="/maitre-chien-draguignan" element={<MaitreChienPage slug="/maitre-chien-draguignan" />} />
+          <Route path="/maitre-chien-brignoles" element={<MaitreChienPage slug="/maitre-chien-brignoles" />} />
+          <Route path="/maitre-chien-marseille" element={<MaitreChienPage slug="/maitre-chien-marseille" />} />
+          <Route path="/maitre-chien-aix-en-provence" element={<MaitreChienPage slug="/maitre-chien-aix-en-provence" />} />
+          <Route path="/maitre-chien-martigues-fos" element={<MaitreChienPage slug="/maitre-chien-martigues-fos" />} />
+          <Route path="/maitre-chien-avignon" element={<MaitreChienPage slug="/maitre-chien-avignon" />} />
+          <Route path="/maitre-chien-nimes" element={<MaitreChienPage slug="/maitre-chien-nimes" />} />
+          <Route path="/maitre-chien-montpellier" element={<MaitreChienPage slug="/maitre-chien-montpellier" />} />
+          <Route path="/maitre-chien-beziers" element={<MaitreChienPage slug="/maitre-chien-beziers" />} />
+          <Route path="/maitre-chien-perpignan" element={<MaitreChienPage slug="/maitre-chien-perpignan" />} />
+          <Route path="/maitre-chien-narbonne" element={<MaitreChienPage slug="/maitre-chien-narbonne" />} />
+          <Route path="/maitre-chien-toulouse" element={<MaitreChienPage slug="/maitre-chien-toulouse" />} />
+          <Route path="/maitre-chien-lyon" element={<MaitreChienPage slug="/maitre-chien-lyon" />} />
+          <Route path="/maitre-chien-grenoble" element={<MaitreChienPage slug="/maitre-chien-grenoble" />} />
+          <Route path="/maitre-chien-annecy" element={<MaitreChienPage slug="/maitre-chien-annecy" />} />
+          <Route path="/maitre-chien-chambery" element={<MaitreChienPage slug="/maitre-chien-chambery" />} />
+          <Route path="/maitre-chien-saint-etienne" element={<MaitreChienPage slug="/maitre-chien-saint-etienne" />} />
+          <Route path="/maitre-chien-valence" element={<MaitreChienPage slug="/maitre-chien-valence" />} />
+          <Route path="/maitre-chien-clermont-ferrand" element={<MaitreChienPage slug="/maitre-chien-clermont-ferrand" />} />
+          <Route path="/maitre-chien-orleans" element={<MaitreChienPage slug="/maitre-chien-orleans" />} />
+          <Route path="/maitre-chien-tours" element={<MaitreChienPage slug="/maitre-chien-tours" />} />
+          <Route path="/maitre-chien-limoges" element={<MaitreChienPage slug="/maitre-chien-limoges" />} />
+          <Route path="/maitre-chien-bordeaux" element={<MaitreChienPage slug="/maitre-chien-bordeaux" />} />
+          <Route path="/maitre-chien-bayonne-biarritz" element={<MaitreChienPage slug="/maitre-chien-bayonne-biarritz" />} />
+          <Route path="/maitre-chien-pau" element={<MaitreChienPage slug="/maitre-chien-pau" />} />
+          <Route path="/maitre-chien-la-rochelle" element={<MaitreChienPage slug="/maitre-chien-la-rochelle" />} />
+          <Route path="/maitre-chien-poitiers" element={<MaitreChienPage slug="/maitre-chien-poitiers" />} />
+          <Route path="/maitre-chien-nantes" element={<MaitreChienPage slug="/maitre-chien-nantes" />} />
+          <Route path="/maitre-chien-angers" element={<MaitreChienPage slug="/maitre-chien-angers" />} />
+          <Route path="/maitre-chien-rennes" element={<MaitreChienPage slug="/maitre-chien-rennes" />} />
+          <Route path="/maitre-chien-brest" element={<MaitreChienPage slug="/maitre-chien-brest" />} />
+          <Route path="/maitre-chien-le-mans" element={<MaitreChienPage slug="/maitre-chien-le-mans" />} />
+          <Route path="/maitre-chien-strasbourg" element={<MaitreChienPage slug="/maitre-chien-strasbourg" />} />
+          <Route path="/maitre-chien-metz" element={<MaitreChienPage slug="/maitre-chien-metz" />} />
+          <Route path="/maitre-chien-nancy" element={<MaitreChienPage slug="/maitre-chien-nancy" />} />
+          <Route path="/maitre-chien-mulhouse" element={<MaitreChienPage slug="/maitre-chien-mulhouse" />} />
+          <Route path="/maitre-chien-reims" element={<MaitreChienPage slug="/maitre-chien-reims" />} />
+          <Route path="/maitre-chien-dijon" element={<MaitreChienPage slug="/maitre-chien-dijon" />} />
+          <Route path="/maitre-chien-besancon" element={<MaitreChienPage slug="/maitre-chien-besancon" />} />
+          <Route path="/maitre-chien-paris" element={<MaitreChienPage slug="/maitre-chien-paris" />} />
+          <Route path="/maitre-chien-lille" element={<MaitreChienPage slug="/maitre-chien-lille" />} />
+          <Route path="/maitre-chien-rouen" element={<MaitreChienPage slug="/maitre-chien-rouen" />} />
+          <Route path="/maitre-chien-le-havre" element={<MaitreChienPage slug="/maitre-chien-le-havre" />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
         </Suspense>

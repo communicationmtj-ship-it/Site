@@ -851,6 +851,13 @@ def test_chaque_page_publique_a_son_seohead_et_sa_propre_adresse():
             donnees = "".join(_lire(p) for p in sorted((SRC / "data" / "secteurs").glob("secteur-*.json")))
             assert f'"slug": "{chemin}"' in donnees, chemin
             continue
+        # 21/12/2026 (référencement, lot 2) : de même pour les pages « maître-chien » (nationale, missions, villes).
+        maitre_chien = re.search(r'<Route path="%s" element=\{<MaitreChienPage slug="%s" />\} />'
+                                 % (re.escape(chemin), re.escape(chemin)), app)
+        if maitre_chien:
+            donnees = "".join(_lire(p) for p in sorted((SRC / "data" / "maitre-chien").glob("*.json")))
+            assert f'"slug": "{chemin}"' in donnees, chemin
+            continue
         m = re.search(r'<Route path="%s" element=\{<(\w+) />\} />' % re.escape(chemin), app)
         assert m, chemin
         nom = m.group(1)

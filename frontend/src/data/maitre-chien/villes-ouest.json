@@ -1,0 +1,785 @@
+{
+  "pages": [
+    {
+      "slug": "/maitre-chien-bordeaux",
+      "role": "ville",
+      "region": "ouest",
+      "nom": "Bordeaux",
+      "dans": "à Bordeaux",
+      "fil": "Maître-chien à Bordeaux",
+      "departement": "Gironde",
+      "code": "33",
+      "zone": [
+        "Bordeaux",
+        "Mérignac",
+        "Bassens",
+        "Saint-Émilion"
+      ],
+      "titre": "Maître-chien à Bordeaux (33) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Bordeaux : châteaux et chais du vignoble, port et rive droite, aéronautique de Mérignac, chantiers d'Euratlantique.",
+      "h1": "Maître-chien à Bordeaux et dans le vignoble bordelais",
+      "intro": [
+        "Bordeaux, c'est la Garonne, son port de la Lune et ses quais, mais aussi l'un des vignobles les plus célèbres du monde, avec ses châteaux et ses chais du Médoc à Saint-Émilion. L'agglomération vit également de l'aéronautique autour de Mérignac, d'installations portuaires et industrielles en aval sur la rive droite, et de grands chantiers comme Euratlantique.",
+        "Bordeaux marque l'extrémité ouest de notre secteur : MTJ Sécurité Privée y intervient avec ses maîtres-chiens pour les propriétés viticoles comme pour les sites d'activité."
+      ],
+      "sites": {
+        "h2": "Les sites bordelais que protège le maître-chien",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Châteaux et chais du vignoble",
+            "texte": "Stocks de grands vins, matériel de vinification, propriétés isolées dans les vignes : rondes de nuit autour des chais, surtout autour des vendanges et des primeurs."
+          },
+          {
+            "h3": "Port, rive droite et zones industrielles",
+            "texte": "Hangars, silos, dépôts et parkings en aval de la ville : rondes cynophiles le long des clôtures et des quais."
+          },
+          {
+            "h3": "Chantiers et sites de l'aéronautique",
+            "texte": "Chantiers d'Euratlantique, sous-traitants de Mérignac : garde des engins et des stocks la nuit, selon les règles d'accès des sites."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Bordeaux",
+        "texte": "Par exemple :",
+        "liste": [
+          "Surveillance d'un château pendant les vendanges",
+          "Rondes de nuit autour d'un dépôt de la rive droite",
+          "Garde d'un chantier de bureaux près de la gare",
+          "Contrôle des abords d'un salon au parc des expositions"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller un chai rempli de grands vins ?",
+          "r": "Oui : rondes de nuit autour du chai et des accès, et contrôle des fermetures à chaque passage, selon les consignes du château."
+        },
+        {
+          "q": "Bordeaux fait-il partie de votre secteur ?",
+          "r": "Oui : notre secteur va de Bordeaux à Nice jusqu'à Annecy."
+        }
+      ],
+      "conclusion": "Château, dépôt ou chantier en Gironde : demandez votre devis gratuit pour un maître-chien à Bordeaux.",
+      "existantes": [
+        {
+          "href": "/securite-privee-bordeaux",
+          "label": "Sécurité privée à Bordeaux"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-la-rochelle",
+        "/maitre-chien-bayonne-biarritz",
+        "/maitre-chien-toulouse",
+        "/maitre-chien-pau"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-villa-residence",
+        "/maitre-chien-site-industriel",
+        "/maitre-chien-chantier"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-bayonne-biarritz",
+      "role": "ville",
+      "region": "ouest",
+      "nom": "Bayonne et Biarritz",
+      "dans": "à Bayonne et à Biarritz",
+      "fil": "Maître-chien à Bayonne et Biarritz",
+      "departement": "Pyrénées-Atlantiques",
+      "code": "64",
+      "zone": [
+        "Bayonne",
+        "Biarritz",
+        "Anglet",
+        "Saint-Jean-de-Luz"
+      ],
+      "titre": "Maître-chien à Bayonne et Biarritz (64) | MTJ Sécurité Privée",
+      "description": "Maître-chien au Pays basque : villas de Biarritz et de la côte, port de Bayonne, fêtes d'été, zones d'activités. Rondes cynophiles de nuit.",
+      "h1": "Maître-chien à Bayonne, Biarritz et sur la côte basque",
+      "intro": [
+        "Sur la côte basque, Bayonne, Anglet et Biarritz forment une seule agglomération. Bayonne a son port sur l'Adour et ses grandes fêtes d'été ; Biarritz et la côte jusqu'à Saint-Jean-de-Luz alignent villas, hôtels et résidences secondaires ; à l'intérieur, les zones d'activités suivent l'autoroute vers l'Espagne.",
+        "Propriétés de prestige, port et grands rassemblements : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Ce que protège un maître-chien sur la côte basque",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Villas et résidences du littoral",
+            "texte": "Maisons basques et villas fermées hors saison, grands jardins face à l'océan : rondes de nuit discrètes autour des propriétés."
+          },
+          {
+            "h3": "Port de l'Adour et zones d'activités",
+            "texte": "Hangars, aires de stockage, transporteurs : rondes autour des quais, des remorques et des clôtures."
+          },
+          {
+            "h3": "Fêtes et événements d'été",
+            "texte": "Abords, parkings et zones techniques lors des fêtes, des compétitions de surf et des concerts."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types au Pays basque",
+        "texte": "Par exemple :",
+        "liste": [
+          "Surveillance d'une villa de Biarritz pendant l'hiver",
+          "Contrôle des zones techniques pendant les fêtes de Bayonne",
+          "Rondes de nuit autour d'un entrepôt de la zone portuaire",
+          "Garde d'un chantier de rénovation sur la côte"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller une villa tout l'hiver ?",
+          "r": "Oui : rondes de nuit régulières autour de la maison et des accès, de la fermeture jusqu'au retour des propriétaires."
+        },
+        {
+          "q": "Intervenez-vous jusqu'à Saint-Jean-de-Luz ?",
+          "r": "Oui, sur toute la côte basque et dans l'arrière-pays, en grand déplacement depuis Toulon."
+        }
+      ],
+      "conclusion": "Villa, port ou événement sur la côte basque : demandez votre devis gratuit pour un maître-chien.",
+      "existantes": [
+        {
+          "href": "/securite-privee-bordeaux",
+          "label": "Sécurité privée à Bordeaux"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-pau",
+        "/maitre-chien-bordeaux",
+        "/maitre-chien-toulouse"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-villa-residence",
+        "/maitre-chien-evenementiel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-pau",
+      "role": "ville",
+      "region": "ouest",
+      "nom": "Pau",
+      "dans": "à Pau",
+      "fil": "Maître-chien à Pau",
+      "departement": "Pyrénées-Atlantiques",
+      "code": "64",
+      "zone": [
+        "Pau",
+        "Lescar",
+        "Lons",
+        "Lacq"
+      ],
+      "titre": "Maître-chien à Pau (64) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Pau et en Béarn : bassin industriel de Lacq, technopôle, Grand Prix automobile, stations des Pyrénées. Devis gratuit.",
+      "h1": "Maître-chien à Pau et dans le Béarn",
+      "intro": [
+        "Face aux Pyrénées, Pau est la ville du Béarn. À quelques kilomètres, le bassin de Lacq rassemble une industrie chimique et énergétique née du gaz. La ville accueille aussi un Grand Prix automobile sur un circuit tracé dans ses rues, et les stations de ski des vallées béarnaises sont toutes proches.",
+        "Sites industriels étendus, circuit urbain à garder, propriétés de montagne : le maître-chien intervient ici en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Les sites béarnais que protège le maître-chien",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Abords du bassin industriel de Lacq",
+            "texte": "Parkings, dépôts, bâtiments annexes et aires de stockage, en dehors des zones classées : rondes cynophiles le long des clôtures."
+          },
+          {
+            "h3": "Circuit urbain et grands événements",
+            "texte": "Tribunes, stands, matériel et parkings du Grand Prix et des événements de la ville : garde de nuit du montage au démontage."
+          },
+          {
+            "h3": "Vallées et stations des Pyrénées",
+            "texte": "Résidences de station, chalets et chantiers d'été : rondes de nuit pendant les fermetures."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Pau",
+        "texte": "Par exemple :",
+        "liste": [
+          "Garde de nuit du matériel d'un circuit urbain",
+          "Rondes autour d'un dépôt du bassin de Lacq",
+          "Surveillance d'une résidence de station pendant l'intersaison",
+          "Protection d'un chantier dans l'agglomération paloise"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous garder le matériel d'un événement automobile ?",
+          "r": "Oui : rondes de nuit autour des stands, des tribunes et du matériel, du montage au démontage, en lien avec l'organisation."
+        },
+        {
+          "q": "Intervenez-vous dans les vallées pyrénéennes ?",
+          "r": "Oui, en grand déplacement, de Pau aux stations des vallées d'Aspe et d'Ossau."
+        }
+      ],
+      "conclusion": "Site industriel, événement ou résidence de montagne en Béarn : demandez votre devis gratuit pour un maître-chien à Pau.",
+      "existantes": [
+        {
+          "href": "/securite-privee-toulouse",
+          "label": "Sécurité privée à Toulouse"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-bayonne-biarritz",
+        "/maitre-chien-toulouse",
+        "/maitre-chien-bordeaux"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-site-industriel",
+        "/maitre-chien-evenementiel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-la-rochelle",
+      "role": "ville",
+      "region": "ouest",
+      "nom": "La Rochelle",
+      "dans": "à La Rochelle",
+      "fil": "Maître-chien à La Rochelle",
+      "departement": "Charente-Maritime",
+      "code": "17",
+      "zone": [
+        "La Rochelle",
+        "Aytré",
+        "Lagord",
+        "Île de Ré"
+      ],
+      "titre": "Maître-chien à La Rochelle (17) | MTJ Sécurité Privée",
+      "description": "Maître-chien à La Rochelle : port de commerce de La Pallice, port de plaisance, villas de l'île de Ré, festivals et salon nautique.",
+      "h1": "Maître-chien à La Rochelle et sur l'île de Ré",
+      "intro": [
+        "La Rochelle vit tournée vers l'océan : port de commerce de La Pallice, port de pêche, et l'un des grands ports de plaisance de l'Atlantique aux Minimes. L'été, ses festivals de musique et son salon nautique attirent une foule considérable, et l'île de Ré voisine compte de nombreuses résidences secondaires.",
+        "Quais, bateaux, villas fermées l'hiver : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Les sites rochelais que protège le maître-chien",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Ports de commerce, de pêche et de plaisance",
+            "texte": "Hangars, terre-pleins, bateaux au sec et aires de stockage : rondes de nuit autour des quais et des chantiers navals."
+          },
+          {
+            "h3": "Villas de l'île de Ré",
+            "texte": "Maisons fermées une grande partie de l'année, jardins clos, accès multiples : rondes discrètes la nuit."
+          },
+          {
+            "h3": "Festivals et salon nautique",
+            "texte": "Scènes, bateaux exposés, matériel et parkings : garde de nuit du montage au démontage."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à La Rochelle",
+        "texte": "Par exemple :",
+        "liste": [
+          "Garde de nuit des bateaux exposés pendant un salon nautique",
+          "Surveillance d'une villa de l'île de Ré hors saison",
+          "Rondes autour d'un hangar du port de commerce",
+          "Contrôle des zones techniques d'un festival d'été"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller des bateaux sur un terre-plein ?",
+          "r": "Oui : rondes autour des bateaux au sec, des hangars et du matériel, selon les règles d'accès du port."
+        },
+        {
+          "q": "Intervenez-vous sur l'île de Ré ?",
+          "r": "Oui, sur l'île comme dans toute l'agglomération rochelaise, en grand déplacement depuis Toulon."
+        }
+      ],
+      "conclusion": "Port, villa ou festival en Charente-Maritime : demandez votre devis gratuit pour un maître-chien à La Rochelle.",
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-poitiers",
+        "/maitre-chien-nantes",
+        "/maitre-chien-bordeaux"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-evenementiel",
+        "/maitre-chien-villa-residence"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-poitiers",
+      "role": "ville",
+      "region": "ouest",
+      "nom": "Poitiers",
+      "dans": "à Poitiers",
+      "fil": "Maître-chien à Poitiers",
+      "departement": "Vienne",
+      "code": "86",
+      "zone": [
+        "Poitiers",
+        "Chasseneuil-du-Poitou",
+        "Jaunay-Marigny",
+        "Châtellerault"
+      ],
+      "titre": "Maître-chien à Poitiers (86) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Poitiers : technopôle et parc de loisirs du Futuroscope, plateformes de l'autoroute, campus et chantiers. Devis gratuit.",
+      "h1": "Maître-chien à Poitiers et dans la Vienne",
+      "intro": [
+        "Ville universitaire et administrative, Poitiers est connue pour le Futuroscope et son technopôle, au nord de la ville, où parc de loisirs, entreprises et établissements d'enseignement se côtoient. L'autoroute qui file vers Paris et Bordeaux a attiré entrepôts et transporteurs jusqu'à Châtellerault.",
+        "Parcs étendus, bâtiments vides la nuit et plateformes logistiques : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Ce que protège un maître-chien autour de Poitiers",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Technopôle et parcs de loisirs",
+            "texte": "Bâtiments d'entreprises, attractions, parkings et ateliers techniques : rondes de nuit pendant les fermetures."
+          },
+          {
+            "h3": "Plateformes de l'axe autoroutier",
+            "texte": "Entrepôts et transporteurs entre Poitiers et Châtellerault : contrôle des quais, des remorques et des clôtures."
+          },
+          {
+            "h3": "Campus et chantiers",
+            "texte": "Bâtiments universitaires en travaux, chantiers de logements : garde des engins et des matériaux la nuit et le week-end."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Poitiers",
+        "texte": "Par exemple :",
+        "liste": [
+          "Rondes de nuit sur un parc de loisirs fermé pour l'hiver",
+          "Surveillance d'un entrepôt au bord de l'autoroute",
+          "Garde d'un chantier de bâtiment universitaire pendant les vacances",
+          "Contrôle des abords d'un festival dans la Vienne"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller un site touristique fermé hors saison ?",
+          "r": "Oui : rondes cynophiles de nuit autour des bâtiments, des attractions et des ateliers, à la fréquence convenue avec vous."
+        },
+        {
+          "q": "Intervenez-vous à Châtellerault ?",
+          "r": "Oui, dans toute la Vienne, en grand déplacement depuis Toulon."
+        }
+      ],
+      "conclusion": "Parc de loisirs, entrepôt ou chantier dans la Vienne : demandez votre devis gratuit pour un maître-chien à Poitiers.",
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-la-rochelle",
+        "/maitre-chien-tours",
+        "/maitre-chien-limoges"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-entrepot-logistique",
+        "/maitre-chien-chantier"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-nantes",
+      "role": "ville",
+      "region": "ouest",
+      "nom": "Nantes",
+      "dans": "à Nantes",
+      "fil": "Maître-chien à Nantes",
+      "departement": "Loire-Atlantique",
+      "code": "44",
+      "zone": [
+        "Nantes",
+        "Saint-Herblain",
+        "Rezé",
+        "Saint-Nazaire"
+      ],
+      "titre": "Maître-chien à Nantes (44) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Nantes : estuaire de la Loire, chantiers navals de Saint-Nazaire, marché de gros, parcs d'activités, grands événements.",
+      "h1": "Maître-chien à Nantes et dans l'estuaire de la Loire",
+      "intro": [
+        "Nantes s'étend le long de la Loire jusqu'à l'estuaire, où Saint-Nazaire et ses chantiers navals, Donges et Montoir rassemblent port, industrie et énergie. Dans l'agglomération, le marché de gros, l'aéroport et de nombreux parcs d'activités ; et toute l'année, des événements culturels et sportifs qui attirent la foule.",
+        "Sites industriels, plateformes et grands événements : le maître-chien y intervient en grand déplacement depuis Toulon, comme dans le reste de l'Ouest."
+      ],
+      "sites": {
+        "h2": "Les sites nantais que protège le maître-chien",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Estuaire, port et chantiers navals",
+            "texte": "Hangars, aires de stockage, bases vie des sous-traitants, en dehors des zones classées : rondes cynophiles le long des clôtures."
+          },
+          {
+            "h3": "Marché de gros et plateformes",
+            "texte": "Entrepôts frigorifiques, quais et cours camions : rondes de nuit autour des quais et des remorques."
+          },
+          {
+            "h3": "Salles, stade et événements",
+            "texte": "Montage, démontage et abords des concerts, salons et matchs : garde du matériel et contrôle des zones techniques."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Nantes",
+        "texte": "Par exemple :",
+        "liste": [
+          "Garde des bases vie pendant un grand chantier naval",
+          "Rondes de nuit sur une plateforme frigorifique de l'agglomération",
+          "Surveillance du matériel d'un festival",
+          "Protection d'un chantier de logements le week-end"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Intervenez-vous jusqu'à Saint-Nazaire ?",
+          "r": "Oui, dans toute la Loire-Atlantique, de Nantes à l'estuaire, en grand déplacement depuis Toulon."
+        },
+        {
+          "q": "Pouvez-vous surveiller les bases vie d'un grand chantier ?",
+          "r": "Oui : rondes de nuit autour des bungalows, des conteneurs à outils et des parkings des entreprises intervenantes."
+        }
+      ],
+      "conclusion": "Chantier naval, plateforme ou événement en Loire-Atlantique : demandez votre devis gratuit pour un maître-chien à Nantes.",
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-angers",
+        "/maitre-chien-rennes",
+        "/maitre-chien-la-rochelle"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-chantier",
+        "/maitre-chien-site-industriel",
+        "/maitre-chien-evenementiel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-angers",
+      "role": "ville",
+      "region": "ouest",
+      "nom": "Angers",
+      "dans": "à Angers",
+      "fil": "Maître-chien à Angers",
+      "departement": "Maine-et-Loire",
+      "code": "49",
+      "zone": [
+        "Angers",
+        "Avrillé",
+        "Beaucouzé",
+        "Saumur"
+      ],
+      "titre": "Maître-chien à Angers (49) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Angers : pépinières et filière du végétal, parcs d'activités, domaines viticoles du Saumurois, parc des expositions.",
+      "h1": "Maître-chien à Angers et en Anjou",
+      "intro": [
+        "Angers est la capitale du végétal : pépinières, horticulteurs, semenciers et centres de recherche s'étendent autour de la ville. L'Anjou est aussi une terre de vignes et de châteaux jusqu'à Saumur, et l'agglomération accueille parcs d'activités, entrepôts et un parc des expositions.",
+        "Serres et parcelles étendues, domaines, entrepôts : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Ce que protège un maître-chien en Anjou",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Pépinières et exploitations horticoles",
+            "texte": "Serres, plants de valeur, matériel et carburant : rondes de nuit sur des exploitations étendues et peu éclairées."
+          },
+          {
+            "h3": "Domaines viticoles du Saumurois",
+            "texte": "Caves en tuffeau, chais et stocks de bouteilles : rondes autour des domaines et des entrées de caves."
+          },
+          {
+            "h3": "Parcs d'activités et salons",
+            "texte": "Entrepôts, ateliers, montage des salons au parc des expositions : contrôle des quais et garde du matériel."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types en Anjou",
+        "texte": "Par exemple :",
+        "liste": [
+          "Rondes de nuit dans une pépinière",
+          "Surveillance d'une cave du Saumurois",
+          "Garde du matériel pendant le montage d'un salon",
+          "Protection d'un entrepôt pendant les congés"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller une pépinière étendue ?",
+          "r": "Oui : la ronde cynophile couvre les grandes parcelles et les serres, là où un agent seul ne peut pas tout voir."
+        },
+        {
+          "q": "Intervenez-vous jusqu'à Saumur ?",
+          "r": "Oui, dans tout le Maine-et-Loire, en grand déplacement depuis Toulon."
+        },
+        {
+          "q": "Pouvez-vous protéger le matériel d'un salon au parc des expositions ?",
+          "r": "Oui : rondes de nuit entre les stands et autour des zones de livraison, du premier jour de montage jusqu'au départ des exposants."
+        }
+      ],
+      "conclusion": "Pépinière, domaine ou entrepôt en Anjou : demandez votre devis gratuit pour un maître-chien à Angers.",
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-nantes",
+        "/maitre-chien-le-mans",
+        "/maitre-chien-tours"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-villa-residence",
+        "/maitre-chien-entrepot-logistique"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-rennes",
+      "role": "ville",
+      "region": "ouest",
+      "nom": "Rennes",
+      "dans": "à Rennes",
+      "fil": "Maître-chien à Rennes",
+      "departement": "Ille-et-Vilaine",
+      "code": "35",
+      "zone": [
+        "Rennes",
+        "Cesson-Sévigné",
+        "Saint-Jacques-de-la-Lande",
+        "Chartres-de-Bretagne"
+      ],
+      "titre": "Maître-chien à Rennes (35) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Rennes : technopôle, industrie automobile et agroalimentaire, plateformes de la rocade, festivals et stade. Devis gratuit.",
+      "h1": "Maître-chien à Rennes et en Ille-et-Vilaine",
+      "intro": [
+        "Capitale de la Bretagne, Rennes rassemble un grand technopôle tourné vers le numérique, une industrie automobile au sud de la ville et une industrie agroalimentaire très présente dans tout le département. Ses festivals de musique, son stade et ses salons attirent aussi un large public.",
+        "Usines, plateformes et événements : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Les sites rennais que protège le maître-chien",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Industrie automobile et agroalimentaire",
+            "texte": "Parkings de véhicules neufs, stocks, quais d'expédition : rondes cynophiles hors des heures de production, selon les règles du site."
+          },
+          {
+            "h3": "Technopôle et parcs tertiaires",
+            "texte": "Bâtiments de bureaux, salles informatiques, parkings : rondes de nuit autour des bâtiments."
+          },
+          {
+            "h3": "Festivals, stade et salons",
+            "texte": "Montage, démontage et abords des événements : garde du matériel et contrôle des zones techniques."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Rennes",
+        "texte": "Par exemple :",
+        "liste": [
+          "Surveillance d'un parc de véhicules neufs la nuit",
+          "Rondes autour d'une usine agroalimentaire pendant un arrêt",
+          "Garde du matériel d'un festival d'hiver",
+          "Protection d'un chantier tertiaire le week-end"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous surveiller un parc de véhicules ?",
+          "r": "Oui : rondes de nuit entre les rangées de véhicules et le long des clôtures, où le chien repère une présence cachée."
+        },
+        {
+          "q": "Intervenez-vous dans toute la Bretagne ?",
+          "r": "Oui, de Rennes à Brest, en grand déplacement depuis Toulon."
+        },
+        {
+          "q": "Le maître-chien peut-il travailler pendant un festival d'hiver ?",
+          "r": "Oui : froid, pluie et nuits longues n'empêchent pas les rondes ; le binôme garde le matériel et les abords jusqu'au départ des derniers camions."
+        }
+      ],
+      "conclusion": "Usine, parc tertiaire ou festival en Ille-et-Vilaine : demandez votre devis gratuit pour un maître-chien à Rennes.",
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-nantes",
+        "/maitre-chien-brest",
+        "/maitre-chien-le-mans"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-site-industriel",
+        "/maitre-chien-evenementiel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-brest",
+      "role": "ville",
+      "region": "ouest",
+      "nom": "Brest",
+      "dans": "à Brest",
+      "fil": "Maître-chien à Brest",
+      "departement": "Finistère",
+      "code": "29",
+      "zone": [
+        "Brest",
+        "Guipavas",
+        "Le Relecq-Kerhuon",
+        "Landerneau"
+      ],
+      "titre": "Maître-chien à Brest (29) | MTJ Sécurité Privée",
+      "description": "Maître-chien à Brest : port de commerce et réparation navale, technopôle, fêtes maritimes, exploitations du Finistère. Rondes cynophiles.",
+      "h1": "Maître-chien à Brest et dans le Finistère",
+      "intro": [
+        "Tout au bout de la Bretagne, Brest vit de la mer : port de commerce, réparation navale, recherche océanographique et grands rassemblements de vieux gréements lors de ses fêtes maritimes. Autour, le Finistère est une terre d'élevage, d'agroalimentaire et de côtes découpées où les résidences secondaires sont nombreuses.",
+        "Quais, hangars, exploitations et villas isolées : le maître-chien y intervient en grand déplacement depuis Toulon."
+      ],
+      "sites": {
+        "h2": "Ce que protège un maître-chien autour de Brest",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Port de commerce et réparation navale",
+            "texte": "Hangars, formes de radoub, stocks de pièces, en dehors des emprises militaires : rondes de nuit le long des quais et des clôtures."
+          },
+          {
+            "h3": "Fêtes maritimes et événements",
+            "texte": "Bateaux à quai, scènes, matériel et parkings : garde de nuit pendant toute la durée des fêtes."
+          },
+          {
+            "h3": "Exploitations et maisons de la côte",
+            "texte": "Bâtiments agricoles, usines agroalimentaires, résidences secondaires fermées l'hiver : rondes sur des sites isolés."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types à Brest",
+        "texte": "Par exemple :",
+        "liste": [
+          "Garde de nuit des bateaux et du matériel pendant des fêtes maritimes",
+          "Rondes autour d'un hangar du port de commerce",
+          "Surveillance d'une usine agroalimentaire pendant un arrêt",
+          "Protection d'une maison de la côte hors saison"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Pouvez-vous sécuriser des fêtes maritimes ?",
+          "r": "Oui : rondes de nuit sur les quais, autour des bateaux et du matériel, en lien avec les autres agents du dispositif."
+        },
+        {
+          "q": "Intervenez-vous dans tout le Finistère ?",
+          "r": "Oui, de Brest aux côtes du Léon et de la Cornouaille, en grand déplacement depuis Toulon."
+        }
+      ],
+      "conclusion": "Port, événement ou site isolé dans le Finistère : demandez votre devis gratuit pour un maître-chien à Brest.",
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-rennes",
+        "/maitre-chien-nantes"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-evenementiel",
+        "/maitre-chien-site-industriel"
+      ]
+    },
+    {
+      "slug": "/maitre-chien-le-mans",
+      "role": "ville",
+      "region": "ouest",
+      "nom": "Le Mans",
+      "dans": "au Mans",
+      "fil": "Maître-chien au Mans",
+      "departement": "Sarthe",
+      "code": "72",
+      "zone": [
+        "Le Mans",
+        "Allonnes",
+        "Arnage",
+        "Sablé-sur-Sarthe"
+      ],
+      "titre": "Maître-chien au Mans (72) | MTJ Sécurité Privée",
+      "description": "Maître-chien au Mans : circuit et grands événements automobiles, plateformes logistiques, industrie et agroalimentaire de la Sarthe.",
+      "h1": "Maître-chien au Mans, ville du circuit",
+      "intro": [
+        "Le Mans est connu dans le monde entier pour son circuit et sa course d'endurance, qui attirent chaque année une foule immense, des campings entiers et des tonnes de matériel. Le reste de l'année, la ville vit de l'industrie, de l'assurance, de l'agroalimentaire et de plateformes logistiques bien placées entre Paris et l'Ouest.",
+        "Références : Grand Prix de Monaco, gala de l'amfAR pendant le Festival de Cannes, 24 Heures du Mans."
+      ],
+      "sites": {
+        "h2": "Les sites manceaux que protège le maître-chien",
+        "intro": "Trois familles :",
+        "items": [
+          {
+            "h3": "Circuit, paddocks et campings",
+            "texte": "Stands, matériel des équipes, tribunes, parkings et campings des spectateurs : garde de nuit avant, pendant et après les courses."
+          },
+          {
+            "h3": "Plateformes et industrie",
+            "texte": "Entrepôts, quais et ateliers de l'agglomération : rondes cynophiles autour des bâtiments la nuit et le week-end."
+          },
+          {
+            "h3": "Sites agroalimentaires de la Sarthe",
+            "texte": "Usines, chambres froides et parkings poids lourds : rondes pendant les arrêts et les fermetures."
+          }
+        ]
+      },
+      "missions": {
+        "h2": "Missions types au Mans",
+        "texte": "Par exemple :",
+        "liste": [
+          "Garde de nuit du matériel d'une équipe pendant une course",
+          "Contrôle des abords d'un camping de spectateurs",
+          "Rondes autour d'une plateforme logistique de l'agglomération",
+          "Surveillance d'une usine agroalimentaire pendant un arrêt"
+        ]
+      },
+      "faq": [
+        {
+          "q": "Avez-vous déjà travaillé au Mans ?",
+          "r": "Oui : les 24 Heures du Mans sont l'une des références de MTJ Sécurité Privée, avec le Grand Prix de Monaco et le gala de l'amfAR pendant le Festival de Cannes."
+        },
+        {
+          "q": "Pouvez-vous garder le matériel d'une équipe pendant une course ?",
+          "r": "Oui : rondes de nuit autour des stands, des camions et du matériel, selon les consignes de l'équipe et de l'organisation."
+        }
+      ],
+      "conclusion": "Course, plateforme ou usine dans la Sarthe : demandez votre devis gratuit pour un maître-chien au Mans.",
+      "existantes": [
+        {
+          "href": "/securite-evenementielle",
+          "label": "Sécurité événementielle"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-angers",
+        "/maitre-chien-tours",
+        "/maitre-chien-orleans",
+        "/maitre-chien-rennes"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-evenementiel",
+        "/maitre-chien-entrepot-logistique"
+      ]
+    }
+  ]
+}

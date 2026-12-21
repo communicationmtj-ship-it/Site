@@ -8,6 +8,7 @@ import FloatingCTA from '../../components/FloatingCTA';
 import { safeJsonLd } from '../../utils/safeJsonLd';
 import { companyInfo, cnapsCompanies, postalAddressSchema } from '../../data/mock';
 import { ZONE_DESSERVIE } from '../../data/perimetre';
+import { liensMaitreChien } from './liensMaitreChien';
 
 const DEFAULT = '#AC8631';
 
@@ -30,6 +31,9 @@ const SeoPageLayout = ({ data }) => {
   const c = data.themeColor || DEFAULT;
   const societe = { ...SOCIETE_DEFAUT, ...(data.societe || {}) };
   const estSocieteDefaut = !data.societe;
+  // Pages associées propres à la page, puis liens vers les pages maître-chien (lot 2, 21/12/2026), sans doublon.
+  const liensAssocies = [...(data.relatedLinks || []), ...liensMaitreChien(data.slug)]
+    .filter((lien, i, tous) => tous.findIndex((l) => l.href === lien.href) === i);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -158,11 +162,11 @@ const SeoPageLayout = ({ data }) => {
           </div>
 
           {/* Internal Links */}
-          {data.relatedLinks && (
+          {liensAssocies.length > 0 && (
             <nav className="py-6" aria-label="Pages associées">
               <h2 className="text-lg font-bold text-white mb-4">Pages associées</h2>
               <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
-                {data.relatedLinks.map((link) => (
+                {liensAssocies.map((link) => (
                   <Link key={`rel-${link.href}`} to={link.href} className="bg-neutral-900 border p-4 transition-all group" style={{ borderColor: '#AC86311a' }}
                     onMouseEnter={(e) => { e.currentTarget.style.borderColor = '#AC863166'; }}
                     onMouseLeave={(e) => { e.currentTarget.style.borderColor = '#AC86311a'; }}

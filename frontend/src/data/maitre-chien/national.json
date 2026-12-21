@@ -1,0 +1,111 @@
+{
+  "pages": [
+    {
+      "slug": "/maitre-chien-france",
+      "role": "nationale",
+      "nom": "France",
+      "dans": "partout en France",
+      "fil": "Maître-chien en France",
+      "titre": "Maître-chien en France : sécurité cynophile | MTJ Sécurité Privée",
+      "description": "Maître-chien de sécurité partout en France : rondes cynophiles pour chantiers, sites industriels, entrepôts, événements et villas. Devis gratuit.",
+      "h1": "Maître-chien de sécurité partout en France",
+      "intro": [
+        "Un maître-chien de sécurité, c'est un agent cynophile et son chien qui travaillent en binôme. Ensemble, ils patrouillent, repèrent une présence cachée bien avant un agent seul et découragent l'intrus par leur simple passage. MTJ Sécurité Privée met ce binôme au service des entreprises, des collectivités, des organisateurs d'événements et des particuliers.",
+        "Notre siège est à Toulon. De là, nous intervenons de Bordeaux à Nice jusqu'à Annecy, et en grand déplacement dans toutes les autres régions, pour des missions ponctuelles ou récurrentes.",
+        "Références : Grand Prix de Monaco, gala de l'amfAR pendant le Festival de Cannes, 24 Heures du Mans."
+      ],
+      "parties": [
+        {
+          "h2": "Qu'est-ce qu'un maître-chien de sécurité ?",
+          "intro": "Le mot désigne un métier précis de la sécurité privée, qui n'a rien à voir avec le dressage de loisir ou la garde d'animaux.",
+          "items": [
+            {
+              "h3": "Un agent de sécurité à part entière",
+              "texte": "Le maître-chien a la même mission que tout agent de prévention et de sécurité : protéger un site, ses biens et les personnes qui s'y trouvent. Il travaille sous carte professionnelle, dans le cadre fixé par le Code de la sécurité intérieure."
+            },
+            {
+              "h3": "Un binôme qu'on ne sépare pas",
+              "texte": "Le chien n'est pas un outil que l'on prête d'un agent à l'autre : il travaille avec son maître, qui le connaît, le conduit et répond de lui. C'est ce binôme que vous accueillez sur votre site, nuit après nuit."
+            },
+            {
+              "h3": "Ce que le chien apporte",
+              "texte": "Son odorat et son ouïe repèrent une personne dissimulée dans un bâtiment, derrière une haie ou entre deux conteneurs. Sa présence seule décourage la plupart des tentatives, avant même qu'un intrus ne franchisse la clôture."
+            }
+          ]
+        },
+        {
+          "h2": "Quand faire appel à un maître-chien ?",
+          "intro": "Le binôme rend le plus de services là où un agent seul voit mal ou ne peut pas tout couvrir :",
+          "items": [
+            {
+              "h3": "Les grands sites et les sites isolés",
+              "texte": "Zones d'activités, plateformes logistiques, carrières, parcs solaires, domaines viticoles : la ronde cynophile couvre de grandes surfaces la nuit, jusque dans les recoins que l'éclairage n'atteint pas."
+            },
+            {
+              "h3": "Les chantiers",
+              "texte": "Engins, câbles, matériaux et outillage restent sur place après le départ des équipes : le maître-chien garde le chantier la nuit, le week-end et pendant les congés."
+            },
+            {
+              "h3": "Les événements",
+              "texte": "Concerts, festivals, salons, compétitions sportives : contrôle des abords, des parkings et des zones techniques, du montage au démontage."
+            },
+            {
+              "h3": "Les villas et les résidences",
+              "texte": "Propriétés fermées hors saison, résidences aux grands jardins, domaines isolés : rondes de nuit autour des murs, des dépendances et des accès."
+            }
+          ]
+        },
+        {
+          "h2": "Partout en France : comment nous intervenons",
+          "intro": "Une mission loin de Toulon se prépare comme une mission voisine :",
+          "items": [
+            {
+              "h3": "Dans notre secteur",
+              "texte": "De Bordeaux à Nice jusqu'à Annecy, nos maîtres-chiens interviennent régulièrement, sur les côtes comme dans l'arrière-pays."
+            },
+            {
+              "h3": "En grand déplacement",
+              "texte": "Ailleurs en France, le binôme part avec son chien et son équipement ; transport et hébergement sont organisés par nos soins, pour qu'il soit opérationnel dès son arrivée."
+            }
+          ]
+        },
+        {
+          "h2": "Comment se fixe le prix d'un maître-chien ?",
+          "intro": "Chaque devis est établi pour votre site. Voici ce qui le fait varier :",
+          "items": [
+            {
+              "h3": "Ce qui compte dans le devis",
+              "texte": "Le devis est gratuit et sans engagement ; il détaille ce qui est compris dans la prestation.",
+              "liste": [
+                "La durée de la mission, en nuits, en jours ou en semaines",
+                "Les horaires : nuit, week-end, jours fériés",
+                "La surface du site et la longueur de ses clôtures",
+                "Le nombre de binômes nécessaires",
+                "Le déplacement, quand la mission se déroule loin de Toulon"
+              ]
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Un maître-chien peut-il intervenir partout en France ?",
+          "r": "Oui. Depuis notre siège de Toulon, nous intervenons de Bordeaux à Nice jusqu'à Annecy, et en grand déplacement dans toutes les autres régions."
+        },
+        {
+          "q": "Quelle différence entre un maître-chien et un agent de sécurité ?",
+          "r": "Le maître-chien est un agent de sécurité qui travaille avec son chien. Le binôme détecte plus tôt et dissuade davantage, surtout la nuit et sur les grands espaces."
+        },
+        {
+          "q": "Le chien reste-t-il sous le contrôle de son maître ?",
+          "r": "Toujours. Le chien travaille avec son maître, qui le conduit et répond de lui à chaque instant de la mission."
+        },
+        {
+          "q": "Proposez-vous des maîtres-chiens pour la détection d'explosifs ?",
+          "r": "Oui : nos maîtres-chiens diplômés CYNODEX interviennent pour les levées de doute et pour l'inspection des lieux avant un événement."
+        }
+      ],
+      "conclusion": "Chantier, site industriel, entrepôt, événement ou villa : où que soit votre site en France, demandez votre devis gratuit à MTJ Sécurité Privée."
+    }
+  ]
+}
