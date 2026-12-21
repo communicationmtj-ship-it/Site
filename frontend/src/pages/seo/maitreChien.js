@@ -158,10 +158,26 @@ function liensAssocies(p) {
 }
 
 // Consigne de Théo (21/12/2026, relayée par le pilote) : chaque page de ville dit « MTJ intervient à … ».
+// Villes et communes tirées des sites du logiciel (ville et code postal seulement, jamais le client) : « dejaTravaille »
+// et « communes » dans les données ; une petite commune est rattachée à la page de la grande ville voisine.
+const aLaCommune = (c) => (c.startsWith('Le ') ? `au ${c.slice(3)}` : c.startsWith('Les ') ? `aux ${c.slice(4)}` : `à ${c}`);
+
+function listeCommunes(communes) {
+  const items = communes.map(aLaCommune);
+  return items.length > 1 ? `${items.slice(0, -1).join(', ')} et ${items[items.length - 1]}` : items[0];
+}
+
 function introduction(p) {
   const paragraphes = [...p.intro];
-  if (p.role === 'ville' && !paragraphes.some((x) => x.includes('MTJ Sécurité Privée intervient'))) {
-    paragraphes.push(`MTJ Sécurité Privée intervient ${p.dans}.`);
+  if (p.role === 'ville') {
+    const phrases = [];
+    if (!paragraphes.some((x) => x.includes('MTJ Sécurité Privée intervient'))) {
+      phrases.push(`MTJ Sécurité Privée intervient ${p.dans}${p.dejaTravaille ? ', où elle a déjà travaillé' : ''}.`);
+    }
+    if (p.communes && p.communes.length) {
+      phrases.push(`Aux alentours, MTJ Sécurité Privée a aussi déjà travaillé ${listeCommunes(p.communes)}.`);
+    }
+    if (phrases.length) paragraphes.push(phrases.join(' '));
   }
   return paragraphes.join('\n\n');
 }

@@ -1,8 +1,21 @@
 {
   "pages": [
     {
-      "slug": "/maitre-chien-lyon", "role": "ville", "region": "centre", "nom": "Lyon", "dans": "à Lyon", "fil": "Maître-chien à Lyon",
-      "departement": "Rhône", "code": "69", "zone": ["Lyon", "Villeurbanne", "Saint-Priest", "Vénissieux", "Saint-Fons"],
+      "slug": "/maitre-chien-lyon",
+      "role": "ville",
+      "region": "centre",
+      "nom": "Lyon",
+      "dans": "à Lyon",
+      "fil": "Maître-chien à Lyon",
+      "departement": "Rhône",
+      "code": "69",
+      "zone": [
+        "Lyon",
+        "Villeurbanne",
+        "Saint-Priest",
+        "Vénissieux",
+        "Saint-Fons"
+      ],
       "titre": "Maître-chien à Lyon (69) | MTJ Sécurité Privée",
       "description": "Maître-chien à Lyon : vallée de la chimie, port fluvial, plateformes logistiques de l'est lyonnais, chantiers et grands événements.",
       "h1": "Maître-chien à Lyon et dans la métropole lyonnaise",
@@ -14,28 +27,81 @@
         "h2": "Les sites lyonnais où le maître-chien fait la différence",
         "intro": "Trois ensembles :",
         "items": [
-          { "h3": "Plateformes logistiques de l'est lyonnais", "texte": "Entrepôts de grande surface, cours camions, remorques en attente : rondes cynophiles autour des quais et le long des clôtures." },
-          { "h3": "Port fluvial et abords de la vallée de la chimie", "texte": "Dépôts, aires de stockage, parkings et bâtiments annexes, en dehors des zones classées : le chien repère une présence entre les cuves et les conteneurs." },
-          { "h3": "Chantiers de la métropole", "texte": "Bureaux, logements, équipements publics : garde des engins, des matériaux et des étages ouverts la nuit et le week-end." }
+          {
+            "h3": "Plateformes logistiques de l'est lyonnais",
+            "texte": "Entrepôts de grande surface, cours camions, remorques en attente : rondes cynophiles autour des quais et le long des clôtures."
+          },
+          {
+            "h3": "Port fluvial et abords de la vallée de la chimie",
+            "texte": "Dépôts, aires de stockage, parkings et bâtiments annexes, en dehors des zones classées : le chien repère une présence entre les cuves et les conteneurs."
+          },
+          {
+            "h3": "Chantiers de la métropole",
+            "texte": "Bureaux, logements, équipements publics : garde des engins, des matériaux et des étages ouverts la nuit et le week-end."
+          }
         ]
       },
       "missions": {
         "h2": "Missions types d'un maître-chien à Lyon",
         "texte": "Par exemple :",
-        "liste": ["Rondes de nuit sur une plateforme logistique de l'est lyonnais", "Surveillance d'un dépôt près du port fluvial", "Garde d'un chantier de bureaux pendant les congés", "Contrôle des abords et du matériel d'un grand événement en hiver"]
+        "liste": [
+          "Rondes de nuit sur une plateforme logistique de l'est lyonnais",
+          "Surveillance d'un dépôt près du port fluvial",
+          "Garde d'un chantier de bureaux pendant les congés",
+          "Contrôle des abords et du matériel d'un grand événement en hiver"
+        ]
       },
       "faq": [
-        { "q": "Lyon fait-il partie de votre secteur ?", "r": "Oui : notre secteur va de Bordeaux à Nice jusqu'à Annecy, et Lyon en fait partie, comme toute sa métropole." },
-        { "q": "Pouvez-vous surveiller une plateforme logistique dans l'Ain ou l'Isère voisins ?", "r": "Oui : les grandes zones logistiques autour de Lyon débordent sur l'Ain et le nord de l'Isère, et nos maîtres-chiens y interviennent aussi." }
+        {
+          "q": "Lyon fait-il partie de votre secteur ?",
+          "r": "Oui : notre secteur va de Bordeaux à Nice jusqu'à Annecy, et Lyon en fait partie, comme toute sa métropole."
+        },
+        {
+          "q": "Pouvez-vous surveiller une plateforme logistique dans l'Ain ou l'Isère voisins ?",
+          "r": "Oui : les grandes zones logistiques autour de Lyon débordent sur l'Ain et le nord de l'Isère, et nos maîtres-chiens y interviennent aussi."
+        }
       ],
       "conclusion": "Plateforme logistique, dépôt ou chantier dans la métropole lyonnaise : demandez votre devis gratuit pour un maître-chien.",
-      "existantes": [{ "href": "/securite-privee-lyon", "label": "Sécurité privée à Lyon" }],
-      "proches": ["/maitre-chien-saint-etienne", "/maitre-chien-grenoble", "/maitre-chien-valence", "/maitre-chien-chambery"],
-      "missionsLiees": ["/maitre-chien-entrepot-logistique", "/maitre-chien-site-industriel", "/maitre-chien-chantier"]
+      "existantes": [
+        {
+          "href": "/securite-privee-lyon",
+          "label": "Sécurité privée à Lyon"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-saint-etienne",
+        "/maitre-chien-grenoble",
+        "/maitre-chien-valence",
+        "/maitre-chien-chambery"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-entrepot-logistique",
+        "/maitre-chien-site-industriel",
+        "/maitre-chien-chantier"
+      ],
+      "dejaTravaille": true,
+      "communes": [
+        "Vienne",
+        "Reventin-Vaugris",
+        "Condrieu",
+        "Ampuis"
+      ]
     },
     {
-      "slug": "/maitre-chien-grenoble", "role": "ville", "region": "centre", "nom": "Grenoble", "dans": "à Grenoble", "fil": "Maître-chien à Grenoble",
-      "departement": "Isère", "code": "38", "zone": ["Grenoble", "Échirolles", "Meylan", "Le Pont-de-Claix"],
+      "slug": "/maitre-chien-grenoble",
+      "role": "ville",
+      "region": "centre",
+      "nom": "Grenoble",
+      "dans": "à Grenoble",
+      "fil": "Maître-chien à Grenoble",
+      "departement": "Isère",
+      "code": "38",
+      "zone": [
+        "Grenoble",
+        "Échirolles",
+        "Meylan",
+        "Le Pont-de-Claix"
+      ],
       "titre": "Maître-chien à Grenoble (38) | MTJ Sécurité Privée",
       "description": "Maître-chien à Grenoble : laboratoires et sites de recherche, plateformes chimiques du sud, parcs d'activités, stations de montagne.",
       "h1": "Maître-chien à Grenoble, entre laboratoires et montagnes",
@@ -47,28 +113,78 @@
         "h2": "Ce que protège un maître-chien autour de Grenoble",
         "intro": "Trois familles de sites :",
         "items": [
-          { "h3": "Sites de recherche et parcs technologiques", "texte": "Bâtiments de laboratoires, parkings, zones de livraison : rondes de nuit autour des bâtiments, selon les règles d'accès du site." },
-          { "h3": "Abords des plateformes chimiques du sud", "texte": "Parkings, aires de stockage et bâtiments annexes, en dehors des zones classées : contrôle des clôtures et des accès." },
-          { "h3": "Stations et résidences de montagne", "texte": "Résidences fermées entre deux saisons, garages d'engins de damage, chantiers d'été en altitude : rondes cynophiles adaptées au terrain." }
+          {
+            "h3": "Sites de recherche et parcs technologiques",
+            "texte": "Bâtiments de laboratoires, parkings, zones de livraison : rondes de nuit autour des bâtiments, selon les règles d'accès du site."
+          },
+          {
+            "h3": "Abords des plateformes chimiques du sud",
+            "texte": "Parkings, aires de stockage et bâtiments annexes, en dehors des zones classées : contrôle des clôtures et des accès."
+          },
+          {
+            "h3": "Stations et résidences de montagne",
+            "texte": "Résidences fermées entre deux saisons, garages d'engins de damage, chantiers d'été en altitude : rondes cynophiles adaptées au terrain."
+          }
         ]
       },
       "missions": {
         "h2": "Missions types à Grenoble",
         "texte": "Par exemple :",
-        "liste": ["Rondes de nuit sur un parc technologique", "Surveillance d'un parking et d'un dépôt près d'une plateforme chimique", "Garde d'un chantier de résidence en station pendant l'intersaison", "Protection du matériel d'un événement sportif en montagne"]
+        "liste": [
+          "Rondes de nuit sur un parc technologique",
+          "Surveillance d'un parking et d'un dépôt près d'une plateforme chimique",
+          "Garde d'un chantier de résidence en station pendant l'intersaison",
+          "Protection du matériel d'un événement sportif en montagne"
+        ]
       },
       "faq": [
-        { "q": "Pouvez-vous travailler en montagne, l'hiver ?", "r": "Oui : le binôme s'équipe pour le froid et la neige, et les rondes sont définies avec vous selon l'accès au site." },
-        { "q": "Grenoble fait-il partie de votre secteur ?", "r": "Oui, comme toute l'Isère : notre secteur va de Bordeaux à Nice jusqu'à Annecy." }
+        {
+          "q": "Pouvez-vous travailler en montagne, l'hiver ?",
+          "r": "Oui : le binôme s'équipe pour le froid et la neige, et les rondes sont définies avec vous selon l'accès au site."
+        },
+        {
+          "q": "Grenoble fait-il partie de votre secteur ?",
+          "r": "Oui, comme toute l'Isère : notre secteur va de Bordeaux à Nice jusqu'à Annecy."
+        }
       ],
       "conclusion": "Laboratoire, site industriel ou résidence de montagne : demandez votre devis gratuit pour un maître-chien à Grenoble.",
-      "existantes": [{ "href": "/securite-privee-grenoble", "label": "Sécurité privée à Grenoble" }],
-      "proches": ["/maitre-chien-chambery", "/maitre-chien-lyon", "/maitre-chien-valence", "/maitre-chien-annecy"],
-      "missionsLiees": ["/maitre-chien-site-industriel", "/maitre-chien-chantier"]
+      "existantes": [
+        {
+          "href": "/securite-privee-grenoble",
+          "label": "Sécurité privée à Grenoble"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-chambery",
+        "/maitre-chien-lyon",
+        "/maitre-chien-valence",
+        "/maitre-chien-annecy"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-site-industriel",
+        "/maitre-chien-chantier"
+      ],
+      "communes": [
+        "Chamrousse",
+        "Le Sappey-en-Chartreuse",
+        "Orcières"
+      ]
     },
     {
-      "slug": "/maitre-chien-annecy", "role": "ville", "region": "centre", "nom": "Annecy", "dans": "à Annecy", "fil": "Maître-chien à Annecy",
-      "departement": "Haute-Savoie", "code": "74", "zone": ["Annecy", "Seynod", "Cran-Gevrier", "Cluses"],
+      "slug": "/maitre-chien-annecy",
+      "role": "ville",
+      "region": "centre",
+      "nom": "Annecy",
+      "dans": "à Annecy",
+      "fil": "Maître-chien à Annecy",
+      "departement": "Haute-Savoie",
+      "code": "74",
+      "zone": [
+        "Annecy",
+        "Seynod",
+        "Cran-Gevrier",
+        "Cluses"
+      ],
       "titre": "Maître-chien à Annecy (74) | MTJ Sécurité Privée",
       "description": "Maître-chien à Annecy : villas et chalets du lac, festival d'animation, ateliers de la vallée de l'Arve, stations des Aravis. Devis gratuit.",
       "h1": "Maître-chien à Annecy, du lac aux stations des Aravis",
@@ -80,28 +196,78 @@
         "h2": "Ce que surveille un maître-chien en Haute-Savoie",
         "intro": "Trois familles de sites :",
         "items": [
-          { "h3": "Villas et chalets autour du lac", "texte": "Propriétés au bord de l'eau, chalets fermés entre deux séjours, grands jardins : rondes de nuit discrètes autour des maisons." },
-          { "h3": "Ateliers de la vallée de l'Arve", "texte": "Machines, stocks de métaux et pièces de précision : rondes autour des ateliers pendant les nuits et les fermetures." },
-          { "h3": "Stations et résidences des Aravis", "texte": "Résidences de tourisme, commerces, garages d'engins : surveillance pendant l'intersaison et les fermetures." }
+          {
+            "h3": "Villas et chalets autour du lac",
+            "texte": "Propriétés au bord de l'eau, chalets fermés entre deux séjours, grands jardins : rondes de nuit discrètes autour des maisons."
+          },
+          {
+            "h3": "Ateliers de la vallée de l'Arve",
+            "texte": "Machines, stocks de métaux et pièces de précision : rondes autour des ateliers pendant les nuits et les fermetures."
+          },
+          {
+            "h3": "Stations et résidences des Aravis",
+            "texte": "Résidences de tourisme, commerces, garages d'engins : surveillance pendant l'intersaison et les fermetures."
+          }
         ]
       },
       "missions": {
         "h2": "Missions types autour d'Annecy",
         "texte": "Par exemple :",
-        "liste": ["Surveillance d'une villa au bord du lac pendant l'absence des propriétaires", "Rondes de nuit dans un atelier de décolletage", "Garde d'une résidence de station entre deux saisons", "Contrôle du matériel pendant un festival"]
+        "liste": [
+          "Surveillance d'une villa au bord du lac pendant l'absence des propriétaires",
+          "Rondes de nuit dans un atelier de décolletage",
+          "Garde d'une résidence de station entre deux saisons",
+          "Contrôle du matériel pendant un festival"
+        ]
       },
       "faq": [
-        { "q": "Pouvez-vous surveiller un chalet inoccupé ?", "r": "Oui : rondes de nuit autour du chalet et de ses accès, à la fréquence convenue avec vous, tout au long de l'hiver ou de l'intersaison." },
-        { "q": "Intervenez-vous dans la vallée de l'Arve ?", "r": "Oui, de Cluses à Sallanches, comme dans tout le bassin annécien." }
+        {
+          "q": "Pouvez-vous surveiller un chalet inoccupé ?",
+          "r": "Oui : rondes de nuit autour du chalet et de ses accès, à la fréquence convenue avec vous, tout au long de l'hiver ou de l'intersaison."
+        },
+        {
+          "q": "Intervenez-vous dans la vallée de l'Arve ?",
+          "r": "Oui, de Cluses à Sallanches, comme dans tout le bassin annécien."
+        }
       ],
       "conclusion": "Villa du lac, atelier ou résidence de station : demandez votre devis gratuit pour un maître-chien à Annecy.",
-      "existantes": [{ "href": "/securite-privee-annecy", "label": "Sécurité privée à Annecy" }],
-      "proches": ["/maitre-chien-chambery", "/maitre-chien-grenoble", "/maitre-chien-lyon"],
-      "missionsLiees": ["/maitre-chien-villa-residence", "/maitre-chien-site-industriel"]
+      "existantes": [
+        {
+          "href": "/securite-privee-annecy",
+          "label": "Sécurité privée à Annecy"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-chambery",
+        "/maitre-chien-grenoble",
+        "/maitre-chien-lyon"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-villa-residence",
+        "/maitre-chien-site-industriel"
+      ],
+      "dejaTravaille": true,
+      "communes": [
+        "Chamonix-Mont-Blanc",
+        "Magland",
+        "Gex"
+      ]
     },
     {
-      "slug": "/maitre-chien-chambery", "role": "ville", "region": "centre", "nom": "Chambéry", "dans": "à Chambéry", "fil": "Maître-chien à Chambéry",
-      "departement": "Savoie", "code": "73", "zone": ["Chambéry", "Aix-les-Bains", "Le Bourget-du-Lac", "La Motte-Servolex"],
+      "slug": "/maitre-chien-chambery",
+      "role": "ville",
+      "region": "centre",
+      "nom": "Chambéry",
+      "dans": "à Chambéry",
+      "fil": "Maître-chien à Chambéry",
+      "departement": "Savoie",
+      "code": "73",
+      "zone": [
+        "Chambéry",
+        "Aix-les-Bains",
+        "Le Bourget-du-Lac",
+        "La Motte-Servolex"
+      ],
       "titre": "Maître-chien à Chambéry (73) | MTJ Sécurité Privée",
       "description": "Maître-chien à Chambéry et en Savoie : parcs d'activités, lac du Bourget, axe vers l'Italie, stations de Tarentaise. Rondes cynophiles.",
       "h1": "Maître-chien à Chambéry et en Savoie",
@@ -113,28 +279,75 @@
         "h2": "Les sites savoyards que protège le maître-chien",
         "intro": "Trois familles :",
         "items": [
-          { "h3": "Parcs d'activités de la cluse", "texte": "Entrepôts, transporteurs et entreprises le long de l'autoroute : rondes autour des quais, des remorques et des aires de stockage." },
-          { "h3": "Bord du lac du Bourget", "texte": "Villas, ports de plaisance et résidences d'Aix-les-Bains : rondes discrètes la nuit et hors saison." },
-          { "h3": "Chantiers des vallées alpines", "texte": "Ouvrages, bâtiments de station et travaux d'été en altitude : garde des engins et des bases vie." }
+          {
+            "h3": "Parcs d'activités de la cluse",
+            "texte": "Entrepôts, transporteurs et entreprises le long de l'autoroute : rondes autour des quais, des remorques et des aires de stockage."
+          },
+          {
+            "h3": "Bord du lac du Bourget",
+            "texte": "Villas, ports de plaisance et résidences d'Aix-les-Bains : rondes discrètes la nuit et hors saison."
+          },
+          {
+            "h3": "Chantiers des vallées alpines",
+            "texte": "Ouvrages, bâtiments de station et travaux d'été en altitude : garde des engins et des bases vie."
+          }
         ]
       },
       "missions": {
         "h2": "Missions types en Savoie",
         "texte": "Par exemple :",
-        "liste": ["Rondes de nuit chez un transporteur de la cluse", "Surveillance d'une villa au bord du lac du Bourget", "Garde d'une base vie sur un chantier de montagne", "Contrôle des abords d'un événement estival au bord du lac"]
+        "liste": [
+          "Rondes de nuit chez un transporteur de la cluse",
+          "Surveillance d'une villa au bord du lac du Bourget",
+          "Garde d'une base vie sur un chantier de montagne",
+          "Contrôle des abords d'un événement estival au bord du lac"
+        ]
       },
       "faq": [
-        { "q": "Pouvez-vous garder un chantier en altitude ?", "r": "Oui : le binôme s'adapte au terrain et à la météo ; les rondes et l'accès au site sont définis avec vous avant la mission." },
-        { "q": "Intervenez-vous à Aix-les-Bains ?", "r": "Oui, dans tout le bassin chambérien et autour du lac du Bourget." }
+        {
+          "q": "Pouvez-vous garder un chantier en altitude ?",
+          "r": "Oui : le binôme s'adapte au terrain et à la météo ; les rondes et l'accès au site sont définis avec vous avant la mission."
+        },
+        {
+          "q": "Intervenez-vous à Aix-les-Bains ?",
+          "r": "Oui, dans tout le bassin chambérien et autour du lac du Bourget."
+        }
       ],
       "conclusion": "Parc d'activités, villa du lac ou chantier alpin : demandez votre devis gratuit pour un maître-chien à Chambéry.",
-      "existantes": [{ "href": "/securite-privee-annecy", "label": "Sécurité privée à Annecy" }],
-      "proches": ["/maitre-chien-annecy", "/maitre-chien-grenoble", "/maitre-chien-lyon"],
-      "missionsLiees": ["/maitre-chien-chantier", "/maitre-chien-entrepot-logistique"]
+      "existantes": [
+        {
+          "href": "/securite-privee-annecy",
+          "label": "Sécurité privée à Annecy"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-annecy",
+        "/maitre-chien-grenoble",
+        "/maitre-chien-lyon"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-chantier",
+        "/maitre-chien-entrepot-logistique"
+      ],
+      "communes": [
+        "Fontcouverte-la-Toussuire"
+      ]
     },
     {
-      "slug": "/maitre-chien-saint-etienne", "role": "ville", "region": "centre", "nom": "Saint-Étienne", "dans": "à Saint-Étienne", "fil": "Maître-chien à Saint-Étienne",
-      "departement": "Loire", "code": "42", "zone": ["Saint-Étienne", "Saint-Chamond", "Andrézieux-Bouthéon", "Firminy"],
+      "slug": "/maitre-chien-saint-etienne",
+      "role": "ville",
+      "region": "centre",
+      "nom": "Saint-Étienne",
+      "dans": "à Saint-Étienne",
+      "fil": "Maître-chien à Saint-Étienne",
+      "departement": "Loire",
+      "code": "42",
+      "zone": [
+        "Saint-Étienne",
+        "Saint-Chamond",
+        "Andrézieux-Bouthéon",
+        "Firminy"
+      ],
       "titre": "Maître-chien à Saint-Étienne (42) | MTJ Sécurité Privée",
       "description": "Maître-chien à Saint-Étienne : sites industriels, friches en reconversion, parcs d'activités de la plaine du Forez, stade et événements.",
       "h1": "Maître-chien à Saint-Étienne et dans la Loire",
@@ -146,28 +359,72 @@
         "h2": "Ce que surveille un maître-chien autour de Saint-Étienne",
         "intro": "Trois ensembles :",
         "items": [
-          { "h3": "Friches et bâtiments en reconversion", "texte": "Anciennes usines vides, bâtiments en attente de démolition ou de travaux : rondes cynophiles contre les intrusions, les vols de métaux et les occupations illicites." },
-          { "h3": "Ateliers et sites de la métallurgie", "texte": "Machines, stocks de métaux et ferrailles : rondes autour des ateliers la nuit et pendant les fermetures." },
-          { "h3": "Parcs d'activités de la plaine du Forez", "texte": "Entrepôts récents, plateformes de distribution et transporteurs : contrôle des quais et des clôtures." }
+          {
+            "h3": "Friches et bâtiments en reconversion",
+            "texte": "Anciennes usines vides, bâtiments en attente de démolition ou de travaux : rondes cynophiles contre les intrusions, les vols de métaux et les occupations illicites."
+          },
+          {
+            "h3": "Ateliers et sites de la métallurgie",
+            "texte": "Machines, stocks de métaux et ferrailles : rondes autour des ateliers la nuit et pendant les fermetures."
+          },
+          {
+            "h3": "Parcs d'activités de la plaine du Forez",
+            "texte": "Entrepôts récents, plateformes de distribution et transporteurs : contrôle des quais et des clôtures."
+          }
         ]
       },
       "missions": {
         "h2": "Missions types à Saint-Étienne",
         "texte": "Par exemple :",
-        "liste": ["Garde d'une friche industrielle avant démolition", "Rondes de nuit dans un atelier de métallurgie", "Surveillance d'une plateforme de distribution de la plaine du Forez", "Contrôle des abords et des parkings un soir de match"]
+        "liste": [
+          "Garde d'une friche industrielle avant démolition",
+          "Rondes de nuit dans un atelier de métallurgie",
+          "Surveillance d'une plateforme de distribution de la plaine du Forez",
+          "Contrôle des abords et des parkings un soir de match"
+        ]
       },
       "faq": [
-        { "q": "Pouvez-vous surveiller un bâtiment vide en attente de travaux ?", "r": "Oui : la ronde cynophile convient bien aux bâtiments vides, où le chien repère une présence dans des volumes que l'œil ne couvre pas." },
-        { "q": "Intervenez-vous dans toute la Loire ?", "r": "Oui, de Saint-Étienne à la plaine du Forez et jusqu'à Roanne, en grand déplacement depuis Toulon." }
+        {
+          "q": "Pouvez-vous surveiller un bâtiment vide en attente de travaux ?",
+          "r": "Oui : la ronde cynophile convient bien aux bâtiments vides, où le chien repère une présence dans des volumes que l'œil ne couvre pas."
+        },
+        {
+          "q": "Intervenez-vous dans toute la Loire ?",
+          "r": "Oui, de Saint-Étienne à la plaine du Forez et jusqu'à Roanne, en grand déplacement depuis Toulon."
+        }
       ],
       "conclusion": "Friche, atelier ou entrepôt dans la Loire : demandez votre devis gratuit pour un maître-chien à Saint-Étienne.",
-      "existantes": [{ "href": "/securite-privee-lyon", "label": "Sécurité privée à Lyon" }],
-      "proches": ["/maitre-chien-lyon", "/maitre-chien-clermont-ferrand", "/maitre-chien-valence"],
-      "missionsLiees": ["/maitre-chien-site-industriel", "/maitre-chien-entrepot-logistique"]
+      "existantes": [
+        {
+          "href": "/securite-privee-lyon",
+          "label": "Sécurité privée à Lyon"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-lyon",
+        "/maitre-chien-clermont-ferrand",
+        "/maitre-chien-valence"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-site-industriel",
+        "/maitre-chien-entrepot-logistique"
+      ]
     },
     {
-      "slug": "/maitre-chien-valence", "role": "ville", "region": "centre", "nom": "Valence", "dans": "à Valence", "fil": "Maître-chien à Valence",
-      "departement": "Drôme", "code": "26", "zone": ["Valence", "Bourg-lès-Valence", "Portes-lès-Valence", "Romans-sur-Isère"],
+      "slug": "/maitre-chien-valence",
+      "role": "ville",
+      "region": "centre",
+      "nom": "Valence",
+      "dans": "à Valence",
+      "fil": "Maître-chien à Valence",
+      "departement": "Drôme",
+      "code": "26",
+      "zone": [
+        "Valence",
+        "Bourg-lès-Valence",
+        "Portes-lès-Valence",
+        "Romans-sur-Isère"
+      ],
       "titre": "Maître-chien à Valence (26) | MTJ Sécurité Privée",
       "description": "Maître-chien à Valence : plateformes logistiques de la vallée du Rhône, parc d'activités de la gare, vergers et caves de la Drôme.",
       "h1": "Maître-chien à Valence et dans la vallée du Rhône",
@@ -179,28 +436,72 @@
         "h2": "Les sites drômois que protège le maître-chien",
         "intro": "Trois familles :",
         "items": [
-          { "h3": "Plateformes de la vallée du Rhône", "texte": "Entrepôts, cours camions et parkings poids lourds le long de l'autoroute : rondes autour des quais et des remorques." },
-          { "h3": "Parc d'activités de la gare", "texte": "Bureaux, entreprises et parkings : rondes de nuit autour des bâtiments et des zones de livraison." },
-          { "h3": "Vergers, caves et stations fruitières", "texte": "Chambres froides, matériel agricole, caves : rondes autour des exploitations isolées, surtout en période de récolte." }
+          {
+            "h3": "Plateformes de la vallée du Rhône",
+            "texte": "Entrepôts, cours camions et parkings poids lourds le long de l'autoroute : rondes autour des quais et des remorques."
+          },
+          {
+            "h3": "Parc d'activités de la gare",
+            "texte": "Bureaux, entreprises et parkings : rondes de nuit autour des bâtiments et des zones de livraison."
+          },
+          {
+            "h3": "Vergers, caves et stations fruitières",
+            "texte": "Chambres froides, matériel agricole, caves : rondes autour des exploitations isolées, surtout en période de récolte."
+          }
         ]
       },
       "missions": {
         "h2": "Missions types à Valence",
         "texte": "Par exemple :",
-        "liste": ["Rondes de nuit sur une plateforme logistique de la vallée du Rhône", "Surveillance d'une station fruitière pendant la récolte", "Garde d'un chantier dans le parc d'activités de la gare", "Contrôle des abords d'un festival d'été dans la Drôme"]
+        "liste": [
+          "Rondes de nuit sur une plateforme logistique de la vallée du Rhône",
+          "Surveillance d'une station fruitière pendant la récolte",
+          "Garde d'un chantier dans le parc d'activités de la gare",
+          "Contrôle des abords d'un festival d'été dans la Drôme"
+        ]
       },
       "faq": [
-        { "q": "Pouvez-vous surveiller un parking de poids lourds ?", "r": "Oui : rondes autour des camions, des remorques et des réservoirs, et contrôle des accès selon vos consignes." },
-        { "q": "Intervenez-vous jusqu'à Romans et Montélimar ?", "r": "Oui, dans toute la Drôme et le nord de l'Ardèche." }
+        {
+          "q": "Pouvez-vous surveiller un parking de poids lourds ?",
+          "r": "Oui : rondes autour des camions, des remorques et des réservoirs, et contrôle des accès selon vos consignes."
+        },
+        {
+          "q": "Intervenez-vous jusqu'à Romans et Montélimar ?",
+          "r": "Oui, dans toute la Drôme et le nord de l'Ardèche."
+        }
       ],
       "conclusion": "Plateforme, station fruitière ou parc d'activités dans la Drôme : demandez votre devis gratuit pour un maître-chien à Valence.",
-      "existantes": [{ "href": "/securite-privee-grenoble", "label": "Sécurité privée à Grenoble" }],
-      "proches": ["/maitre-chien-lyon", "/maitre-chien-avignon", "/maitre-chien-grenoble"],
-      "missionsLiees": ["/maitre-chien-entrepot-logistique", "/maitre-chien-villa-residence"]
+      "existantes": [
+        {
+          "href": "/securite-privee-grenoble",
+          "label": "Sécurité privée à Grenoble"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-lyon",
+        "/maitre-chien-avignon",
+        "/maitre-chien-grenoble"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-entrepot-logistique",
+        "/maitre-chien-villa-residence"
+      ]
     },
     {
-      "slug": "/maitre-chien-clermont-ferrand", "role": "ville", "region": "centre", "nom": "Clermont-Ferrand", "dans": "à Clermont-Ferrand", "fil": "Maître-chien à Clermont-Ferrand",
-      "departement": "Puy-de-Dôme", "code": "63", "zone": ["Clermont-Ferrand", "Riom", "Aubière", "Cournon-d'Auvergne"],
+      "slug": "/maitre-chien-clermont-ferrand",
+      "role": "ville",
+      "region": "centre",
+      "nom": "Clermont-Ferrand",
+      "dans": "à Clermont-Ferrand",
+      "fil": "Maître-chien à Clermont-Ferrand",
+      "departement": "Puy-de-Dôme",
+      "code": "63",
+      "zone": [
+        "Clermont-Ferrand",
+        "Riom",
+        "Aubière",
+        "Cournon-d'Auvergne"
+      ],
       "titre": "Maître-chien à Clermont-Ferrand (63) | MTJ Sécurité Privée",
       "description": "Maître-chien à Clermont-Ferrand : zones industrielles, entrepôts, salles de spectacle et stade, sites isolés des volcans d'Auvergne.",
       "h1": "Maître-chien à Clermont-Ferrand et en Auvergne",
@@ -212,28 +513,72 @@
         "h2": "Les sites auvergnats que protège le maître-chien",
         "intro": "Trois familles :",
         "items": [
-          { "h3": "Zones industrielles de l'agglomération", "texte": "Ateliers, stocks, parkings et quais : rondes cynophiles autour des bâtiments pendant les nuits et les arrêts de production." },
-          { "h3": "Salles, stade et événements", "texte": "Montage et démontage de concerts et de salons, abords du stade les soirs de match : garde du matériel et contrôle des zones techniques." },
-          { "h3": "Sites isolés des volcans", "texte": "Carrières, parcs éoliens, bâtiments agricoles et touristiques : rondes de nuit sur des terrains vastes et peu éclairés." }
+          {
+            "h3": "Zones industrielles de l'agglomération",
+            "texte": "Ateliers, stocks, parkings et quais : rondes cynophiles autour des bâtiments pendant les nuits et les arrêts de production."
+          },
+          {
+            "h3": "Salles, stade et événements",
+            "texte": "Montage et démontage de concerts et de salons, abords du stade les soirs de match : garde du matériel et contrôle des zones techniques."
+          },
+          {
+            "h3": "Sites isolés des volcans",
+            "texte": "Carrières, parcs éoliens, bâtiments agricoles et touristiques : rondes de nuit sur des terrains vastes et peu éclairés."
+          }
         ]
       },
       "missions": {
         "h2": "Missions types à Clermont-Ferrand",
         "texte": "Par exemple :",
-        "liste": ["Rondes de nuit dans une zone industrielle de l'agglomération", "Garde du matériel pendant le montage d'un concert", "Surveillance d'une carrière ou d'un parc éolien isolé", "Contrôle des abords d'un stade un soir de match"]
+        "liste": [
+          "Rondes de nuit dans une zone industrielle de l'agglomération",
+          "Garde du matériel pendant le montage d'un concert",
+          "Surveillance d'une carrière ou d'un parc éolien isolé",
+          "Contrôle des abords d'un stade un soir de match"
+        ]
       },
       "faq": [
-        { "q": "Venez-vous de Toulon pour une mission en Auvergne ?", "r": "Oui : nos maîtres-chiens partent en grand déplacement avec leur chien et leur équipement ; transport et hébergement sont organisés par nos soins." },
-        { "q": "Pouvez-vous surveiller un parc éolien isolé ?", "r": "Oui : la ronde cynophile suit les accès et les installations, de nuit, là où un agent seul ne voit pas tout." }
+        {
+          "q": "Venez-vous de Toulon pour une mission en Auvergne ?",
+          "r": "Oui : nos maîtres-chiens partent en grand déplacement avec leur chien et leur équipement ; transport et hébergement sont organisés par nos soins."
+        },
+        {
+          "q": "Pouvez-vous surveiller un parc éolien isolé ?",
+          "r": "Oui : la ronde cynophile suit les accès et les installations, de nuit, là où un agent seul ne voit pas tout."
+        }
       ],
       "conclusion": "Zone industrielle, événement ou site isolé en Auvergne : demandez votre devis gratuit pour un maître-chien à Clermont-Ferrand.",
-      "existantes": [{ "href": "/grand-deplacement-securite-france", "label": "Grand déplacement partout en France" }],
-      "proches": ["/maitre-chien-saint-etienne", "/maitre-chien-limoges", "/maitre-chien-lyon"],
-      "missionsLiees": ["/maitre-chien-site-industriel", "/maitre-chien-evenementiel"]
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-saint-etienne",
+        "/maitre-chien-limoges",
+        "/maitre-chien-lyon"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-site-industriel",
+        "/maitre-chien-evenementiel"
+      ]
     },
     {
-      "slug": "/maitre-chien-orleans", "role": "ville", "region": "centre", "nom": "Orléans", "dans": "à Orléans", "fil": "Maître-chien à Orléans",
-      "departement": "Loiret", "code": "45", "zone": ["Orléans", "Saran", "Ormes", "Fleury-les-Aubrais"],
+      "slug": "/maitre-chien-orleans",
+      "role": "ville",
+      "region": "centre",
+      "nom": "Orléans",
+      "dans": "à Orléans",
+      "fil": "Maître-chien à Orléans",
+      "departement": "Loiret",
+      "code": "45",
+      "zone": [
+        "Orléans",
+        "Saran",
+        "Ormes",
+        "Fleury-les-Aubrais"
+      ],
       "titre": "Maître-chien à Orléans (45) | MTJ Sécurité Privée",
       "description": "Maître-chien à Orléans : grandes plateformes logistiques de Saran et d'Ormes, industrie cosmétique et pharmaceutique, fêtes johanniques.",
       "h1": "Maître-chien à Orléans, au cœur de la logistique française",
@@ -245,28 +590,72 @@
         "h2": "Les sites orléanais que protège le maître-chien",
         "intro": "Trois familles :",
         "items": [
-          { "h3": "Plateformes logistiques du nord de l'agglomération", "texte": "Entrepôts, cours camions, remorques chargées en attente de départ : rondes autour des quais et des clôtures." },
-          { "h3": "Sites cosmétiques et pharmaceutiques", "texte": "Stocks de grande valeur, zones de livraison, parkings : rondes de nuit autour des bâtiments, selon les règles d'accès du site." },
-          { "h3": "Fêtes et grands rassemblements", "texte": "Abords, parkings et zones techniques lors des fêtes du centre-ville et des événements de l'agglomération." }
+          {
+            "h3": "Plateformes logistiques du nord de l'agglomération",
+            "texte": "Entrepôts, cours camions, remorques chargées en attente de départ : rondes autour des quais et des clôtures."
+          },
+          {
+            "h3": "Sites cosmétiques et pharmaceutiques",
+            "texte": "Stocks de grande valeur, zones de livraison, parkings : rondes de nuit autour des bâtiments, selon les règles d'accès du site."
+          },
+          {
+            "h3": "Fêtes et grands rassemblements",
+            "texte": "Abords, parkings et zones techniques lors des fêtes du centre-ville et des événements de l'agglomération."
+          }
         ]
       },
       "missions": {
         "h2": "Missions types à Orléans",
         "texte": "Par exemple :",
-        "liste": ["Rondes de nuit sur une plateforme logistique de Saran", "Surveillance des remorques chargées pendant un week-end prolongé", "Garde des abords d'un site de production pendant les congés", "Contrôle des zones techniques lors des fêtes du printemps"]
+        "liste": [
+          "Rondes de nuit sur une plateforme logistique de Saran",
+          "Surveillance des remorques chargées pendant un week-end prolongé",
+          "Garde des abords d'un site de production pendant les congés",
+          "Contrôle des zones techniques lors des fêtes du printemps"
+        ]
       },
       "faq": [
-        { "q": "Pouvez-vous surveiller des remorques chargées pendant un week-end ?", "r": "Oui : contrôle des remorques, des scellés et des quais à chaque ronde, de la fermeture du vendredi à la reprise." },
-        { "q": "Intervenez-vous dans le Loiret depuis Toulon ?", "r": "Oui, en grand déplacement : nos maîtres-chiens partent avec leur chien et leur équipement, transport et hébergement organisés par nos soins." }
+        {
+          "q": "Pouvez-vous surveiller des remorques chargées pendant un week-end ?",
+          "r": "Oui : contrôle des remorques, des scellés et des quais à chaque ronde, de la fermeture du vendredi à la reprise."
+        },
+        {
+          "q": "Intervenez-vous dans le Loiret depuis Toulon ?",
+          "r": "Oui, en grand déplacement : nos maîtres-chiens partent avec leur chien et leur équipement, transport et hébergement organisés par nos soins."
+        }
       ],
       "conclusion": "Plateforme logistique ou site de production dans le Loiret : demandez votre devis gratuit pour un maître-chien à Orléans.",
-      "existantes": [{ "href": "/grand-deplacement-securite-france", "label": "Grand déplacement partout en France" }],
-      "proches": ["/maitre-chien-tours", "/maitre-chien-paris", "/maitre-chien-le-mans"],
-      "missionsLiees": ["/maitre-chien-entrepot-logistique", "/maitre-chien-site-industriel"]
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-tours",
+        "/maitre-chien-paris",
+        "/maitre-chien-le-mans"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-entrepot-logistique",
+        "/maitre-chien-site-industriel"
+      ]
     },
     {
-      "slug": "/maitre-chien-tours", "role": "ville", "region": "centre", "nom": "Tours", "dans": "à Tours", "fil": "Maître-chien à Tours",
-      "departement": "Indre-et-Loire", "code": "37", "zone": ["Tours", "Joué-lès-Tours", "Saint-Pierre-des-Corps", "Amboise"],
+      "slug": "/maitre-chien-tours",
+      "role": "ville",
+      "region": "centre",
+      "nom": "Tours",
+      "dans": "à Tours",
+      "fil": "Maître-chien à Tours",
+      "departement": "Indre-et-Loire",
+      "code": "37",
+      "zone": [
+        "Tours",
+        "Joué-lès-Tours",
+        "Saint-Pierre-des-Corps",
+        "Amboise"
+      ],
       "titre": "Maître-chien à Tours (37) | MTJ Sécurité Privée",
       "description": "Maître-chien à Tours : châteaux et domaines de la Loire, caves du Vouvray, parcs d'activités, congrès et événements en Touraine.",
       "h1": "Maître-chien à Tours et en Touraine",
@@ -278,28 +667,76 @@
         "h2": "Les sites tourangeaux que protège le maître-chien",
         "intro": "Trois familles :",
         "items": [
-          { "h3": "Châteaux, domaines et lieux de réception", "texte": "Parcs, dépendances et salles de réception : rondes de nuit autour des bâtiments et contrôle des abords pendant les événements." },
-          { "h3": "Caves et domaines viticoles", "texte": "Caves troglodytiques, chais et stocks de bouteilles : le chien repère une présence dans les galeries et autour des entrées." },
-          { "h3": "Parcs d'activités de l'agglomération", "texte": "Entrepôts, ateliers et commerces de gros : rondes autour des quais et des parkings." }
+          {
+            "h3": "Châteaux, domaines et lieux de réception",
+            "texte": "Parcs, dépendances et salles de réception : rondes de nuit autour des bâtiments et contrôle des abords pendant les événements."
+          },
+          {
+            "h3": "Caves et domaines viticoles",
+            "texte": "Caves troglodytiques, chais et stocks de bouteilles : le chien repère une présence dans les galeries et autour des entrées."
+          },
+          {
+            "h3": "Parcs d'activités de l'agglomération",
+            "texte": "Entrepôts, ateliers et commerces de gros : rondes autour des quais et des parkings."
+          }
         ]
       },
       "missions": {
         "h2": "Missions types en Touraine",
         "texte": "Par exemple :",
-        "liste": ["Contrôle des abords d'une réception dans un château", "Rondes de nuit autour d'une cave et de ses galeries", "Surveillance d'un entrepôt de l'agglomération", "Garde d'un chantier de restauration de bâtiment ancien"]
+        "liste": [
+          "Contrôle des abords d'une réception dans un château",
+          "Rondes de nuit autour d'une cave et de ses galeries",
+          "Surveillance d'un entrepôt de l'agglomération",
+          "Garde d'un chantier de restauration de bâtiment ancien"
+        ]
       },
       "faq": [
-        { "q": "Pouvez-vous sécuriser une réception dans un château ?", "r": "Oui : contrôle des abords, du parking et des accès de service, avec un maître-chien présent toute la soirée selon vos consignes." },
-        { "q": "Le chien peut-il entrer dans une cave en galerie ?", "r": "Oui, si vous le souhaitez : les galeries à couvrir et le parcours des rondes sont écrits dans les consignes." }
+        {
+          "q": "Pouvez-vous sécuriser une réception dans un château ?",
+          "r": "Oui : contrôle des abords, du parking et des accès de service, avec un maître-chien présent toute la soirée selon vos consignes."
+        },
+        {
+          "q": "Le chien peut-il entrer dans une cave en galerie ?",
+          "r": "Oui, si vous le souhaitez : les galeries à couvrir et le parcours des rondes sont écrits dans les consignes."
+        }
       ],
       "conclusion": "Château, cave ou entrepôt en Touraine : demandez votre devis gratuit pour un maître-chien à Tours.",
-      "existantes": [{ "href": "/grand-deplacement-securite-france", "label": "Grand déplacement partout en France" }],
-      "proches": ["/maitre-chien-orleans", "/maitre-chien-angers", "/maitre-chien-poitiers"],
-      "missionsLiees": ["/maitre-chien-villa-residence", "/maitre-chien-evenementiel"]
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-orleans",
+        "/maitre-chien-angers",
+        "/maitre-chien-poitiers"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-villa-residence",
+        "/maitre-chien-evenementiel"
+      ],
+      "dejaTravaille": true,
+      "communes": [
+        "La Chapelle-Blanche-Saint-Martin"
+      ]
     },
     {
-      "slug": "/maitre-chien-limoges", "role": "ville", "region": "centre", "nom": "Limoges", "dans": "à Limoges", "fil": "Maître-chien à Limoges",
-      "departement": "Haute-Vienne", "code": "87", "zone": ["Limoges", "Saint-Junien", "Panazol", "Couzeix"],
+      "slug": "/maitre-chien-limoges",
+      "role": "ville",
+      "region": "centre",
+      "nom": "Limoges",
+      "dans": "à Limoges",
+      "fil": "Maître-chien à Limoges",
+      "departement": "Haute-Vienne",
+      "code": "87",
+      "zone": [
+        "Limoges",
+        "Saint-Junien",
+        "Panazol",
+        "Couzeix"
+      ],
       "titre": "Maître-chien à Limoges (87) | MTJ Sécurité Privée",
       "description": "Maître-chien à Limoges : ateliers de porcelaine et d'industrie, parcs d'activités du nord, exploitations du Limousin. Rondes cynophiles.",
       "h1": "Maître-chien à Limoges et dans le Limousin",
@@ -311,24 +748,61 @@
         "h2": "Ce que protège un maître-chien autour de Limoges",
         "intro": "Trois familles :",
         "items": [
-          { "h3": "Manufactures et ateliers", "texte": "Fours, stocks de pièces finies, matières premières : rondes de nuit autour des ateliers et des magasins." },
-          { "h3": "Parcs d'activités du nord", "texte": "Entrepôts, transporteurs et ateliers le long de l'autoroute : contrôle des quais, des remorques et des clôtures." },
-          { "h3": "Exploitations et sites isolés", "texte": "Bâtiments agricoles, matériel, scieries et dépôts de bois : rondes sur des terrains étendus et peu éclairés." }
+          {
+            "h3": "Manufactures et ateliers",
+            "texte": "Fours, stocks de pièces finies, matières premières : rondes de nuit autour des ateliers et des magasins."
+          },
+          {
+            "h3": "Parcs d'activités du nord",
+            "texte": "Entrepôts, transporteurs et ateliers le long de l'autoroute : contrôle des quais, des remorques et des clôtures."
+          },
+          {
+            "h3": "Exploitations et sites isolés",
+            "texte": "Bâtiments agricoles, matériel, scieries et dépôts de bois : rondes sur des terrains étendus et peu éclairés."
+          }
         ]
       },
       "missions": {
         "h2": "Missions types à Limoges",
         "texte": "Par exemple :",
-        "liste": ["Rondes de nuit dans une manufacture pendant les congés", "Surveillance d'un entrepôt du nord de l'agglomération", "Garde d'une scierie ou d'un dépôt de bois", "Contrôle des abords d'un événement sportif"]
+        "liste": [
+          "Rondes de nuit dans une manufacture pendant les congés",
+          "Surveillance d'un entrepôt du nord de l'agglomération",
+          "Garde d'une scierie ou d'un dépôt de bois",
+          "Contrôle des abords d'un événement sportif"
+        ]
       },
       "faq": [
-        { "q": "Pouvez-vous surveiller un site isolé à la campagne ?", "r": "Oui : la ronde cynophile est faite pour les grands terrains peu éclairés, où le chien repère une présence bien avant l'agent." },
-        { "q": "Comment organisez-vous une mission dans le Limousin ?", "r": "En grand déplacement : le binôme part avec son chien et son équipement ; transport et hébergement sont organisés par nos soins." }
+        {
+          "q": "Pouvez-vous surveiller un site isolé à la campagne ?",
+          "r": "Oui : la ronde cynophile est faite pour les grands terrains peu éclairés, où le chien repère une présence bien avant l'agent."
+        },
+        {
+          "q": "Comment organisez-vous une mission dans le Limousin ?",
+          "r": "En grand déplacement : le binôme part avec son chien et son équipement ; transport et hébergement sont organisés par nos soins."
+        }
       ],
       "conclusion": "Manufacture, entrepôt ou site isolé dans le Limousin : demandez votre devis gratuit pour un maître-chien à Limoges.",
-      "existantes": [{ "href": "/grand-deplacement-securite-france", "label": "Grand déplacement partout en France" }],
-      "proches": ["/maitre-chien-poitiers", "/maitre-chien-clermont-ferrand", "/maitre-chien-bordeaux"],
-      "missionsLiees": ["/maitre-chien-site-industriel", "/maitre-chien-entrepot-logistique"]
+      "existantes": [
+        {
+          "href": "/grand-deplacement-securite-france",
+          "label": "Grand déplacement partout en France"
+        }
+      ],
+      "proches": [
+        "/maitre-chien-poitiers",
+        "/maitre-chien-clermont-ferrand",
+        "/maitre-chien-bordeaux"
+      ],
+      "missionsLiees": [
+        "/maitre-chien-site-industriel",
+        "/maitre-chien-entrepot-logistique"
+      ],
+      "dejaTravaille": true,
+      "communes": [
+        "Bessines-sur-Gartempe",
+        "Gignac"
+      ]
     }
   ]
 }

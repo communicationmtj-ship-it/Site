@@ -81,6 +81,12 @@
         "/maitre-chien-chantier",
         "/maitre-chien-villa-residence",
         "/maitre-chien-site-industriel"
+      ],
+      "dejaTravaille": true,
+      "communes": [
+        "La Garde",
+        "La Valette-du-Var",
+        "Cuers"
       ]
     },
     {
@@ -234,7 +240,8 @@
       "missionsLiees": [
         "/maitre-chien-chantier",
         "/maitre-chien-villa-residence"
-      ]
+      ],
+      "dejaTravaille": true
     },
     {
       "slug": "/maitre-chien-draguignan",
@@ -311,6 +318,9 @@
       "missionsLiees": [
         "/maitre-chien-villa-residence",
         "/maitre-chien-evenementiel"
+      ],
+      "communes": [
+        "Régusse"
       ]
     },
     {
@@ -467,7 +477,8 @@
         "/maitre-chien-entrepot-logistique",
         "/maitre-chien-chantier",
         "/maitre-chien-evenementiel"
-      ]
+      ],
+      "dejaTravaille": true
     },
     {
       "slug": "/maitre-chien-aix-en-provence",
@@ -545,6 +556,9 @@
       "missionsLiees": [
         "/maitre-chien-villa-residence",
         "/maitre-chien-evenementiel"
+      ],
+      "communes": [
+        "Peyrolles-en-Provence"
       ]
     },
     {
@@ -622,6 +636,9 @@
       "missionsLiees": [
         "/maitre-chien-site-industriel",
         "/maitre-chien-entrepot-logistique"
+      ],
+      "communes": [
+        "Eyguières"
       ]
     },
     {
@@ -776,6 +793,12 @@
       "missionsLiees": [
         "/maitre-chien-evenementiel",
         "/maitre-chien-entrepot-logistique"
+      ],
+      "dejaTravaille": true,
+      "communes": [
+        "Beauvoisin",
+        "Bourdic",
+        "Brouzet-lès-Quissac"
       ]
     },
     {
@@ -853,6 +876,11 @@
       "missionsLiees": [
         "/maitre-chien-chantier",
         "/maitre-chien-evenementiel"
+      ],
+      "dejaTravaille": true,
+      "communes": [
+        "Ferrières-les-Verreries",
+        "Sévérac-d'Aveyron"
       ]
     },
     {
@@ -1170,6 +1198,12 @@
         "/maitre-chien-site-industriel",
         "/maitre-chien-entrepot-logistique",
         "/maitre-chien-evenementiel"
+      ],
+      "dejaTravaille": true,
+      "communes": [
+        "Gimont",
+        "L'Isle-Jourdain",
+        "Monferran-Savès"
       ]
     }
   ]

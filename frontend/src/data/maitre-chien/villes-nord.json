@@ -79,6 +79,12 @@
         "/maitre-chien-chantier",
         "/maitre-chien-entrepot-logistique",
         "/maitre-chien-detection-explosifs"
+      ],
+      "dejaTravaille": true,
+      "communes": [
+        "Versailles",
+        "Vémars",
+        "Pont-sur-Yonne"
       ]
     },
     {
@@ -317,7 +323,8 @@
       "missionsLiees": [
         "/maitre-chien-site-industriel",
         "/maitre-chien-evenementiel"
-      ]
+      ],
+      "dejaTravaille": true
     },
     {
       "slug": "/maitre-chien-le-havre",

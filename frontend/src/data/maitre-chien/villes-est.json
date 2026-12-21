@@ -76,7 +76,8 @@
         "/maitre-chien-evenementiel",
         "/maitre-chien-entrepot-logistique",
         "/maitre-chien-detection-explosifs"
-      ]
+      ],
+      "dejaTravaille": true
     },
     {
       "slug": "/maitre-chien-metz",
@@ -393,6 +394,9 @@
       "missionsLiees": [
         "/maitre-chien-villa-residence",
         "/maitre-chien-entrepot-logistique"
+      ],
+      "communes": [
+        "Haulmé"
       ]
     },
     {
@@ -471,6 +475,10 @@
         "/maitre-chien-villa-residence",
         "/maitre-chien-evenementiel",
         "/maitre-chien-entrepot-logistique"
+      ],
+      "dejaTravaille": true,
+      "communes": [
+        "Chevigny-Saint-Sauveur"
       ]
     },
     {

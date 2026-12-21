@@ -77,7 +77,8 @@
         "/maitre-chien-villa-residence",
         "/maitre-chien-site-industriel",
         "/maitre-chien-chantier"
-      ]
+      ],
+      "dejaTravaille": true
     },
     {
       "slug": "/maitre-chien-bayonne-biarritz",
@@ -154,6 +155,10 @@
       "missionsLiees": [
         "/maitre-chien-villa-residence",
         "/maitre-chien-evenementiel"
+      ],
+      "communes": [
+        "Capbreton",
+        "Le Penon"
       ]
     },
     {
@@ -385,7 +390,8 @@
       "missionsLiees": [
         "/maitre-chien-entrepot-logistique",
         "/maitre-chien-chantier"
-      ]
+      ],
+      "dejaTravaille": true
     },
     {
       "slug": "/maitre-chien-nantes",
@@ -463,7 +469,8 @@
         "/maitre-chien-chantier",
         "/maitre-chien-site-industriel",
         "/maitre-chien-evenementiel"
-      ]
+      ],
+      "dejaTravaille": true
     },
     {
       "slug": "/maitre-chien-angers",
@@ -625,6 +632,9 @@
       "missionsLiees": [
         "/maitre-chien-site-industriel",
         "/maitre-chien-evenementiel"
+      ],
+      "communes": [
+        "Argentré-du-Plessis"
       ]
     },
     {
@@ -779,7 +789,8 @@
       "missionsLiees": [
         "/maitre-chien-evenementiel",
         "/maitre-chien-entrepot-logistique"
-      ]
+      ],
+      "dejaTravaille": true
     }
   ]
 }
