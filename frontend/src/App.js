@@ -76,7 +76,8 @@ const homeSchema = [
       ...REGIONS.map((r) => ({ "@type": "AdministrativeArea", "name": r })),
       { "@type": "Country", "name": "France" }
     ],
-    "sameAs": [companyInfo.instagramUrl],
+    "sameAs": [companyInfo.instagramUrl, companyInfo.googleProfileUrl],
+    "hasMap": companyInfo.googleMapsUrl,
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": "Services de sécurité privée",

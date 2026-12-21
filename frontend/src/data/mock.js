@@ -31,6 +31,11 @@ export const companyInfo = {
   // Lien simple vers la carte (aucun contenu Google chargé avant le clic : pas de cookie tiers).
   mapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${STREET}, ${POSTAL_CODE} ${CITY}`)}`,
   instagramUrl: "https://www.instagram.com/mtj.securite.privee/",
+  // Fiche Google de Toulon (profil d'établissement lu le 21/12/2026, appel de Théo vers 14:45) : lien « Partager »,
+  // lien « Demander des avis », et la fiche sur la carte. Aucune note ni aucun nombre d'avis écrits à la main.
+  googleProfileUrl: "https://g.page/r/CfH9UNk_UCGBEBQ",
+  googleReviewUrl: "https://g.page/r/CfH9UNk_UCGBEBM/review",
+  googleMapsUrl: "https://www.google.com/maps?cid=9304806540283280881",
 };
 
 // Adresse postale au format des données structurées (schema.org).

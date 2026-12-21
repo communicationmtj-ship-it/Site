@@ -159,6 +159,15 @@ const SeoPageLayout = ({ data }) => {
               <span className="flex items-center gap-1"><Mail size={14} /> {companyInfo.email}</span>
               <span className="flex items-center gap-1"><MapPin size={14} /> {companyInfo.address}</span>
             </div>
+            {/* Avis Google réels (fiche de Toulon) : liens seulement, jamais de note ni d'étoiles écrites ici. */}
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-6 text-sm">
+              <a href={companyInfo.googleProfileUrl} target="_blank" rel="noopener noreferrer" className="font-semibold underline underline-offset-4 hover:opacity-80" style={{ color: c }} data-testid="seo-avis-google-lire">
+                Lire nos avis Google
+              </a>
+              <a href={companyInfo.googleReviewUrl} target="_blank" rel="noopener noreferrer" className="font-semibold underline underline-offset-4 text-gray-300 hover:opacity-80" data-testid="seo-avis-google-laisser">
+                Laisser un avis
+              </a>
+            </div>
           </div>
 
           {/* Internal Links */}

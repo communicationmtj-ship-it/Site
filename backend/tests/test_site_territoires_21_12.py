@@ -163,3 +163,22 @@ def test_chaque_fichier_de_region_est_importe():
     assert "require.context" not in code
     for f in DONNEES.glob("*.json"):
         assert f"from '../../data/territoires/{f.name}'" in code, f.name
+
+
+def test_avis_google_relies_sans_note_ecrite():
+    """Avis Google réels de la fiche de Toulon (Théo, 21/12/2026 : « Mais on en a plein des avis Google ») :
+    le site relie la fiche (données structurées, pied de page, bloc devis) sans jamais écrire de note ni de nombre."""
+    import json as _json
+    mock = (FRONT / "src" / "data" / "mock.js").read_text(encoding="utf-8")
+    assert 'googleProfileUrl: "https://g.page/r/CfH9UNk_UCGBEBQ"' in mock
+    assert 'googleReviewUrl: "https://g.page/r/CfH9UNk_UCGBEBM/review"' in mock
+    page = (FRONT / "src" / "pages" / "seo" / "SeoPageLayout.jsx").read_text(encoding="utf-8")
+    assert "Lire nos avis Google" in page and "Laisser un avis" in page
+    assert "url: companyInfo.googleProfileUrl," in (FRONT / "src" / "components" / "Footer.jsx").read_text(encoding="utf-8")
+    html = (FRONT / "public" / "index.html").read_text(encoding="utf-8")
+    blocs = [_json.loads(b) for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)]
+    assert any("https://g.page/r/CfH9UNk_UCGBEBQ" in b.get("sameAs", []) for b in blocs)
+    assert any(b.get("hasMap") == "https://www.google.com/maps?cid=9304806540283280881" for b in blocs)
+    for f in [FRONT / "public" / "index.html", FRONT / "src" / "App.js", FRONT / "src" / "pages" / "seo" / "SeoPageLayout.jsx"]:
+        texte = f.read_text(encoding="utf-8")
+        assert "aggregateRating" not in texte and "reviewCount" not in texte and "ratingValue" not in texte, f.name

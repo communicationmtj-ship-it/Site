@@ -223,7 +223,7 @@ const Footer = () => {
             {[
               {
                 name: "MTJ Sécurité Privée — Toulon",
-                url: "https://www.google.com/search?client=safari&hl=fr-fr&kgmid=%2Fg%2F11wbyvpprw&q=MTJ+Sécurité+privée&source=sh/x/loc/act/m4/3",
+                url: companyInfo.googleProfileUrl,
               },
               {
                 name: "MTJ Sécurité Privée — Nîmes",
