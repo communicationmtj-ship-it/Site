@@ -81,10 +81,11 @@ const faqCommune = () => [
 ];
 
 // Pages Nîmes (pilote, 22/12/2026 : « Prépare la structure en attendant, sans inventer de ville ni de
-// référence »). Villes et types de sites donnés par Théo, dans data/interventions-confirmees.json : ils ne sortent
-// que si sa réponse y est recopiée avec ses mots et sa date ; vide, la page reste exactement celle d'aujourd'hui.
-// Pas de titre nouveau (décision du 15/11/2026, gardée par test_site_choix_theo_13_11.py) : deux phrases du site
-// en ligne (« MTJ Sécurité Privée intervient … », « MTJ Sécurité Privée protège … ») ajoutées à l'introduction.
+// référence »). Villes et types de sites prouvés (relevé des sites du logiciel, pièce lue, ou réponse de Théo), dans
+// data/interventions-confirmees.json : ils ne sortent qu'avec leur source et leur date ; vide, la page reste exactement
+// celle d'aujourd'hui. Pas de titre nouveau (décision du 15/11/2026, gardée par test_site_choix_theo_13_11.py) : deux
+// phrases AU PASSÉ ajoutées à l'introduction (22/12/2026 : aucune mission en cours n'est prouvée dans ces communes),
+// « MTJ Sécurité Privée a déjà travaillé à … » et « MTJ Sécurité Privée a protégé … ».
 export const reponseDeTheo = (c) =>
   Boolean(c && c.confirmePar && /^\d{2}\/\d{2}\/\d{4}$/.test(c.date || '')
     && ((c.villes || []).length || (c.typesDeSites || []).length));
@@ -95,8 +96,8 @@ const aLaVille = (v) => (v.startsWith('Le ') ? `au ${v.slice(3)}` : v.startsWith
 export function phrasesConfirmees(c) {
   if (!reponseDeTheo(c)) return '';
   const phrases = [];
-  if ((c.villes || []).length) phrases.push(`MTJ Sécurité Privée intervient ${listeEt(c.villes.map(aLaVille))}.`);
-  if ((c.typesDeSites || []).length) phrases.push(`MTJ Sécurité Privée protège ${listeEt(c.typesDeSites)}.`);
+  if ((c.villes || []).length) phrases.push(`MTJ Sécurité Privée a déjà travaillé ${listeEt(c.villes.map(aLaVille))}.`);
+  if ((c.typesDeSites || []).length) phrases.push(`MTJ Sécurité Privée a protégé ${listeEt(c.typesDeSites)}.`);
   return phrases.join(' ');
 }
 

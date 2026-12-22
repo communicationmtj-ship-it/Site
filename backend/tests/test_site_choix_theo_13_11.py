@@ -276,6 +276,13 @@ def _phrases(texte: str) -> set:
 
 # La seule phrase propre aux pages de villes ajoutées : la ville et son département.
 PHRASES_DE_VILLE = ("MTJ Sécurité Privée intervient à ${ville} et dans ${leDepartement}.",)
+# 22/12/2026 (pages Nîmes, n° 337 et n° 347 ; décision de Théo relayée par le pilote, correction au passé demandée par
+# le pilote local_9d67e24f, tournures demandées par lui) : les deux seules phrases de mission passée admises dans
+# pageLocale.js. Elles ne sortent qu'avec une source et une date (reponseDeTheo), et leurs villes sont limitées au
+# relevé des sites du logiciel par test_site_nimes_22_12.py ; « a déjà travaillé à » est la tournure en ligne depuis
+# le 21/12/2026 sur les pages maître-chien et territoires, limitée au même relevé.
+PHRASES_DU_RELEVE = ("MTJ Sécurité Privée a déjà travaillé ${listeEt(c.villes.map(aLaVille))}.",
+                     "MTJ Sécurité Privée a protégé ${listeEt(c.typesDeSites)}.")
 VILLES_AJOUTEES = ("Montpellier", "Nîmes", "Perpignan", "Marseille", "Avignon", "Lyon", "Grenoble", "Annecy")
 
 
@@ -298,7 +305,7 @@ def _phrases_sans_origine(gabarit_source: str, en_ligne: str) -> list:
             continue  # chemins d'import et adresses des pages
         for phrase in re.split(r"(?<=[.!?])\s+|\\n", litteral):
             phrase = phrase.strip()
-            if not phrase or phrase in PHRASES_DE_VILLE:
+            if not phrase or phrase in PHRASES_DE_VILLE + PHRASES_DU_RELEVE:
                 continue
             marquee = _marques(phrase.replace("${companyInfo.phone}", telephone))
             for ville in VILLES_AJOUTEES:

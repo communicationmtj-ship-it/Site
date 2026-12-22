@@ -68,8 +68,10 @@ def test_les_faits_ne_sortent_qu_avec_la_reponse():
     # Le texte ajouté : les villes et les sites de Théo dans deux phrases du site, rien d'autre.
     bloc = s[s.index("export function phrasesConfirmees"):s.index("/**\n * Données d'une page de ville")]
     phrases = re.findall(r"phrases\.push\(`([^`]*)`\)", bloc)
-    assert phrases == ["MTJ Sécurité Privée intervient ${listeEt(c.villes.map(aLaVille))}.",
-                       "MTJ Sécurité Privée protège ${listeEt(c.typesDeSites)}."]
+    # 22/12/2026 (pilote local_9d67e24f, correction d'exactitude) : au passé, car aucune mission en cours n'est
+    # prouvée dans ces communes. Tournures demandées par le pilote.
+    assert phrases == ["MTJ Sécurité Privée a déjà travaillé ${listeEt(c.villes.map(aLaVille))}.",
+                       "MTJ Sécurité Privée a protégé ${listeEt(c.typesDeSites)}."]
 
 
 def test_les_deux_pages_de_nimes_lisent_la_meme_source():
