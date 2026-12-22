@@ -37,7 +37,8 @@ const LIBELLES = {
 
 const LIENS = {
   // Pages de ville en ligne → la page maître-chien de la même ville
-  '/securite-privee-toulon': ['/maitre-chien-toulon', '/maitre-chien-france'],
+  // 22/12/2026 soir (n° 334) : plus les deux pages maître-chien voisines de Toulon, peu reliées jusqu'ici.
+  '/securite-privee-toulon': ['/maitre-chien-toulon', '/maitre-chien-france', '/maitre-chien-la-seyne-sur-mer', '/maitre-chien-hyeres'],
   '/securite-privee-marseille': ['/maitre-chien-marseille', '/maitre-chien-france'],
   '/securite-privee-lyon': ['/maitre-chien-lyon', '/maitre-chien-france'],
   '/securite-privee-bordeaux': ['/maitre-chien-bordeaux', '/maitre-chien-france'],
@@ -54,7 +55,7 @@ const LIENS = {
   '/grand-deplacement-securite-france': ['/maitre-chien-france', '/maitre-chien-paris', '/maitre-chien-nantes', '/maitre-chien-metz', '/maitre-chien-amiens', '/maitre-chien-dijon', '/maitre-chien-le-mans', '/maitre-chien-poitiers'],
   '/securite-privee-monaco': ['/maitre-chien-france', '/maitre-chien-evenementiel'],
   '/securite-privee-cannes': ['/maitre-chien-france', '/maitre-chien-evenementiel'],
-  '/securite-privee-saint-tropez': ['/maitre-chien-france', '/maitre-chien-villa-residence'],
+  '/securite-privee-saint-tropez': ['/maitre-chien-france', '/maitre-chien-villa-residence', '/maitre-chien-hyeres', '/maitre-chien-draguignan'],
   '/securite-privee-var': ['/maitre-chien-france', '/maitre-chien-toulon', '/maitre-chien-hyeres', '/maitre-chien-la-seyne-sur-mer', '/maitre-chien-draguignan', '/maitre-chien-brignoles'],
   // Pages de service → la page maître-chien du même type de mission
   // 22/12/2026 (plan de 2 mois) : plus les pages maître-chien des villes visées en premier (Toulon, Nîmes,
@@ -67,12 +68,30 @@ const LIENS = {
   '/securite-residentielle': ['/maitre-chien-villa-residence'],
 };
 
+// Pages du secteur de Saint-Tropez (Var, lot 1) → la page nationale et les pages maître-chien du Var qui
+// couvrent ce secteur, Hyères et Draguignan (22/12/2026 soir, n° 334). Aucune page maître-chien n'existe dans
+// les Alpes-Maritimes : leurs pages gardent la page nationale.
+const PAGES_VAR_LOT1 = [
+  '/securite-privee-saint-tropez',
+  '/securite-privee-sainte-maxime',
+  '/securite-privee-cogolin',
+  '/securite-privee-grimaud-port-grimaud',
+  '/securite-privee-ramatuelle',
+  '/securite-privee-la-croix-valmer',
+  '/securite-privee-cavalaire-sur-mer',
+  '/securite-privee-roquebrune-sur-argens',
+  '/securite-privee-golfe-de-saint-tropez-arriere-pays',
+  '/securite-privee-frejus-saint-raphael',
+];
+const LIENS_VAR = ['/maitre-chien-france', '/maitre-chien-hyeres', '/maitre-chien-draguignan'];
+
 // Les autres pages de commune du lot 1 mènent à la page nationale.
 const PAR_DEFAUT_COMMUNES = ['/maitre-chien-france'];
 
 export function liensMaitreChien(slug) {
   if (!slug) return [];
   let cibles = LIENS[slug];
+  if (!cibles && PAGES_VAR_LOT1.includes(slug)) cibles = LIENS_VAR;
   if (!cibles && slug.startsWith('/securite-privee-')) cibles = PAR_DEFAUT_COMMUNES;
   return (cibles || []).map((href) => ({ href, label: LIBELLES[href] }));
 }
