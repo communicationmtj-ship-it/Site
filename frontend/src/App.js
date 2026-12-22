@@ -31,6 +31,8 @@ const AgentSecuritePage = lazy(() => import("./pages/seo/AgentSecuritePage"));
 const CynophilePage = lazy(() => import("./pages/seo/CynophilePage"));
 const CynodexPage = lazy(() => import("./pages/seo/CynodexPage"));
 const SsiapPage = lazy(() => import("./pages/seo/SsiapPage"));
+// 22/12/2026 (plan de 2 mois du référencement) : sécurité incendie à Toulon et dans le Var.
+const SsiapToulonPage = lazy(() => import("./pages/seo/SsiapToulonPage"));
 const EvenementielPage = lazy(() => import("./pages/seo/EvenementielPage"));
 const SurveillanceChantierPage = lazy(() => import("./pages/seo/SurveillanceChantierPage"));
 const ToulonPage = lazy(() => import("./pages/seo/ToulonPage"));
@@ -211,6 +213,7 @@ export function AppContenu() {
           <Route path="/securite-cynophile-maitre-chien" element={<CynophilePage />} />
           <Route path="/detection-explosifs-cynodex" element={<CynodexPage />} />
           <Route path="/ssiap-securite-incendie" element={<SsiapPage />} />
+          <Route path="/securite-incendie-ssiap-toulon" element={<SsiapToulonPage />} />
           <Route path="/securite-evenementielle" element={<EvenementielPage />} />
           <Route path="/surveillance-chantier-site" element={<SurveillanceChantierPage />} />
           <Route path="/securite-sites-industriels-commerciaux" element={<SitesIndustrielsPage />} />

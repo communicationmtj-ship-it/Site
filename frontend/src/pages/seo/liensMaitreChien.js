@@ -57,7 +57,9 @@ const LIENS = {
   '/securite-privee-saint-tropez': ['/maitre-chien-france', '/maitre-chien-villa-residence'],
   '/securite-privee-var': ['/maitre-chien-france', '/maitre-chien-toulon', '/maitre-chien-hyeres', '/maitre-chien-la-seyne-sur-mer', '/maitre-chien-draguignan', '/maitre-chien-brignoles'],
   // Pages de service → la page maître-chien du même type de mission
-  '/securite-cynophile-maitre-chien': ['/maitre-chien-france', '/maitre-chien-chantier', '/maitre-chien-evenementiel', '/maitre-chien-site-industriel', '/maitre-chien-entrepot-logistique', '/maitre-chien-villa-residence', '/maitre-chien-detection-explosifs'],
+  // 22/12/2026 (plan de 2 mois) : plus les pages maître-chien des villes visées en premier (Toulon, Nîmes,
+  // Marseille, Montpellier), où la page cynophile nationale n'envoyait pas encore.
+  '/securite-cynophile-maitre-chien': ['/maitre-chien-france', '/maitre-chien-chantier', '/maitre-chien-evenementiel', '/maitre-chien-site-industriel', '/maitre-chien-entrepot-logistique', '/maitre-chien-villa-residence', '/maitre-chien-detection-explosifs', '/maitre-chien-toulon', '/maitre-chien-nimes', '/maitre-chien-marseille', '/maitre-chien-montpellier'],
   '/detection-explosifs-cynodex': ['/maitre-chien-detection-explosifs', '/maitre-chien-france'],
   '/surveillance-chantier-site': ['/maitre-chien-chantier'],
   '/securite-evenementielle': ['/maitre-chien-evenementiel'],

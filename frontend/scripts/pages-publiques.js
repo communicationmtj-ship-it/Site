@@ -23,6 +23,7 @@ const PAGES = [
   ["/securite-cynophile-maitre-chien", "0.9", "monthly"],
   ["/detection-explosifs-cynodex", "0.9", "monthly"],
   ["/ssiap-securite-incendie", "0.9", "monthly"],
+  ["/securite-incendie-ssiap-toulon", "0.8", "monthly"],
   ["/securite-evenementielle", "0.9", "monthly"],
   ["/surveillance-chantier-site", "0.9", "monthly"],
   ["/securite-sites-industriels-commerciaux", "0.9", "monthly"],

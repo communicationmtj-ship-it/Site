@@ -92,6 +92,8 @@ const data = {
     { href: '/securite-privee-toulon', label: 'Sécurité privée à Toulon' },
     { href: '/securite-privee-nice-monaco', label: 'Sécurité privée Nice & Monaco' },
     { href: '/securite-privee-toulouse', label: 'Sécurité privée à Toulouse' },
+    // 22/12/2026 (plan de 2 mois) : vers la page de la sécurité incendie à Toulon.
+    { href: '/securite-incendie-ssiap-toulon', label: 'Sécurité incendie SSIAP à Toulon et dans le Var' },
   ]
 };
 

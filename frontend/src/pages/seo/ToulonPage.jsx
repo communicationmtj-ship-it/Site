@@ -89,6 +89,8 @@ const data = {
     { href: '/ssiap-securite-incendie', label: 'SSIAP — Sécurité incendie' },
     { href: '/securite-privee-var', label: 'Sécurité privée dans tout le Var' },
     { href: '/securite-privee-saint-tropez', label: 'Sécurité cynophile à Saint-Tropez' },
+    // 22/12/2026 (plan de 2 mois) : vers la page de la sécurité incendie à Toulon.
+    { href: '/securite-incendie-ssiap-toulon', label: 'Sécurité incendie SSIAP à Toulon' },
   ]
 };
 

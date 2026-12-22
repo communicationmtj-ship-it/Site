@@ -67,7 +67,34 @@ const data = {
           content: 'Nos maîtres-chiens CYNODEX protègent les infrastructures critiques : centres commerciaux, gares, aéroports, sites militaires, installations nucléaires et bâtiments gouvernementaux. La détection canine offre une couche de sécurité complémentaire aux dispositifs technologiques existants (portiques, scanners, caméras).'
         }
       ]
+    },
+    // 22/12/2026 (plan de 2 mois, recherche « détection d'explosifs ») : partie ajoutée, chaque règle lue sur une
+    // source officielle (relevé du 22/12/2026), listée dans « Sources officielles » ; le texte au-dessus est
+    // inchangé. CYNODEX reste la certification du maître-chien et de son chien, jamais une « unité ».
+    {
+      h2: 'Détection d\'explosifs par chien : le cadre à connaître',
+      intro: 'La cyno-détection d\'explosifs par une entreprise privée est prévue par l\'article L. 613-7-1 A du code de la sécurité intérieure, issu de la loi du 25 mai 2021, et contrôlée par le Conseil national des activités privées de sécurité (CNAPS).',
+      subsections: [
+        {
+          h3: 'Une certification renouvelée chaque année',
+          content: 'La certification CYNODEX est délivrée par le centre national de certification CYNODEX du ministère de l\'Intérieur, et non par le CNAPS. Elle vaut un an et se renouvelle. Elle est exigée depuis le 1er janvier 2023 dans les transports et depuis le 1er avril 2024 dans les autres domaines ; depuis cette date, la carte professionnelle du maître-chien porte deux mentions : surveillance humaine et cyno-détection d\'explosifs.'
+        },
+        {
+          h3: 'Une mission déclarée et bornée',
+          content: 'Chaque mission se déroule dans un lieu et pour une durée déterminés, après une déclaration préalable de l\'entreprise au préfet. La détection ne s\'exerce jamais sur des personnes : le chien ne recherche que des explosifs, sans palpation ni fouille de bagages menée en même temps. Un chien n\'a qu\'un seul maître, et un maître conduit deux chiens au plus.'
+        },
+        {
+          h3: 'Un entraînement suivi et contrôlé',
+          content: 'Le maître-chien et son chien suivent un entraînement régulier de 4 heures par mois, consigné dans un carnet. Le ministre de l\'Intérieur peut suspendre ou retirer la certification. Avant de signer, demandez la carte professionnelle et la certification en cours de validité du maître-chien affecté à votre mission : notre guide pour choisir une société de maître-chien détaille ces vérifications.'
+        }
+      ]
     }
+  ],
+  verifie: '22/12/2026',
+  sources: [
+    { titre: 'CNAPS : fiche pratique « Activité de cyno-détection d\'explosifs »', url: "https://cnaps.interieur.gouv.fr/content/download/5233/43468/file/Fiche%20pratique%20-%20Activit%C3%A9%20de%20cyno-d%C3%A9tection%20d'explosifs.pdf" },
+    { titre: 'Ministère de l\'Intérieur : le dispositif CYNODEX', url: 'https://masecurite.interieur.gouv.fr/media/1209/download/Dispositif%20Cynodex.pdf' },
+    { titre: 'CNAPS : référentiel de contrôle « Agent cynophile » (juillet 2024)', url: 'https://www.cnaps.interieur.gouv.fr/content/download/5418/44615/file/R%C3%A9f%C3%A9rentiel%20de%20contr%C3%B4le%20-%20Agent%20cynophile.pdf' },
   ],
 
   faq: [
@@ -94,6 +121,9 @@ const data = {
     { href: '/securite-privee-toulon', label: 'Sécurité privée à Toulon' },
     { href: '/securite-privee-nice-monaco', label: 'Sécurité privée Nice & Monaco' },
     { href: '/securite-privee-toulouse', label: 'Sécurité privée à Toulouse' },
+    // 22/12/2026 : la page du Var sort 1re sur « société cynophile détection explosifs Var » (relevé du jour).
+    { href: '/securite-privee-var', label: 'Sécurité privée dans le Var' },
+    { href: '/guide-choisir-societe-maitre-chien', label: 'Guide : choisir une société de maître-chien' },
   ]
 };
 

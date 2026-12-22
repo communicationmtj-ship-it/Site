@@ -6,7 +6,7 @@ import Footer from '../../components/Footer';
 import SeoHead from '../../components/SeoHead';
 import FloatingCTA from '../../components/FloatingCTA';
 import { safeJsonLd } from '../../utils/safeJsonLd';
-import { companyInfo, cnapsCompanies, postalAddressSchema } from '../../data/mock';
+import { companyInfo, cnapsCompanies } from '../../data/mock';
 import { ZONE_DESSERVIE } from '../../data/perimetre';
 import { liensMaitreChien } from './liensMaitreChien';
 import { liensGuides } from './liensGuides';
@@ -222,29 +222,31 @@ const SeoPageLayout = ({ data }) => {
             { "@type": "ListItem", "position": data.breadcrumbParent ? 3 : 2, "name": data.breadcrumbCurrent, "item": `https://mtj-securite-privee.fr${data.slug}` }
           ]
         })}} />
-        {/* LocalBusiness Schema.org */}
+        {/* LocalBusiness Schema.org : seulement pour une société du groupe.
+            22/12/2026 (référencement, plan de 2 mois) : pour MTJ Sécurité Privée, l'établissement est déjà décrit
+            une seule fois, à Toulon, dans index.html (présent sur toutes les pages). Le second bloc, qui portait le
+            même identifiant avec la description de la page (« MTJ Sécurité Privée à Nîmes… »), a fait écrire à
+            l'IA de Google « basée à Nîmes » (relevé du 22/12/2026). La zone desservie reste dans le bloc Service. */}
+        {!estSocieteDefaut ? (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd({
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
-          // 21/12/2026 (référencement) : une seule entreprise pour Google, la même que l'accueil (index.html).
-          ...(estSocieteDefaut ? { "@id": "https://mtj-securite-privee.fr/#localbusiness" } : {}),
           "name": societe.nom,
           "description": data.metaDescription,
-          "url": estSocieteDefaut ? "https://mtj-securite-privee.fr/" : `https://mtj-securite-privee.fr${data.slug}`,
+          "url": `https://mtj-securite-privee.fr${data.slug}`,
           "telephone": companyInfo.phoneIntl,
           "email": companyInfo.email,
-          "address": estSocieteDefaut
-            ? postalAddressSchema
+          "address":
             // 15/11/2026 (relecture, site-17) : aucune ville déclarée à Google pour une société du groupe
             // tant que son Kbis n'est pas lu ; le pays seul.
-            : (societe.ville
+            (societe.ville
               ? { "@type": "PostalAddress", "addressLocality": societe.ville, "addressCountry": "FR" }
               : { "@type": "PostalAddress", "addressCountry": "FR" }),
-          ...(estSocieteDefaut ? { "geo": { "@type": "GeoCoordinates", "latitude": 43.1242, "longitude": 5.9280 } } : {}),
           "areaServed": data.areaServed || ZONE_DESSERVIE,
           "priceRange": "$$",
           "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59" }
         })}} />
+        ) : null}
         {/* Une page guide est un article (auteur et éditeur : MTJ Sécurité Privée), pas une prestation. */}
         {data.article ? (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd({

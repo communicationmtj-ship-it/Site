@@ -196,6 +196,7 @@ async def sitemap():
         {"loc": "/securite-cynophile-maitre-chien", "priority": "0.9", "changefreq": "monthly"},
         {"loc": "/detection-explosifs-cynodex", "priority": "0.9", "changefreq": "monthly"},
         {"loc": "/ssiap-securite-incendie", "priority": "0.9", "changefreq": "monthly"},
+        {"loc": "/securite-incendie-ssiap-toulon", "priority": "0.8", "changefreq": "monthly"},
         {"loc": "/securite-evenementielle", "priority": "0.9", "changefreq": "monthly"},
         {"loc": "/surveillance-chantier-site", "priority": "0.9", "changefreq": "monthly"},
         {"loc": "/securite-sites-industriels-commerciaux", "priority": "0.9", "changefreq": "monthly"},
