@@ -80,3 +80,16 @@ def test_les_deux_pages_de_nimes_lisent_la_meme_source():
     assert "import confirmees from '../../data/interventions-confirmees.json';" in mc
     assert "const CONFIRMES_PAR_SLUG = { '/maitre-chien-nimes': confirmees.nimes };" in mc
     assert "const faits = faitsConfirmes(p);" in mc and "if (faits) phrases.push(faits);" in mc
+
+
+def test_les_villes_de_nimes_viennent_du_releve_du_logiciel():
+    """Décision de Théo du 22/12/2026 (relayée par le pilote) : les faits de Nîmes sont choisis d'après des données
+    prouvées. Une ville n'entre que si elle est dans le relevé des sites du logiciel (photo du 09/10/2026), le même
+    qui fonde « a déjà travaillé à » sur les pages régions et départements."""
+    from test_site_territoires_21_12 import RELEVE
+
+    for cle, c in _donnees().items():
+        if cle.startswith("_"):
+            continue
+        hors = [v for v in c["villes"] if v not in RELEVE]
+        assert not hors, f"{cle} : villes hors du relevé du logiciel : {hors}"

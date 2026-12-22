@@ -1,9 +1,15 @@
 {
-  "_regle": "Pages Nîmes (n° 337 et n° 347, 22/12/2026). Une ville ou un type de site n'entre ici qu'avec la réponse de Théo : ses mots exacts dans « confirmePar » et la date dans « date » (JJ/MM/AAAA). Vide = rien ne s'affiche sur le site. Chaque type de site s'écrit avec son article (« les entrepôts logistiques »), car la page dit « MTJ Sécurité Privée protège … ». Aucun client, aucune référence, aucun délai, aucun chiffre.",
+  "_regle": "Pages Nîmes (n° 337 et n° 347, 22/12/2026). Une ville ou un type de site n'entre ici que s'il est prouvé : relevé des sites du logiciel, pièce lue, ou réponse de Théo. « confirmePar » dit d'où vient le fait, « date » quand il a été retenu (JJ/MM/AAAA). Vide = rien ne s'affiche sur le site. Chaque type de site s'écrit avec son article (« les entrepôts logistiques »), car la page dit « MTJ Sécurité Privée protège … ». Aucun client, aucune référence, aucun délai, aucun chiffre.",
   "nimes": {
-    "villes": [],
-    "typesDeSites": [],
-    "confirmePar": "",
-    "date": ""
+    "villes": [
+      "Beauvoisin",
+      "Bourdic",
+      "Brouzet-lès-Quissac"
+    ],
+    "typesDeSites": [
+      "des fêtes votives"
+    ],
+    "confirmePar": "décision de Théo du 22/12/2026, relayée par le pilote : faits choisis d'après le relevé des sites du logiciel et les factures lues",
+    "date": "22/12/2026"
   }
 }
