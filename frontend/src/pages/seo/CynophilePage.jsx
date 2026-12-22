@@ -13,8 +13,8 @@ import { companyInfo } from '../../data/mock';
 const data = {
   slug: '/securite-cynophile-maitre-chien',
   themeColor: '#AC8631',
-  metaTitle: 'Sécurité Cynophile & Maître-Chien | MTJ Sécurité Privée Toulon',
-  metaDescription: 'MTJ Sécurité Privée propose des équipes cynophiles (maître-chien) d\'intervention de Bordeaux à Nice jusqu\'à Annecy. Patrouilles, surveillance renforcée et sécurisation de sites. Devis gratuit.',
+  metaTitle: 'Sécurité cynophile pour sites et événements | MTJ Sécurité Privée',
+  metaDescription: 'Sécurité cynophile : agents maître-chien pour vos sites et événements, de Bordeaux à Nice jusqu\'à Annecy et partout en France. Devis gratuit.',
   breadcrumbCurrent: 'Sécurité cynophile',
   areaServed: ZONE_DESSERVIE,
 
@@ -67,7 +67,33 @@ const data = {
           content: 'C\'est une solution particulièrement adaptée aux sites étendus ou aux missions nocturnes.'
         }
       ]
+    },
+    // 22/12/2026 (n° 342, recherche « sécurité cynophile ») : partie ajoutée, chaque règle lue ce jour sur une source
+    // officielle (relevé du 22/12/2026), listée dans « Sources officielles » ; le texte au-dessus est inchangé.
+    {
+      h2: 'Sécurité cynophile : le cadre à connaître',
+      intro: 'La sécurité cynophile est une activité réglementée, contrôlée par le Conseil national des activités privées de sécurité (CNAPS).',
+      subsections: [
+        {
+          h3: 'Une carte propre au maître-chien',
+          content: 'Pour le CNAPS, le travail avec un chien est une activité à part : l\'agent détient la carte « surveillance humaine ou gardiennage avec l\'usage d\'un chien », qui porte le numéro d\'identification de chacun des chiens qu\'il peut employer. Une carte de surveillance seule ne suffit pas.'
+        },
+        {
+          h3: 'L\'usage du chien',
+          content: 'Le chien reste en présence immédiate et continue de son maître, et il est tenu en laisse dans les lieux publics ou ouverts au public. Les chiens de première catégorie sont exclus de ce métier. L\'accord de branche du 26 septembre 2016 décrit l\'usage du chien comme préventif et dissuasif.'
+        },
+        {
+          h3: 'Vérifier une société avant de signer',
+          content: 'Le portail public de consultation des titres du CNAPS, ouvert sans compte, permet de vérifier l\'autorisation d\'une entreprise et la carte d\'un agent. Notre guide pour choisir une société de maître-chien détaille les points à contrôler, et notre page sur la réglementation réunit les textes.'
+        }
+      ]
     }
+  ],
+  verifie: '22/12/2026',
+  sources: [
+    { titre: 'CNAPS : exercer le métier d\'agent de sécurité privée', url: 'https://cnaps.interieur.gouv.fr/Demarches-en-ligne/Vous-etes-un-particulier/Exercer-le-metier-d-agent-de-securite-privee' },
+    { titre: 'CNAPS : référentiel de contrôle « Agent cynophile » (juillet 2024)', url: 'https://www.cnaps.interieur.gouv.fr/content/download/5418/44615/file/R%C3%A9f%C3%A9rentiel%20de%20contr%C3%B4le%20-%20Agent%20cynophile.pdf' },
+    { titre: 'CNAPS : portail public de consultation des titres', url: 'https://espace-consultation.cnaps.interieur.gouv.fr/annuaire/app/annuaire-public' },
   ],
 
   faq: [

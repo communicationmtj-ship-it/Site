@@ -11,7 +11,7 @@ import SeoPageLayout from './SeoPageLayout';
 const data = {
   slug: '/detection-explosifs-cynodex',
   themeColor: '#AC8631',
-  metaTitle: 'Détection d\'Explosifs CYNODEX | Maître-Chien | MTJ Sécurité Privée',
+  metaTitle: 'Détection d\'explosifs par chien : CYNODEX | MTJ Sécurité Privée',
   metaDescription: 'Maîtres-chiens diplômés CYNODEX, spécialisés en détection d\'explosifs avec chiens entraînés. MTJ Sécurité Privée intervient de Bordeaux à Nice jusqu\'à Annecy pour sécuriser événements et sites sensibles.',
   breadcrumbCurrent: 'CYNODEX - Détection d\'explosifs',
   areaServed: 'France entière',

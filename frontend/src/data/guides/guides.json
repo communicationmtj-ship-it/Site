@@ -1,0 +1,725 @@
+{
+  "_note": "Pages guide et métiers (n° 342, appel de Théo du 22/12/2026 relayé par le pilote). Chaque règle vient du relevé officiel du 22/12/2026 (faits CONFIRMÉS seulement, sur cnaps.interieur.gouv.fr, masecurite.interieur.gouv.fr, francecompetences.fr). Légifrance n'a pas pu être lu ce jour-là : il n'est pas cité comme source. Garde : backend/tests/test_site_guides_metiers_22_12.py.",
+  "verifie": "22/12/2026",
+  "publie": "2026-12-22",
+  "modifie": "2026-12-22",
+  "parents": {
+    "/securite-cynophile-maitre-chien": { "fil": "Sécurité cynophile" }
+  },
+  "pages": [
+    {
+      "slug": "/guide-choisir-societe-maitre-chien",
+      "role": "guide",
+      "parent": "/securite-cynophile-maitre-chien",
+      "titre": "Choisir sa société de maître-chien | MTJ Sécurité Privée",
+      "description": "Autorisation du CNAPS, carte de chaque agent, chien inscrit, sous-traitance : les points à vérifier avant de confier un site à une société de maître-chien.",
+      "h1": "Choisir une société de maître-chien : les points à vérifier",
+      "fil": "Choisir une société de maître-chien",
+      "intro": [
+        "Confier la surveillance d'un site à un maître-chien, c'est confier un homme et un animal à une entreprise. Avant de signer, quelques vérifications suffisent pour savoir si cette entreprise a le droit d'exercer, si ses agents ont la bonne carte et si le chien prévu est bien le leur aux yeux de la loi.",
+        "Ce guide reprend ce que demande le Conseil national des activités privées de sécurité (CNAPS), l'autorité qui autorise les entreprises et délivre les cartes des agents. Chaque règle renvoie à sa source officielle, en bas de page."
+      ],
+      "parties": [
+        {
+          "h2": "L'entreprise : une autorisation d'exercer délivrée par le CNAPS",
+          "intro": "Une société de sécurité privée n'a pas le droit de travailler sans autorisation. C'est le premier point à contrôler.",
+          "items": [
+            {
+              "h3": "Rien avant l'autorisation",
+              "texte": "Le CNAPS exige une autorisation d'exercer avant tout démarrage d'activité. Il rappelle qu'une entreprise n'a le droit ni de démarcher, ni de signer un contrat, ni de commencer une prestation tant qu'elle n'a pas obtenu ses autorisations. Avec le système Dracar Ultimate, l'autorisation est accordée activité par activité, sans limite de durée, et chaque établissement secondaire doit avoir la sienne."
+            },
+            {
+              "h3": "Des dirigeants agréés",
+              "texte": "Personne ne peut diriger, gérer ou être associé d'une entreprise de sécurité privée sans un agrément dirigeant, valable cinq ans. Le CNAPS conseille au client de vérifier l'agrément des dirigeants qui figurent sur l'extrait Kbis de la société."
+            },
+            {
+              "h3": "Une entreprise qui ne fait que de la sécurité",
+              "texte": "La loi réserve ces entreprises à la sécurité privée : elles ne peuvent exercer aucune activité sans lien avec elle. Leur dossier d'autorisation comprend aussi une attestation d'assurance professionnelle en cours de validité, que vous pouvez demander."
+            }
+          ]
+        },
+        {
+          "h2": "Les agents : une carte professionnelle avec la mention cynophile",
+          "items": [
+            {
+              "h3": "Une carte propre au travail avec un chien",
+              "texte": "Chaque agent doit détenir une carte professionnelle du CNAPS. Pour le maître-chien, c'est la carte de l'activité « surveillance humaine ou gardiennage avec l'usage d'un chien ». Une simple carte de surveillance ne suffit pas : l'agent qui veut travailler avec un chien doit demander une carte distincte."
+            },
+            {
+              "h3": "Le chien figure sur la carte",
+              "texte": "Selon le CNAPS, la carte d'un agent cynophile mentionne sa spécialité et le numéro d'identification de chaque chien qu'il est autorisé à employer, c'est-à-dire le numéro du fichier national d'identification des chiens (tatouage ou puce). Si le chien présent sur votre site n'est pas inscrit sur la carte de son maître, il n'est pas autorisé pour cette mission."
+            },
+            {
+              "h3": "La copie des cartes",
+              "texte": "Le CNAPS recommande au client de demander la copie de la carte professionnelle des agents mis à sa disposition. De son côté, l'employeur doit contrôler la validité des cartes de ses salariés au moins une fois par mois."
+            }
+          ]
+        },
+        {
+          "h2": "Vérifier vous-même, en ligne et sans compte",
+          "intro": "Le CNAPS publie un portail de consultation des titres, ouvert à tous.",
+          "items": [
+            {
+              "h3": "Une entreprise",
+              "texte": "Recherchez la société par son nom : le portail indique si elle est autorisée et si ses dirigeants sont agréés. Pour le CNAPS, seule l'impression horodatée de cette page fait foi. Imprimez-la et gardez-la avec le contrat."
+            },
+            {
+              "h3": "Un agent",
+              "texte": "La vérification d'une carte demande deux données : le nom de l'agent et son NUB, les sept derniers chiffres du numéro de carte. Demandez-les à la société avant le début de la mission, pour chaque maître-chien prévu."
+            }
+          ]
+        },
+        {
+          "h2": "Le chien sur votre site : les règles à connaître",
+          "items": [
+            {
+              "h3": "Toujours avec son maître",
+              "texte": "Le CNAPS cite deux obligations du code de la sécurité intérieure pour le maître-chien : le chien reste en présence immédiate et continue de l'agent, et il est tenu en laisse dans les lieux publics ou ouverts au public."
+            },
+            {
+              "h3": "Quels chiens",
+              "texte": "D'après le code rural et l'accord de branche cités par le CNAPS, un agent cynophile ne peut pas employer de chien de première catégorie, dit d'attaque. Les chiens de deuxième catégorie, de garde et de défense, sont admis. Le même accord décrit l'usage du chien comme purement préventif et dissuasif."
+            },
+            {
+              "h3": "Le respect de l'animal",
+              "texte": "Le code de déontologie de la profession interdit tout mauvais traitement et impose un chien tenu dans un état de soin et de propreté correct. Le CNAPS a déjà retiré la carte professionnelle d'une agente condamnée pour maltraitance animale."
+            }
+          ]
+        },
+        {
+          "h2": "Sous-traitance : ce que votre contrat doit prévoir",
+          "items": [
+            {
+              "h3": "La clause de transparence",
+              "texte": "Tout contrat entre une entreprise de sécurité et son client doit contenir une clause dite « de transparence », qui indique si la sous-traitance est envisagée ou non. Si l'entreprise veut sous-traiter après la signature, elle doit obtenir votre accord préalable."
+            },
+            {
+              "h3": "Une chaîne courte",
+              "texte": "En surveillance humaine et en gardiennage, l'entreprise qui signe ne peut sous-traiter qu'une partie de la prestation, et la chaîne s'arrête au deuxième rang. Chaque contrat de sous-traitance nomme toutes les entreprises de la chaîne."
+            }
+          ]
+        },
+        {
+          "h2": "Détection d'explosifs : une certification en plus",
+          "items": [
+            {
+              "h3": "Vérifier la certification CYNODEX",
+              "texte": "Pour rechercher des explosifs avec un chien, la carte de l'agent doit porter deux mentions : surveillance humaine et cyno-détection d'explosifs. L'équipe doit aussi obtenir la certification du centre national CYNODEX du ministère de l'Intérieur. Cette certification vaut un an et se renouvelle. Chaque mission est déclarée à l'avance au préfet, et la détection ne s'exerce jamais sur des personnes."
+            }
+          ]
+        },
+        {
+          "h2": "Les questions à poser avant de signer",
+          "items": [
+            {
+              "h3": "Notre liste de contrôle",
+              "texte": "Une société sérieuse répond à ces questions par écrit.",
+              "liste": [
+                "Pouvez-vous me donner votre numéro d'autorisation d'exercer du CNAPS ?",
+                "Vos dirigeants sont-ils agréés, et lesquels figurent au Kbis ?",
+                "Pouvez-vous me transmettre la copie des cartes des maîtres-chiens prévus, avec la mention cynophile ?",
+                "Le chien prévu est-il inscrit sur la carte de son maître ?",
+                "La mission sera-t-elle sous-traitée, en tout ou en partie, et à qui ?",
+                "Pouvez-vous fournir votre attestation d'assurance professionnelle en cours de validité ?",
+                "Pour la détection d'explosifs : l'équipe a-t-elle sa certification CYNODEX à jour ?"
+              ]
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Comment savoir si une société de maître-chien est autorisée ?",
+          "r": "Cherchez-la sur le portail public de consultation des titres du CNAPS, accessible sans compte. Il affiche l'autorisation de l'entreprise et l'agrément de ses dirigeants. Imprimez la page : selon le CNAPS, seule l'impression horodatée fait foi."
+        },
+        {
+          "q": "Le client risque-t-il quelque chose si l'agent n'a pas la bonne carte ?",
+          "r": "Oui. Le CNAPS rappelle que la coresponsabilité pénale du donneur d'ordre peut être retenue. Vérifier l'entreprise et demander la copie des cartes avant la mission vous protège."
+        },
+        {
+          "q": "Une société peut-elle sous-traiter ma mission sans me le dire ?",
+          "r": "Non. Le contrat doit dire si la sous-traitance est envisagée. Après la signature, elle demande votre accord préalable, et elle ne peut porter que sur une partie de la prestation de surveillance."
+        },
+        {
+          "q": "Faut-il une autorisation de plus pour une mission sur la voie publique ?",
+          "r": "Oui. En plus de son autorisation d'exercer, l'entreprise doit obtenir au préalable une autorisation du préfet pour intervenir sur la voie publique, rappelle le CNAPS."
+        }
+      ],
+      "conclusion": "Autorisation de l'entreprise, carte de chaque agent avec la mention cynophile, chien inscrit, conditions de sous-traitance : ces quatre points se vérifient avant la première ronde. Pour comprendre le cadre complet, lisez notre page sur la réglementation du maître-chien. Pour une mission, demandez un devis à MTJ Sécurité Privée.",
+      "liens": [
+        { "href": "/securite-cynophile-maitre-chien", "label": "Sécurité cynophile : nos prestations" },
+        { "href": "/maitre-chien-france", "label": "Maître-chien partout en France" },
+        { "href": "/reglementation-maitre-chien-securite-privee", "label": "La réglementation du maître-chien" },
+        { "href": "/detection-explosifs-cynodex", "label": "Détection d'explosifs CYNODEX" },
+        { "href": "/devis", "label": "Demander un devis" }
+      ],
+      "sources": [
+        { "titre": "CNAPS : vous souhaitez acheter une prestation de sécurité privée", "url": "https://cnaps.interieur.gouv.fr/Vos-demarches/Vous-souhaitez-acheter-une-prestation-de-securite-privee/Vous-souhaitez-acheter-une-prestation-de-securite-privee" },
+        { "titre": "CNAPS : agréer votre entreprise de sécurité privée", "url": "https://cnaps.interieur.gouv.fr/Demarches-en-ligne/Vous-etes-une-entreprise/Agreer-votre-entreprise-de-securite-privee" },
+        { "titre": "CNAPS : questions sur les dirigeants et les entreprises", "url": "https://cnaps.interieur.gouv.fr/FAQ/Dirigeants-et-entreprises" },
+        { "titre": "CNAPS : exercer le métier d'agent de sécurité privée", "url": "https://cnaps.interieur.gouv.fr/Demarches-en-ligne/Vous-etes-un-particulier/Exercer-le-metier-d-agent-de-securite-privee" },
+        { "titre": "CNAPS : référentiel de contrôle « Agent cynophile » (juillet 2024)", "url": "https://www.cnaps.interieur.gouv.fr/content/download/5418/44615/file/R%C3%A9f%C3%A9rentiel%20de%20contr%C3%B4le%20-%20Agent%20cynophile.pdf" },
+        { "titre": "CNAPS : référentiel de contrôle « Sous-traitance » (juin 2024)", "url": "https://cnaps.interieur.gouv.fr/contenu/telechargement/5417/44611/file/R%C3%A9f%C3%A9rentiel%20de%20contr%C3%B4le%20-%20Sous-traitance.pdf" },
+        { "titre": "CNAPS : portail public de consultation des titres", "url": "https://espace-consultation.cnaps.interieur.gouv.fr/annuaire/app/annuaire-public" },
+        { "titre": "CNAPS : questions sur Dracar Ultimate (vérification des cartes)", "url": "https://cnaps.interieur.gouv.fr/FAQ/DRACAR-ULTIMATE" },
+        { "titre": "CNAPS : maltraitance animale, retrait de carte d'une agente cynophile", "url": "https://cnaps.interieur.gouv.fr/Actualites/Maltraitance-animale-le-CNAPS-retire-sa-carte-professionnelle-a-une-agente-cynophile" },
+        { "titre": "Ministère de l'Intérieur : dispositif CYNODEX", "url": "https://masecurite.interieur.gouv.fr/media/1209/download/Dispositif%20Cynodex.pdf" }
+      ]
+    },
+    {
+      "slug": "/reglementation-maitre-chien-securite-privee",
+      "role": "guide",
+      "parent": "/securite-cynophile-maitre-chien",
+      "titre": "Maître-chien : ce que dit la réglementation | MTJ Sécurité Privée",
+      "description": "Carte professionnelle, chien inscrit, laisse, catégories, stages de renouvellement, CYNODEX : les règles du maître-chien en sécurité privée, sources à l'appui.",
+      "h1": "La réglementation du maître-chien en sécurité privée",
+      "fil": "Réglementation du maître-chien",
+      "intro": [
+        "Le maître-chien de la sécurité privée exerce un métier réglementé. Le code de la sécurité intérieure en fixe les règles, et le Conseil national des activités privées de sécurité (CNAPS) les fait appliquer : il délivre les cartes, contrôle les entreprises et sanctionne les manquements.",
+        "Cette page réunit les règles lues dans les publications officielles du CNAPS, du ministère de l'Intérieur et de France compétences, avec les liens en bas de page. Elle ne remplace pas les textes, qui évoluent : la version en vigueur fait toujours foi."
+      ],
+      "parties": [
+        {
+          "h2": "Qui fixe et contrôle les règles",
+          "items": [
+            {
+              "h3": "Le CNAPS",
+              "texte": "Le CNAPS autorise les entreprises, agrée leurs dirigeants et délivre les cartes professionnelles des agents. En cas de manquement, il peut prononcer un avertissement, un blâme, une interdiction temporaire d'exercer ou une pénalité financière."
+            },
+            {
+              "h3": "Un code de déontologie",
+              "texte": "Les articles R. 631-1 à R. 631-32 du code de la sécurité intérieure forment le code de déontologie de la profession. Ils s'appliquent à tous ceux dont l'activité relève de la sécurité privée, y compris aux maîtres-chiens et à leurs employeurs."
+            }
+          ]
+        },
+        {
+          "h2": "La carte professionnelle du maître-chien",
+          "items": [
+            {
+              "h3": "Une activité à part entière",
+              "texte": "Pour le CNAPS, le travail avec un chien est une activité distincte : « surveillance humaine ou gardiennage avec l'usage d'un chien ». Elle demande deux aptitudes, l'une en surveillance, l'autre cynophile. Depuis Dracar Ultimate, chaque activité fait l'objet d'une demande séparée et a sa propre carte, avec sa propre date de fin."
+            },
+            {
+              "h3": "Le numéro de chaque chien",
+              "texte": "La carte indique la spécialité cynophile et le numéro d'identification de chaque chien que l'agent peut employer, selon le référentiel de contrôle du CNAPS. Pour faire inscrire un nouveau chien, l'agent suit une formation pratique d'au moins soixante-dix heures dans un organisme autorisé."
+            },
+            {
+              "h3": "Cinq ans, puis deux stages",
+              "texte": "La carte vaut cinq ans sur tout le territoire. Sa demande de renouvellement se dépose au moins trois mois avant la fin, mais pas plus de six mois avant. Le maître-chien suit alors deux stages de maintien et d'actualisation des compétences, l'un en surveillance humaine, l'autre en cynophilie, dans les vingt-quatre mois qui précèdent l'échéance."
+            }
+          ]
+        },
+        {
+          "h2": "Ce que les règles imposent pour le chien",
+          "items": [
+            {
+              "h3": "Présence continue, laisse en public",
+              "texte": "Dans son référentiel de juillet 2024, le CNAPS présente l'article R. 613-16 comme la seule disposition réglementaire du code propre à cette activité. Elle pose deux obligations : le chien reste en présence immédiate et continue de son maître ; dans un lieu public ou ouvert au public, il est tenu en laisse."
+            },
+            {
+              "h3": "Les catégories de chiens",
+              "texte": "Selon le code rural et l'accord de branche cités par le CNAPS, les chiens de première catégorie sont interdits aux agents cynophiles, ceux de deuxième catégorie sont admis, et les races molossoïdes non soumises au travail sont exclues."
+            },
+            {
+              "h3": "Âge et vaccination",
+              "texte": "Le CNAPS écrit qu'aucun texte ne fixe plus d'âge minimal ni maximal pour le chien : l'ancienne règle conventionnelle des dix-huit mois a disparu en 2015. Il n'existe pas non plus d'obligation générale de vaccination, sauf pour les chiens de première et deuxième catégories, dont le permis de détention exige la vaccination contre la rage."
+            },
+            {
+              "h3": "Un usage dissuasif, un animal respecté",
+              "texte": "L'accord de branche du 26 septembre 2016 décrit l'usage du chien comme purement préventif et dissuasif. Le code de déontologie interdit les mauvais traitements, et le CNAPS a annoncé en octobre 2026 le retrait de la carte d'une agente condamnée pour maltraitance animale."
+            }
+          ]
+        },
+        {
+          "h2": "La détection d'explosifs par chien",
+          "items": [
+            {
+              "h3": "Un cadre créé par la loi de 2021",
+              "texte": "L'article L. 613-7-1 A du code de la sécurité intérieure, issu de la loi du 25 mai 2021 dite « sécurité globale », permet aux agents de surveillance d'utiliser un chien pour détecter des explosifs, à condition d'avoir obtenu une certification technique et de satisfaire à un contrôle régulier de leurs compétences. Ce cadre ne concerne pas la sûreté aérienne, qui a ses propres règles."
+            },
+            {
+              "h3": "Chaque mission déclarée",
+              "texte": "La mission se déroule dans un lieu déterminé, pour une durée donnée, après une déclaration préalable de l'entreprise au préfet, avec copie au directeur du CNAPS. La détection ne s'exerce pas sur les personnes, et l'équipe ne fait ni palpation ni fouille de bagages en même temps."
+            },
+            {
+              "h3": "La certification CYNODEX",
+              "texte": "Le centre national de certification CYNODEX du ministère de l'Intérieur, à Biscarrosse, certifie chaque équipe pour un an. Un chien n'a qu'un seul maître, et un maître conduit deux chiens au plus. L'entraînement est de quatre heures par mois, consigné dans un carnet. Depuis le 1er avril 2024, la carte de l'agent porte les deux mentions surveillance humaine et cyno-détection d'explosifs."
+            }
+          ]
+        },
+        {
+          "h2": "Les règles qui protègent le client",
+          "items": [
+            {
+              "h3": "Autorisations préalables",
+              "texte": "L'entreprise doit être autorisée avant de démarcher ou de signer. Sur la voie publique, elle a besoin en plus d'une autorisation du préfet. Le client, lui, peut voir sa responsabilité pénale engagée avec celle de l'entreprise : le CNAPS parle de coresponsabilité du donneur d'ordre."
+            },
+            {
+              "h3": "Sous-traitance encadrée depuis 2022",
+              "texte": "L'article L. 612-5-1, créé par la même loi de 2021 et applicable depuis le 26 mai 2022, interdit de sous-traiter la totalité d'une prestation de surveillance ; le décret du 18 février 2022 limite la chaîne à deux rangs de sous-traitants. Le code de déontologie impose l'accord préalable du client pour une sous-traitance décidée après la signature."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Un agent de sécurité peut-il travailler avec son chien avec une carte de surveillance ?",
+          "r": "Non. Le CNAPS traite le cynophile comme une activité distincte, avec sa propre carte. L'agent qui n'a que la carte de surveillance doit en demander une nouvelle, en justifiant de l'aptitude cynophile."
+        },
+        {
+          "q": "Quels chiens un maître-chien peut-il utiliser ?",
+          "r": "Selon le CNAPS, les chiens de première catégorie sont interdits, ceux de deuxième catégorie sont admis et les races molossoïdes non soumises au travail sont exclues. Chaque chien employé doit être inscrit sur la carte de son maître."
+        },
+        {
+          "q": "Le chien doit-il avoir un âge minimum ?",
+          "r": "D'après le référentiel de contrôle du CNAPS de juillet 2024, plus aucun texte ne fixe d'âge minimal ni maximal pour le chien d'un agent cynophile."
+        },
+        {
+          "q": "Combien de temps vaut une certification CYNODEX ?",
+          "r": "Un an, renouvelable, d'après le CNAPS et le ministère de l'Intérieur. La carte professionnelle de l'agent, elle, vaut cinq ans."
+        }
+      ],
+      "conclusion": "Une carte propre à l'activité cynophile, un chien inscrit, la laisse dans les lieux publics, deux stages avant chaque renouvellement et, pour les explosifs, une certification annuelle : voilà l'essentiel du cadre. Pour vérifier une société avant de signer, suivez notre guide. Pour une mission de sécurité cynophile, demandez un devis.",
+      "liens": [
+        { "href": "/securite-cynophile-maitre-chien", "label": "Sécurité cynophile : nos prestations" },
+        { "href": "/guide-choisir-societe-maitre-chien", "label": "Guide : choisir une société de maître-chien" },
+        { "href": "/devenir-maitre-chien-securite-privee", "label": "Devenir maître-chien en sécurité privée" },
+        { "href": "/detection-explosifs-cynodex", "label": "Détection d'explosifs CYNODEX" },
+        { "href": "/maitre-chien-france", "label": "Maître-chien partout en France" }
+      ],
+      "sources": [
+        { "titre": "CNAPS : exercer le métier d'agent de sécurité privée", "url": "https://cnaps.interieur.gouv.fr/Demarches-en-ligne/Vous-etes-un-particulier/Exercer-le-metier-d-agent-de-securite-privee" },
+        { "titre": "CNAPS : renouveler votre carte professionnelle", "url": "https://cnaps.interieur.gouv.fr/Demarches-en-ligne/Vous-etes-un-particulier/Renouveler-votre-carte-professionnelle2" },
+        { "titre": "CNAPS : référentiel de contrôle « Agent cynophile » (juillet 2024)", "url": "https://www.cnaps.interieur.gouv.fr/content/download/5418/44615/file/R%C3%A9f%C3%A9rentiel%20de%20contr%C3%B4le%20-%20Agent%20cynophile.pdf" },
+        { "titre": "CNAPS : fiche pratique, activité de cyno-détection d'explosifs", "url": "https://cnaps.interieur.gouv.fr/content/download/5233/43468/file/Fiche%20pratique%20-%20Activit%C3%A9%20de%20cyno-d%C3%A9tection%20d'explosifs.pdf" },
+        { "titre": "Ministère de l'Intérieur : dispositif CYNODEX", "url": "https://masecurite.interieur.gouv.fr/media/1209/download/Dispositif%20Cynodex.pdf" },
+        { "titre": "CNAPS : déontologie et sanctions disciplinaires", "url": "https://cnaps.interieur.gouv.fr/FAQ/Deontologie-et-sanctions-disciplinaires" },
+        { "titre": "CNAPS : vous souhaitez acheter une prestation de sécurité privée", "url": "https://cnaps.interieur.gouv.fr/Vos-demarches/Vous-souhaitez-acheter-une-prestation-de-securite-privee/Vous-souhaitez-acheter-une-prestation-de-securite-privee" },
+        { "titre": "CNAPS : référentiel de contrôle « Sous-traitance » (juin 2024)", "url": "https://cnaps.interieur.gouv.fr/contenu/telechargement/5417/44611/file/R%C3%A9f%C3%A9rentiel%20de%20contr%C3%B4le%20-%20Sous-traitance.pdf" },
+        { "titre": "Décret du 18 février 2022 sur les conditions d'exercice (copie du Journal officiel publiée par le CNAPS)", "url": "https://cnaps.interieur.gouv.fr/content/download/4604/39490/file/JOE%2020220220%20-%20D%C3%A9cret%20conditions%20exercice%20APS.pdf" },
+        { "titre": "CNAPS : maltraitance animale, retrait de carte d'une agente cynophile", "url": "https://cnaps.interieur.gouv.fr/Actualites/Maltraitance-animale-le-CNAPS-retire-sa-carte-professionnelle-a-une-agente-cynophile" }
+      ]
+    },
+    {
+      "slug": "/metiers-et-diplomes-securite-privee",
+      "role": "metier",
+      "titre": "Métiers et diplômes de la sécurité privée | MTJ Sécurité Privée",
+      "description": "Agent de sécurité, maître-chien, détection d'explosifs, SSIAP, protection des personnes : les titres demandés pour chaque métier et comment les obtenir.",
+      "h1": "Les métiers de la sécurité privée et leurs diplômes",
+      "fil": "Métiers et diplômes",
+      "intro": [
+        "La sécurité privée regroupe plusieurs métiers, et chacun a son diplôme. Agent de prévention et de sécurité, maître-chien, détecteur d'explosifs, agent de sécurité incendie, garde du corps : on ne passe pas de l'un à l'autre sans le titre et la carte qui correspondent.",
+        "Cette page fait le tour des métiers et des titres reconnus, d'après la liste publiée par le CNAPS et les fiches officielles de France compétences. Les liens vers ces sources sont en bas de page."
+      ],
+      "parties": [
+        {
+          "h2": "La règle commune : un diplôme, puis une carte par activité",
+          "items": [
+            {
+              "h3": "Le diplôme fait l'aptitude",
+              "texte": "Pour obtenir sa carte professionnelle, le futur agent prouve son aptitude par un diplôme ou un titre reconnu : certificat de qualification professionnelle, titre inscrit au répertoire national des certifications professionnelles (RNCP), ou diplôme européen sous conditions. Il ne s'agit pas d'une aptitude médicale : le CNAPS ne demande pas de certificat médical pour la carte."
+            },
+            {
+              "h3": "Les équivalences",
+              "texte": "Certaines personnes bénéficient d'une équivalence, selon des conditions précises : policiers, gendarmes, policiers municipaux et militaires."
+            },
+            {
+              "h3": "Une carte pour chaque activité",
+              "texte": "Avec le système Dracar Ultimate du CNAPS, il n'y a plus d'extension de carte : chaque activité demande sa propre autorisation, et chaque carte a sa propre date de fin."
+            }
+          ]
+        },
+        {
+          "h2": "Les métiers et les titres reconnus",
+          "intro": "Le CNAPS publie la liste des certifications qui donnent accès à chaque carte. En voici les principales, d'après sa version d'octobre 2026.",
+          "items": [
+            {
+              "h3": "Agent de prévention et de sécurité",
+              "texte": "Le métier de base de la surveillance et du gardiennage. Titres reconnus : le titre à finalité professionnelle (TFP) agent de prévention et de sécurité, le CAP agent de sécurité, le bac professionnel métiers de la sécurité et, depuis le 1er septembre 2026, le titre professionnel agent de sûreté et de sécurité privée."
+            },
+            {
+              "h3": "Maître-chien, ou agent de sécurité cynophile",
+              "texte": "Le TFP agent de sécurité cynophile, enregistré par France compétences au niveau 3, demande d'avoir déjà l'aptitude de surveillance. Le CNAPS reconnaît aussi les titres « Maître-chien en sécurité privée » et « Agent cynophile de sécurité et de prévention »."
+            },
+            {
+              "h3": "Maître-chien détecteur d'explosifs",
+              "texte": "Deux titres figurent sur la liste du CNAPS : « Agent cynotechnique en détection des explosifs » et « Conducteur cynophile de détection d'explosifs ». L'équipe passe ensuite la certification CYNODEX du ministère de l'Intérieur, à renouveler chaque année."
+            },
+            {
+              "h3": "Agent de protection physique des personnes",
+              "texte": "Le garde du corps relève d'une activité à part, exclusive de toute autre activité de sécurité. Le titre de référence est le TFP agent de protection physique des personnes, de niveau 4."
+            },
+            {
+              "h3": "Agent de sûreté aéroportuaire",
+              "texte": "Activité propre, avec sa carte. Pour entrer en formation au certificat de qualification professionnelle, il faut une lettre d'intention d'embauche d'une entreprise de sécurité et l'autorisation du CNAPS."
+            },
+            {
+              "h3": "Opérateur de télésurveillance",
+              "texte": "La télésurveillance est une activité différente du gardiennage : la carte de surveillance humaine ne suffit pas. Parmi les titres reconnus figure le titre professionnel d'opérateur en vidéoprotection et en télésurveillance."
+            }
+          ]
+        },
+        {
+          "h2": "La sécurité incendie : SSIAP 1, 2 et 3",
+          "intro": "Le service de sécurité incendie et d'assistance à personnes (SSIAP) suit un cadre propre, fixé par l'arrêté du 2 mai 2005. Les diplômes sont délivrés au nom du ministère de l'Intérieur.",
+          "items": [
+            {
+              "h3": "SSIAP 1, agent",
+              "texte": "Avant l'examen : une attestation de secourisme (PSC 1 ou AFPS de moins de deux ans, ou SST ou PSE 1 en cours de validité), une évaluation de rédaction en main courante et un certificat médical de moins de trois mois. L'examen comprend un questionnaire de trente questions, où il faut obtenir douze sur vingt, et une épreuve pratique : une ronde avec des anomalies à repérer."
+            },
+            {
+              "h3": "SSIAP 2, chef d'équipe",
+              "texte": "Il faut le SSIAP 1, avoir travaillé mille six cent sept heures comme agent de sécurité incendie au cours des vingt-quatre derniers mois, une attestation de secourisme et un certificat médical."
+            },
+            {
+              "h3": "SSIAP 3, chef de service",
+              "texte": "Il faut un diplôme de niveau 4 au moins, qui peut s'obtenir par la validation des acquis de l'expérience, ou un ancien SSIAP 2 délivré avant fin 2005 avec trois ans d'expérience, plus le secourisme."
+            },
+            {
+              "h3": "Recyclage et remise à niveau",
+              "texte": "La sécurité incendie se recycle tous les trois ans, le secourisme tous les deux ans. Une remise à niveau devient obligatoire si la date de recyclage est dépassée. À partir du 1er janvier 2027, les trois diplômes changent de numéro au répertoire de France compétences."
+            },
+            {
+              "h3": "Incendie et surveillance, deux métiers",
+              "texte": "Le CNAPS précise que les missions SSIAP ne relèvent pas de la surveillance humaine ou du gardiennage, et que l'effectif de sécurité incendie d'un établissement ne remplace pas l'agent de sécurité autorisé au poste de sécurité."
+            }
+          ]
+        },
+        {
+          "h2": "Les étapes communes pour se former",
+          "items": [
+            {
+              "h3": "L'autorisation d'entrer en formation",
+              "texte": "Sauf pour les diplômes de l'Éducation nationale, il faut d'abord une préinscription chez un organisme de formation, puis une autorisation préalable du CNAPS, ou une autorisation provisoire si l'employeur forme. Elle vaut six mois, sans prolongation. L'organisme privé doit lui-même être autorisé par le CNAPS ; les organismes publics, comme les GRETA et les universités, en sont dispensés."
+            },
+            {
+              "h3": "Après le diplôme",
+              "texte": "L'autorisation préalable ne permet pas de travailler. Une fois le diplôme obtenu, la demande de carte se fait en ligne sur le portail Dracar Ultimate. Le CNAPS répond en général en moins de dix jours pour une personne inconnue de ses services ; sans réponse au bout de deux mois, la demande est rejetée."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Faut-il un diplôme pour devenir agent de sécurité ?",
+          "r": "Oui. La carte professionnelle du CNAPS demande un diplôme ou un titre reconnu, sauf équivalence pour certains anciens policiers, gendarmes, policiers municipaux ou militaires."
+        },
+        {
+          "q": "Le SSIAP permet-il de faire du gardiennage ?",
+          "r": "Le CNAPS distingue les deux : les missions SSIAP ne sont pas de la surveillance humaine ou du gardiennage. Pour garder un site, il faut l'aptitude et la carte de surveillance."
+        },
+        {
+          "q": "Combien de temps dure la formation ?",
+          "r": "Les durées sont fixées par arrêté, et les textes de formation ont été modifiés en 2025 et en 2026. Demandez la durée en vigueur à un organisme autorisé par le CNAPS avant de vous inscrire."
+        },
+        {
+          "q": "Peut-on travailler pendant la formation avec l'autorisation préalable ?",
+          "r": "Non. Le CNAPS précise que l'autorisation préalable ou provisoire ne permet pas d'exercer : il faut obtenir la carte professionnelle après le diplôme."
+        }
+      ],
+      "conclusion": "Chaque métier de la sécurité privée a son titre et sa carte, et tous passent par le CNAPS. Pour le détail des étapes, consultez nos pages « Devenir agent de sécurité » et « Devenir maître-chien en sécurité privée ». Les postes ouverts chez MTJ Sécurité Privée sont publiés sur la page recrutement.",
+      "liens": [
+        { "href": "/devenir-agent-de-securite", "label": "Devenir agent de sécurité" },
+        { "href": "/devenir-maitre-chien-securite-privee", "label": "Devenir maître-chien en sécurité privée" },
+        { "href": "/ssiap-securite-incendie", "label": "Sécurité incendie SSIAP" },
+        { "href": "/protection-rapprochee", "label": "Protection rapprochée" },
+        { "href": "/reglementation-maitre-chien-securite-privee", "label": "La réglementation du maître-chien" },
+        { "href": "/recrutement", "label": "Recrutement" }
+      ],
+      "sources": [
+        { "titre": "CNAPS : liste des certifications donnant accès aux cartes (octobre 2026)", "url": "https://cnaps.interieur.gouv.fr/contenu/telechargement/5888/47852/file/Tableau%20des%20formations%20Agents%20octobre%202026.pdf" },
+        { "titre": "CNAPS : exercer le métier d'agent de sécurité privée", "url": "https://cnaps.interieur.gouv.fr/Demarches-en-ligne/Vous-etes-un-particulier/Exercer-le-metier-d-agent-de-securite-privee" },
+        { "titre": "CNAPS : se former aux métiers de la sécurité privée", "url": "https://cnaps.interieur.gouv.fr/Demarches-en-ligne/Vous-etes-un-particulier/Se-former-aux-metiers-de-la-securite-privee" },
+        { "titre": "CNAPS : questions sur la demande de titre et le dépôt de dossier", "url": "https://cnaps.interieur.gouv.fr/FAQ/Demande-de-titre-et-depot-de-dossier" },
+        { "titre": "CNAPS : questions sur les activités", "url": "https://cnaps.interieur.gouv.fr/FAQ/Activites" },
+        { "titre": "CNAPS : référentiel de contrôle « Surveillance humaine et gardiennage »", "url": "https://cnaps.interieur.gouv.fr/contenu/telechargement/6263/50804/file/R%C3%A9f%C3%A9rentiel%20de%20contr%C3%B4le%20-%20Surveillance%20humaine%20et%20gardiennage.pdf" },
+        { "titre": "France compétences : TFP agent de prévention et de sécurité", "url": "https://www.francecompetences.fr/recherche/rncp/36648/" },
+        { "titre": "France compétences : TFP agent de sécurité cynophile", "url": "https://www.francecompetences.fr/recherche/rncp/40271/" },
+        { "titre": "France compétences : CQP agent de sûreté aéroportuaire", "url": "https://www.francecompetences.fr/recherche/rncp/40278/" },
+        { "titre": "France compétences : SSIAP 1", "url": "https://www.francecompetences.fr/recherche/rs/7845/" },
+        { "titre": "France compétences : SSIAP 2", "url": "https://www.francecompetences.fr/recherche/rs/7847/" },
+        { "titre": "France compétences : SSIAP 3", "url": "https://www.francecompetences.fr/recherche/rs/7850/" }
+      ]
+    },
+    {
+      "slug": "/devenir-maitre-chien-securite-privee",
+      "role": "metier",
+      "parent": "/metiers-et-diplomes-securite-privee",
+      "titre": "Devenir maître-chien en sécurité privée | MTJ Sécurité Privée",
+      "description": "Les étapes pour devenir maître-chien (agent cynophile) : conditions, titre cynophile, carte professionnelle du CNAPS, chien inscrit, stages de renouvellement.",
+      "h1": "Devenir maître-chien en sécurité privée : les étapes",
+      "fil": "Devenir maître-chien",
+      "intro": [
+        "En sécurité privée, le maître-chien porte le nom officiel d'agent de sécurité cynophile. Il surveille des sites avec son chien, ce qui demande deux savoir-faire : celui d'un agent de sécurité et celui d'un conducteur de chien. Le parcours suit donc deux marches, puis une carte professionnelle qui porte le numéro du chien.",
+        "Voici les étapes, d'après le CNAPS, qui délivre les cartes, et France compétences, qui enregistre les titres. Les liens vers ces sources sont en bas de page."
+      ],
+      "parties": [
+        {
+          "h2": "Étape 1 : remplir les conditions d'accès",
+          "items": [
+            {
+              "h3": "Honorabilité",
+              "texte": "Toute demande au CNAPS déclenche une enquête administrative, avec consultation du traitement d'antécédents judiciaires (TAJ), du fichier des personnes recherchées (FPR) et du bulletin numéro deux du casier judiciaire."
+            },
+            {
+              "h3": "Nationalité, séjour et langue",
+              "texte": "Le CNAPS s'adresse aux Français, aux Européens et aux personnes qui résident en France depuis plus de cinq ans. Une personne extra-européenne doit avoir un titre de séjour depuis au moins cinq ans et justifier d'un niveau de français B1 au minimum."
+            }
+          ]
+        },
+        {
+          "h2": "Étape 2 : la base, l'aptitude de surveillance",
+          "items": [
+            {
+              "h3": "Être d'abord agent de sécurité",
+              "texte": "Le titre cynophile demande, à l'entrée, une certification d'agent de prévention et de sécurité ou une carte de surveillance en cours de validité. Le futur maître-chien commence donc par le parcours d'agent de sécurité, décrit sur notre page dédiée."
+            }
+          ]
+        },
+        {
+          "h2": "Étape 3 : le titre cynophile",
+          "items": [
+            {
+              "h3": "Le TFP agent de sécurité cynophile",
+              "texte": "Ce titre à finalité professionnelle est enregistré par France compétences au niveau 3, du 28 février 2025 au 28 février 2028. Son certificateur est l'ADEF, pour la branche prévention-sécurité. D'autres titres donnent la même aptitude selon le CNAPS, comme « Maître-chien en sécurité privée »."
+            },
+            {
+              "h3": "Ce qu'il faut pour y entrer",
+              "texte": "La fiche officielle du titre énumère les prérequis.",
+              "liste": [
+                "une autorisation du CNAPS pour entrer en formation (le titulaire d'une carte en cours de validité en est dispensé) ;",
+                "une certification d'agent de prévention et de sécurité, ou une carte de surveillance valide ;",
+                "le permis B ;",
+                "les documents obligatoires relatifs à la détention d'un chien ;",
+                "la réussite d'un test d'entrée."
+              ]
+            },
+            {
+              "h3": "Pour le valider",
+              "texte": "Le candidat doit aussi avoir une formation aux premiers secours à jour."
+            }
+          ]
+        },
+        {
+          "h2": "Étape 4 : la carte cynophile et l'inscription du chien",
+          "items": [
+            {
+              "h3": "Une nouvelle carte",
+              "texte": "Le titre en poche, l'agent demande la carte de l'activité « surveillance humaine ou gardiennage avec l'usage d'un chien », en ligne sur le portail Dracar Ultimate. Même titulaire d'une carte de surveillance, il doit faire cette nouvelle demande."
+            },
+            {
+              "h3": "Le chien sur la carte",
+              "texte": "La carte porte le numéro d'identification de chaque chien que l'agent peut employer, celui du fichier national d'identification. Pour ajouter un chien, l'agent suit une formation pratique d'au moins soixante-dix heures dans un organisme autorisé."
+            }
+          ]
+        },
+        {
+          "h2": "Étape 5 : exercer et garder sa carte",
+          "items": [
+            {
+              "h3": "Sur le terrain",
+              "texte": "Le chien reste en présence immédiate et continue de son maître et se tient en laisse dans les lieux publics. Les chiens de première catégorie sont interdits. Le code de déontologie interdit tout mauvais traitement : une condamnation pour maltraitance animale peut coûter la carte."
+            },
+            {
+              "h3": "Le renouvellement",
+              "texte": "La carte vaut cinq ans. Pour la renouveler, le maître-chien suit deux stages de maintien et d'actualisation des compétences, un en surveillance humaine et un en cynophilie, dans les vingt-quatre mois avant l'échéance, chez un organisme autorisé par le CNAPS."
+            }
+          ]
+        },
+        {
+          "h2": "Aller plus loin : la détection d'explosifs",
+          "items": [
+            {
+              "h3": "Une spécialité exigeante",
+              "texte": "Le maître-chien peut se spécialiser dans la recherche d'explosifs avec un titre de cyno-détection, comme « Agent cynotechnique en détection des explosifs ». Il passe ensuite la certification CYNODEX du ministère de l'Intérieur, valable un an. Il s'entraîne quatre heures par mois, et sa carte porte alors deux mentions."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Faut-il être agent de sécurité avant de devenir maître-chien ?",
+          "r": "Oui. Le titre d'agent de sécurité cynophile demande une certification d'agent de prévention et de sécurité ou une carte de surveillance valide pour y entrer."
+        },
+        {
+          "q": "Le permis de conduire est-il demandé ?",
+          "r": "Oui : le permis B fait partie des prérequis d'entrée du titre d'agent de sécurité cynophile, sur sa fiche officielle de France compétences."
+        },
+        {
+          "q": "Le chien doit-il avoir un âge minimum ?",
+          "r": "Le CNAPS indique qu'aucun texte ne fixe plus d'âge minimal ni maximal pour le chien d'un agent cynophile."
+        },
+        {
+          "q": "Combien de chiens un maître-chien détecteur d'explosifs peut-il conduire ?",
+          "r": "Deux au plus, et chaque chien n'a qu'un seul maître, selon le dispositif CYNODEX du ministère de l'Intérieur."
+        }
+      ],
+      "conclusion": "Agent de sécurité d'abord, titre cynophile ensuite, puis une carte qui porte le numéro du chien : le parcours est balisé par le CNAPS. Les postes ouverts chez MTJ Sécurité Privée sont publiés sur la page recrutement.",
+      "liens": [
+        { "href": "/recrutement", "label": "Recrutement" },
+        { "href": "/devenir-agent-de-securite", "label": "Devenir agent de sécurité" },
+        { "href": "/metiers-et-diplomes-securite-privee", "label": "Métiers et diplômes de la sécurité privée" },
+        { "href": "/reglementation-maitre-chien-securite-privee", "label": "La réglementation du maître-chien" },
+        { "href": "/securite-cynophile-maitre-chien", "label": "Sécurité cynophile : nos prestations" },
+        { "href": "/detection-explosifs-cynodex", "label": "Détection d'explosifs CYNODEX" }
+      ],
+      "sources": [
+        { "titre": "CNAPS : exercer le métier d'agent de sécurité privée", "url": "https://cnaps.interieur.gouv.fr/Demarches-en-ligne/Vous-etes-un-particulier/Exercer-le-metier-d-agent-de-securite-privee" },
+        { "titre": "CNAPS : devenez agent privé de sécurité", "url": "https://cnaps.interieur.gouv.fr/FAQ/Devenez-agent-prive-de-securite" },
+        { "titre": "CNAPS : se former aux métiers de la sécurité privée", "url": "https://cnaps.interieur.gouv.fr/Demarches-en-ligne/Vous-etes-un-particulier/Se-former-aux-metiers-de-la-securite-privee" },
+        { "titre": "France compétences : TFP agent de sécurité cynophile", "url": "https://www.francecompetences.fr/recherche/rncp/40271/" },
+        { "titre": "France compétences : TFP agent de prévention et de sécurité", "url": "https://www.francecompetences.fr/recherche/rncp/36648/" },
+        { "titre": "CNAPS : liste des certifications donnant accès aux cartes (octobre 2026)", "url": "https://cnaps.interieur.gouv.fr/contenu/telechargement/5888/47852/file/Tableau%20des%20formations%20Agents%20octobre%202026.pdf" },
+        { "titre": "CNAPS : référentiel de contrôle « Agent cynophile » (juillet 2024)", "url": "https://www.cnaps.interieur.gouv.fr/content/download/5418/44615/file/R%C3%A9f%C3%A9rentiel%20de%20contr%C3%B4le%20-%20Agent%20cynophile.pdf" },
+        { "titre": "CNAPS : renouveler votre carte professionnelle", "url": "https://cnaps.interieur.gouv.fr/Demarches-en-ligne/Vous-etes-un-particulier/Renouveler-votre-carte-professionnelle2" },
+        { "titre": "CNAPS : fiche pratique, activité de cyno-détection d'explosifs", "url": "https://cnaps.interieur.gouv.fr/content/download/5233/43468/file/Fiche%20pratique%20-%20Activit%C3%A9%20de%20cyno-d%C3%A9tection%20d'explosifs.pdf" },
+        { "titre": "Ministère de l'Intérieur : dispositif CYNODEX", "url": "https://masecurite.interieur.gouv.fr/media/1209/download/Dispositif%20Cynodex.pdf" }
+      ]
+    },
+    {
+      "slug": "/devenir-agent-de-securite",
+      "role": "metier",
+      "parent": "/metiers-et-diplomes-securite-privee",
+      "titre": "Devenir agent de sécurité : les étapes | MTJ Sécurité Privée",
+      "description": "Conditions, autorisation préalable, diplôme, carte professionnelle du CNAPS et stage de renouvellement : comment devenir agent de sécurité privée.",
+      "h1": "Devenir agent de sécurité privée : conditions, diplôme, carte",
+      "fil": "Devenir agent de sécurité",
+      "intro": [
+        "Agent de prévention et de sécurité, agent de surveillance, vigile : derrière ces noms, un même métier réglementé. Pour l'exercer dans une entreprise de sécurité, il faut une carte professionnelle délivrée par le CNAPS, et pour l'obtenir, un diplôme reconnu.",
+        "Le parcours compte quatre temps : remplir les conditions, obtenir l'autorisation d'entrer en formation, décrocher le diplôme, puis demander la carte et la faire vivre. Chaque règle citée ici renvoie à sa source officielle."
+      ],
+      "parties": [
+        {
+          "h2": "Les conditions à remplir",
+          "items": [
+            {
+              "h3": "Un passé compatible avec le métier",
+              "texte": "Le CNAPS mène une enquête administrative sur chaque demandeur. Elle passe par la consultation des fichiers de police et de justice : TAJ, FPR et bulletin numéro deux du casier judiciaire."
+            },
+            {
+              "h3": "Nationalité, résidence, français",
+              "texte": "Le métier est ouvert aux Français, aux Européens et aux personnes installées en France depuis plus de cinq ans. Hors Union européenne, il faut un titre de séjour depuis au moins cinq ans et un niveau de français B1 au minimum."
+            },
+            {
+              "h3": "Pas de certificat médical pour la carte",
+              "texte": "L'aptitude demandée par le CNAPS est professionnelle, pas médicale : c'est le diplôme qui la prouve."
+            }
+          ]
+        },
+        {
+          "h2": "Avant la formation : l'autorisation préalable",
+          "items": [
+            {
+              "h3": "Préinscription, puis demande au CNAPS",
+              "texte": "Le futur agent se préinscrit d'abord chez un organisme de formation, qui lui remet un justificatif. Avec ce papier, il demande au CNAPS une autorisation préalable, ou une autorisation provisoire si c'est son futur employeur qui le forme. Les diplômes de l'Éducation nationale ne sont pas concernés."
+            },
+            {
+              "h3": "Six mois pour commencer",
+              "texte": "L'autorisation vaut six mois, sans prolongation possible. Elle permet de suivre la formation, pas de travailler. Choisissez un organisme autorisé par le CNAPS : depuis le 1er mars 2025, cette autorisation lui est donnée sans limite de durée."
+            }
+          ]
+        },
+        {
+          "h2": "Le diplôme",
+          "items": [
+            {
+              "h3": "Les titres reconnus",
+              "texte": "Le CNAPS publie la liste des diplômes qui ouvrent la carte de surveillance et de gardiennage.",
+              "liste": [
+                "le TFP agent de prévention et de sécurité, de niveau 3, délivré par la branche professionnelle (ADEF) ;",
+                "le CAP agent de sécurité ;",
+                "le bac professionnel métiers de la sécurité ;",
+                "le titre professionnel agent de sûreté et de sécurité privée, reconnu depuis le 1er septembre 2026."
+              ]
+            },
+            {
+              "h3": "Les équivalences",
+              "texte": "Certains anciens policiers, gendarmes, policiers municipaux et militaires peuvent bénéficier d'une équivalence, sous conditions. Les diplômes attestent aussi de la connaissance des principes de la République."
+            }
+          ]
+        },
+        {
+          "h2": "La carte professionnelle",
+          "items": [
+            {
+              "h3": "La demande",
+              "texte": "Elle se fait en ligne, sur le portail usager Dracar Ultimate du CNAPS, ou par formulaire papier envoyé à la délégation territoriale. Pour une personne inconnue de ses services, le CNAPS répond en général en moins de dix jours. Un silence de deux mois vaut refus, et un refus peut être contesté dans les deux mois."
+            },
+            {
+              "h3": "Une carte dématérialisée",
+              "texte": "La carte est délivrée sous forme numérique. L'employeur vérifie qu'elle est valide, puis remet à l'agent un badge propre à l'entreprise. Il doit ensuite contrôler la validité des cartes de ses salariés au moins une fois par mois."
+            }
+          ]
+        },
+        {
+          "h2": "Renouveler sa carte tous les cinq ans",
+          "items": [
+            {
+              "h3": "Le bon moment",
+              "texte": "La carte vaut cinq ans sur tout le territoire. La demande de renouvellement se fait au moins trois mois avant la fin, et pas plus de six mois avant, sinon elle n'est pas prise en compte."
+            },
+            {
+              "h3": "Le stage obligatoire",
+              "texte": "Depuis le 1er janvier 2018, tout renouvellement passe par un stage de maintien et d'actualisation des compétences (MAC), à suivre dans les vingt-quatre mois avant l'échéance chez un organisme autorisé. Une attestation venue d'un organisme non autorisé est refusée."
+            },
+            {
+              "h3": "Si la carte a expiré",
+              "texte": "Elle peut être renouvelée comme telle jusqu'à cinq ans après sa fin ; le stage se fait alors dans les douze mois avant la demande, avec une autorisation préalable. Travailler avec une carte expirée, sans récépissé valide, expose l'agent et son employeur à des sanctions."
+            }
+          ]
+        },
+        {
+          "h2": "Évoluer dans le métier",
+          "items": [
+            {
+              "h3": "D'autres activités, d'autres cartes",
+              "texte": "Avec une formation et une carte de plus, l'agent peut devenir maître-chien, agent de protection physique des personnes ou agent de surveillance de grands événements. Chacune de ces activités a sa propre carte."
+            },
+            {
+              "h3": "La palpation de sécurité",
+              "texte": "Depuis la loi du 25 mai 2021, l'agent autorisé en surveillance et gardiennage n'a plus besoin d'agrément spécifique pour les palpations. Elles restent limitées à trois situations prévues par la loi, avec le consentement exprès de la personne et par un agent du même sexe."
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien de temps la carte professionnelle est-elle valable ?",
+          "r": "Cinq ans, sur tout le territoire. Elle se renouvelle au moins trois mois avant la fin, après un stage de maintien et d'actualisation des compétences."
+        },
+        {
+          "q": "Peut-on travailler avec l'autorisation préalable ?",
+          "r": "Non. Elle sert uniquement à entrer en formation. Pour travailler, il faut la carte professionnelle, demandée après le diplôme."
+        },
+        {
+          "q": "Que se passe-t-il si ma carte expire pendant son renouvellement ?",
+          "r": "Si le dossier complet a été déposé à temps, le CNAPS peut délivrer un récépissé valable trois mois et renouvelable. Il n'est pas automatique."
+        },
+        {
+          "q": "Un agent de sécurité peut-il faire des palpations ?",
+          "r": "Oui, sans agrément spécifique depuis 2021, mais seulement dans les trois cas prévus par la loi, avec le consentement exprès de la personne et par un agent du même sexe, d'après la fiche pratique du CNAPS."
+        }
+      ],
+      "conclusion": "Conditions, autorisation préalable, diplôme, carte, puis renouvellement tous les cinq ans : le parcours d'agent de sécurité est clair, et le CNAPS en tient toutes les étapes. Les postes ouverts chez MTJ Sécurité Privée sont publiés sur la page recrutement.",
+      "liens": [
+        { "href": "/recrutement", "label": "Recrutement" },
+        { "href": "/metiers-et-diplomes-securite-privee", "label": "Métiers et diplômes de la sécurité privée" },
+        { "href": "/devenir-maitre-chien-securite-privee", "label": "Devenir maître-chien en sécurité privée" },
+        { "href": "/agent-securite-prevention", "label": "Agent de prévention et sécurité" },
+        { "href": "/ssiap-securite-incendie", "label": "Sécurité incendie SSIAP" }
+      ],
+      "sources": [
+        { "titre": "CNAPS : exercer le métier d'agent de sécurité privée", "url": "https://cnaps.interieur.gouv.fr/Demarches-en-ligne/Vous-etes-un-particulier/Exercer-le-metier-d-agent-de-securite-privee" },
+        { "titre": "CNAPS : devenez agent privé de sécurité", "url": "https://cnaps.interieur.gouv.fr/FAQ/Devenez-agent-prive-de-securite" },
+        { "titre": "CNAPS : se former aux métiers de la sécurité privée", "url": "https://cnaps.interieur.gouv.fr/Demarches-en-ligne/Vous-etes-un-particulier/Se-former-aux-metiers-de-la-securite-privee" },
+        { "titre": "CNAPS : questions sur la formation", "url": "https://cnaps.interieur.gouv.fr/FAQ/Formation" },
+        { "titre": "CNAPS : questions sur la demande de titre et le dépôt de dossier", "url": "https://cnaps.interieur.gouv.fr/FAQ/Demande-de-titre-et-depot-de-dossier" },
+        { "titre": "CNAPS : renouveler votre carte professionnelle", "url": "https://cnaps.interieur.gouv.fr/Demarches-en-ligne/Vous-etes-un-particulier/Renouveler-votre-carte-professionnelle2" },
+        { "titre": "CNAPS : questions sur Dracar Ultimate", "url": "https://cnaps.interieur.gouv.fr/FAQ/DRACAR-ULTIMATE" },
+        { "titre": "CNAPS : liste des certifications donnant accès aux cartes (octobre 2026)", "url": "https://cnaps.interieur.gouv.fr/contenu/telechargement/5888/47852/file/Tableau%20des%20formations%20Agents%20octobre%202026.pdf" },
+        { "titre": "France compétences : TFP agent de prévention et de sécurité", "url": "https://www.francecompetences.fr/recherche/rncp/36648/" },
+        { "titre": "CNAPS : fiche pratique, palpations de sécurité et fouille de bagages (avril 2026)", "url": "https://cnaps.interieur.gouv.fr/contenu/telechargement/6136/49836/file/Fiche%20pratique%20CNAPS%20-%20Palpations%20de%20s%C3%A9curit%C3%A9%20et%20fouille%20de%20bagages%20%5Bmise%20%C3%A0%20jour%20avril%202026%5D.pdf" }
+      ]
+    }
+  ]
+}

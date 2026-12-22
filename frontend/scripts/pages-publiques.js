@@ -93,6 +93,12 @@ const PAGES = [
   ["/maitre-chien-entrepot-logistique", "0.8", "monthly"],
   ["/maitre-chien-villa-residence", "0.8", "monthly"],
   ["/maitre-chien-detection-explosifs", "0.8", "monthly"],
+  // Guides et pages métiers (n° 342, 22/12/2026)
+  ["/guide-choisir-societe-maitre-chien", "0.7", "monthly"],
+  ["/reglementation-maitre-chien-securite-privee", "0.7", "monthly"],
+  ["/metiers-et-diplomes-securite-privee", "0.7", "monthly"],
+  ["/devenir-maitre-chien-securite-privee", "0.7", "monthly"],
+  ["/devenir-agent-de-securite", "0.7", "monthly"],
   ["/maitre-chien-toulon", "0.8", "monthly"],
   ["/maitre-chien-hyeres", "0.8", "monthly"],
   ["/maitre-chien-la-seyne-sur-mer", "0.8", "monthly"],

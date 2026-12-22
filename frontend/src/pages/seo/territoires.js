@@ -37,7 +37,7 @@ const PAR_SLUG = Object.fromEntries(PAGES.map((p) => [p.slug, p]));
 export const PAGES_TERRITOIRES = PAGES.map((p) => p.slug);
 
 const METIERS = {
-  cyno: { nom: 'Maître-chien', href: '/securite-cynophile-maitre-chien' },
+  cyno: { nom: 'Sécurité cynophile (maître-chien)', href: '/securite-cynophile-maitre-chien' },
   cynodex: { nom: "Détection d'explosifs CYNODEX", href: '/detection-explosifs-cynodex' },
   securite: { nom: 'Agents de prévention et de sécurité', href: '/agent-securite-prevention' },
   ssiap: { nom: 'SSIAP, sécurité incendie', href: '/ssiap-securite-incendie' },

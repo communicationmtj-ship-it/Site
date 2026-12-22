@@ -102,8 +102,10 @@ const Footer = () => {
             </h4>
             <ul className="space-y-1.5 text-xs">
               <li><Link to="/agent-securite-prevention" className="text-gray-400 hover:text-amber-400 transition-colors">Agent de sécurité</Link></li>
-              <li><Link to="/securite-cynophile-maitre-chien" className="text-gray-400 hover:text-amber-400 transition-colors">Cyno d'intervention</Link></li>
+              <li><Link to="/securite-cynophile-maitre-chien" className="text-gray-400 hover:text-amber-400 transition-colors">Sécurité cynophile</Link></li>
               <li><Link to="/maitre-chien-france" className="text-gray-400 hover:text-amber-400 transition-colors">Maître-chien en France</Link></li>
+              <li><Link to="/guide-choisir-societe-maitre-chien" className="text-gray-400 hover:text-amber-400 transition-colors">Choisir un maître-chien</Link></li>
+              <li><Link to="/metiers-et-diplomes-securite-privee" className="text-gray-400 hover:text-amber-400 transition-colors">Métiers et diplômes</Link></li>
               <li><Link to="/detection-explosifs-cynodex" className="text-gray-400 hover:text-amber-400 transition-colors">CYNODEX</Link></li>
               <li><Link to="/ssiap-securite-incendie" className="text-gray-400 hover:text-amber-400 transition-colors">SSIAP</Link></li>
               <li><Link to="/protection-rapprochee" className="text-gray-400 hover:text-amber-400 transition-colors">Protection rapprochée</Link></li>

@@ -159,6 +159,13 @@ const Recrutement = () => {
               Nous recherchons des professionnels passionnés et qualifiés pour renforcer notre équipe. 
               Si vous partagez nos valeurs de professionnalisme et d'excellence, postulez dès maintenant !
             </p>
+            {/* 22/12/2026 (n° 342) : liens vers les pages métiers, qui expliquent les diplômes et la carte du CNAPS. */}
+            <p className="text-base text-gray-500 max-w-2xl mx-auto mt-6" data-testid="recrutement-liens-metiers">
+              Diplômes et carte professionnelle :{' '}
+              <Link to="/devenir-agent-de-securite" className="underline text-amber-400 hover:text-amber-300">devenir agent de sécurité</Link>,{' '}
+              <Link to="/devenir-maitre-chien-securite-privee" className="underline text-amber-400 hover:text-amber-300">devenir maître-chien</Link>,{' '}
+              <Link to="/metiers-et-diplomes-securite-privee" className="underline text-amber-400 hover:text-amber-300">tous les métiers et diplômes</Link>.
+            </p>
           </div>
         </div>
       </section>

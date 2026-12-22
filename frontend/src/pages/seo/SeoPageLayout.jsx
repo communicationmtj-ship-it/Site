@@ -9,6 +9,7 @@ import { safeJsonLd } from '../../utils/safeJsonLd';
 import { companyInfo, cnapsCompanies, postalAddressSchema } from '../../data/mock';
 import { ZONE_DESSERVIE } from '../../data/perimetre';
 import { liensMaitreChien } from './liensMaitreChien';
+import { liensGuides } from './liensGuides';
 
 const DEFAULT = '#AC8631';
 
@@ -32,7 +33,8 @@ const SeoPageLayout = ({ data }) => {
   const societe = { ...SOCIETE_DEFAUT, ...(data.societe || {}) };
   const estSocieteDefaut = !data.societe;
   // Pages associées propres à la page, puis liens vers les pages maître-chien (lot 2, 21/12/2026), sans doublon.
-  const liensAssocies = [...(data.relatedLinks || []), ...liensMaitreChien(data.slug)]
+  // Puis liens vers les guides et les pages métiers (n° 342, 22/12/2026).
+  const liensAssocies = [...(data.relatedLinks || []), ...liensMaitreChien(data.slug), ...liensGuides(data.slug)]
     .filter((lien, i, tous) => tous.findIndex((l) => l.href === lien.href) === i);
 
   useEffect(() => {
@@ -134,22 +136,44 @@ const SeoPageLayout = ({ data }) => {
             <p className="text-gray-300 leading-relaxed text-base lg:text-lg whitespace-pre-line">{data.conclusion}</p>
           </section>
 
-          {/* CTA */}
+          {/* Sources officielles (pages guides et métiers, n° 342, 22/12/2026) : chaque règle citée a été lue
+              sur un texte officiel, à la date indiquée. */}
+          {data.sources && data.sources.length > 0 && (
+            <section className="bg-neutral-900 border p-6 lg:p-10" style={{ borderColor: `${c}1a` }} data-testid="seo-sources">
+              <h2 className="text-xl md:text-2xl font-bold uppercase tracking-wide mb-4" style={{ color: c }}>
+                Sources officielles
+              </h2>
+              <p className="text-gray-400 leading-relaxed mb-4">
+                Les règles citées sur cette page ont été lues dans les textes ci-dessous, vérifiés le {data.verifie}. Ces textes peuvent changer : seule leur version en vigueur fait foi.
+              </p>
+              <ul className="space-y-2">
+                {data.sources.map((src) => (
+                  <li key={src.url} className="text-sm">
+                    <a href={src.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:opacity-80" style={{ color: c }}>
+                      {src.titre}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {/* CTA : le devis par défaut ; une page métier mène à la page recrutement (data.cta). */}
           <div className="bg-black border-2 p-8 text-center" style={{ borderColor: `${c}44` }}>
             <h2 className="text-2xl font-black uppercase tracking-wider mb-4" style={{ color: c }}>
-              Demandez votre devis gratuit
+              {data.cta ? data.cta.titre : 'Demandez votre devis gratuit'}
             </h2>
             <p className="text-gray-400 mb-6 max-w-2xl mx-auto">
-              Contactez MTJ Sécurité Privée pour obtenir un devis personnalisé adapté à vos besoins en sécurité.
+              {data.cta ? data.cta.texte : 'Contactez MTJ Sécurité Privée pour obtenir un devis personnalisé adapté à vos besoins en sécurité.'}
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <button
-                onClick={() => navigate('/devis')}
+                onClick={() => navigate(data.cta ? data.cta.href : '/devis')}
                 className="text-black font-bold px-8 py-3 uppercase tracking-wider transition-opacity hover:opacity-90"
                 style={{ backgroundColor: c }}
-                data-testid="seo-cta-devis"
+                data-testid={data.cta ? 'seo-cta-page' : 'seo-cta-devis'}
               >
-                Demander un devis
+                {data.cta ? data.cta.bouton : 'Demander un devis'}
               </button>
               <a href="tel:0760738206" className="flex items-center gap-2 font-semibold transition-opacity hover:opacity-80" style={{ color: c }}>
                 <Phone size={18} /> 07 60 73 82 06
@@ -221,6 +245,24 @@ const SeoPageLayout = ({ data }) => {
           "priceRange": "$$",
           "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59" }
         })}} />
+        {/* Une page guide est un article (auteur et éditeur : MTJ Sécurité Privée), pas une prestation. */}
+        {data.article ? (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd({
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "@id": `https://mtj-securite-privee.fr${data.slug}#article`,
+          "headline": data.h1,
+          "description": data.metaDescription,
+          "inLanguage": "fr-FR",
+          "url": `https://mtj-securite-privee.fr${data.slug}`,
+          "mainEntityOfPage": `https://mtj-securite-privee.fr${data.slug}`,
+          "datePublished": data.article.datePublished,
+          "dateModified": data.article.dateModified,
+          "author": { "@type": "Organization", "@id": "https://mtj-securite-privee.fr/#organization", "name": "MTJ Sécurité Privée", "url": "https://mtj-securite-privee.fr" },
+          "publisher": { "@type": "Organization", "@id": "https://mtj-securite-privee.fr/#organization", "name": "MTJ Sécurité Privée", "url": "https://mtj-securite-privee.fr" },
+          "citation": (data.sources || []).map((src) => src.url)
+        })}} />
+        ) : (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd({
           "@context": "https://schema.org",
           "@type": "Service",
@@ -232,6 +274,7 @@ const SeoPageLayout = ({ data }) => {
           "areaServed": data.areaServed || ZONE_DESSERVIE,
           "serviceType": data.breadcrumbCurrent
         })}} />
+        )}
       </main>
       <Footer />
       <FloatingCTA />

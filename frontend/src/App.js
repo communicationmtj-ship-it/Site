@@ -56,6 +56,7 @@ const AnnecyPage = lazy(() => import("./pages/seo/AnnecyPage"));
 const SecteurLocalPage = lazy(() => import("./pages/seo/SecteurLocalPage"));
 // Pages « maître-chien » : nationale, par type de mission et par ville (lot 2 du référencement, 21/12/2026).
 const MaitreChienPage = lazy(() => import("./pages/seo/MaitreChienPage"));
+const GuidePage = lazy(() => import("./pages/seo/GuidePage"));
 const TerritoirePage = lazy(() => import("./pages/seo/TerritoirePage"));
 
 const homeSchema = [
@@ -280,6 +281,12 @@ export function AppContenu() {
           <Route path="/maitre-chien-entrepot-logistique" element={<MaitreChienPage slug="/maitre-chien-entrepot-logistique" />} />
           <Route path="/maitre-chien-villa-residence" element={<MaitreChienPage slug="/maitre-chien-villa-residence" />} />
           <Route path="/maitre-chien-detection-explosifs" element={<MaitreChienPage slug="/maitre-chien-detection-explosifs" />} />
+          {/* Guides et pages métiers (n° 342, 22/12/2026) */}
+          <Route path="/guide-choisir-societe-maitre-chien" element={<GuidePage slug="/guide-choisir-societe-maitre-chien" />} />
+          <Route path="/reglementation-maitre-chien-securite-privee" element={<GuidePage slug="/reglementation-maitre-chien-securite-privee" />} />
+          <Route path="/metiers-et-diplomes-securite-privee" element={<GuidePage slug="/metiers-et-diplomes-securite-privee" />} />
+          <Route path="/devenir-maitre-chien-securite-privee" element={<GuidePage slug="/devenir-maitre-chien-securite-privee" />} />
+          <Route path="/devenir-agent-de-securite" element={<GuidePage slug="/devenir-agent-de-securite" />} />
           <Route path="/maitre-chien-toulon" element={<MaitreChienPage slug="/maitre-chien-toulon" />} />
           <Route path="/maitre-chien-hyeres" element={<MaitreChienPage slug="/maitre-chien-hyeres" />} />
           <Route path="/maitre-chien-la-seyne-sur-mer" element={<MaitreChienPage slug="/maitre-chien-la-seyne-sur-mer" />} />
