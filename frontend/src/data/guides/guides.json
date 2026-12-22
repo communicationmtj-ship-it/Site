@@ -82,7 +82,7 @@
             },
             {
               "h3": "Le respect de l'animal",
-              "texte": "Le code de déontologie de la profession interdit tout mauvais traitement et impose un chien tenu dans un état de soin et de propreté correct. Le CNAPS a déjà retiré la carte professionnelle d'une agente condamnée pour maltraitance animale."
+              "texte": "Le code de déontologie de la profession interdit tout mauvais traitement et impose un chien tenu dans un état de soin et de propreté correct."
             }
           ]
         },
@@ -162,7 +162,6 @@
         { "titre": "CNAPS : référentiel de contrôle « Sous-traitance » (juin 2024)", "url": "https://cnaps.interieur.gouv.fr/contenu/telechargement/5417/44611/file/R%C3%A9f%C3%A9rentiel%20de%20contr%C3%B4le%20-%20Sous-traitance.pdf" },
         { "titre": "CNAPS : portail public de consultation des titres", "url": "https://espace-consultation.cnaps.interieur.gouv.fr/annuaire/app/annuaire-public" },
         { "titre": "CNAPS : questions sur Dracar Ultimate (vérification des cartes)", "url": "https://cnaps.interieur.gouv.fr/FAQ/DRACAR-ULTIMATE" },
-        { "titre": "CNAPS : maltraitance animale, retrait de carte d'une agente cynophile", "url": "https://cnaps.interieur.gouv.fr/Actualites/Maltraitance-animale-le-CNAPS-retire-sa-carte-professionnelle-a-une-agente-cynophile" },
         { "titre": "Ministère de l'Intérieur : dispositif CYNODEX", "url": "https://masecurite.interieur.gouv.fr/media/1209/download/Dispositif%20Cynodex.pdf" }
       ]
     },
@@ -226,7 +225,7 @@
             },
             {
               "h3": "Un usage dissuasif, un animal respecté",
-              "texte": "L'accord de branche du 26 septembre 2016 décrit l'usage du chien comme purement préventif et dissuasif. Le code de déontologie interdit les mauvais traitements, et le CNAPS a annoncé en octobre 2026 le retrait de la carte d'une agente condamnée pour maltraitance animale."
+              "texte": "L'accord de branche du 26 septembre 2016 décrit l'usage du chien comme purement préventif et dissuasif. Le code de déontologie interdit tout mauvais traitement et impose de garder le chien dans un état de soin et de propreté correct."
             }
           ]
         },
@@ -296,8 +295,7 @@
         { "titre": "CNAPS : déontologie et sanctions disciplinaires", "url": "https://cnaps.interieur.gouv.fr/FAQ/Deontologie-et-sanctions-disciplinaires" },
         { "titre": "CNAPS : vous souhaitez acheter une prestation de sécurité privée", "url": "https://cnaps.interieur.gouv.fr/Vos-demarches/Vous-souhaitez-acheter-une-prestation-de-securite-privee/Vous-souhaitez-acheter-une-prestation-de-securite-privee" },
         { "titre": "CNAPS : référentiel de contrôle « Sous-traitance » (juin 2024)", "url": "https://cnaps.interieur.gouv.fr/contenu/telechargement/5417/44611/file/R%C3%A9f%C3%A9rentiel%20de%20contr%C3%B4le%20-%20Sous-traitance.pdf" },
-        { "titre": "Décret du 18 février 2022 sur les conditions d'exercice (copie du Journal officiel publiée par le CNAPS)", "url": "https://cnaps.interieur.gouv.fr/content/download/4604/39490/file/JOE%2020220220%20-%20D%C3%A9cret%20conditions%20exercice%20APS.pdf" },
-        { "titre": "CNAPS : maltraitance animale, retrait de carte d'une agente cynophile", "url": "https://cnaps.interieur.gouv.fr/Actualites/Maltraitance-animale-le-CNAPS-retire-sa-carte-professionnelle-a-une-agente-cynophile" }
+        { "titre": "Décret du 18 février 2022 sur les conditions d'exercice (copie du Journal officiel publiée par le CNAPS)", "url": "https://cnaps.interieur.gouv.fr/content/download/4604/39490/file/JOE%2020220220%20-%20D%C3%A9cret%20conditions%20exercice%20APS.pdf" }
       ]
     },
     {
@@ -518,7 +516,7 @@
           "items": [
             {
               "h3": "Sur le terrain",
-              "texte": "Le chien reste en présence immédiate et continue de son maître et se tient en laisse dans les lieux publics. Les chiens de première catégorie sont interdits. Le code de déontologie interdit tout mauvais traitement : une condamnation pour maltraitance animale peut coûter la carte."
+              "texte": "Le chien reste en présence immédiate et continue de son maître et se tient en laisse dans les lieux publics. Les chiens de première catégorie sont interdits. Le code de déontologie interdit tout mauvais traitement envers le chien."
             },
             {
               "h3": "Le renouvellement",
