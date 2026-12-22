@@ -85,3 +85,6 @@ android-sdk/ -e
 # Environment files
 *.env
 *.env.*
+
+# 22/12/2026 : état d'IndexNow sur le serveur (deploy/indexnow.py), jamais dans git
+.indexnow-etat.json
