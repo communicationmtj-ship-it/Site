@@ -42,7 +42,7 @@ const data = {
       subsections: [
         {
           h3: 'Ce que rappelle le CNAPS',
-          content: 'Pour le Conseil national des activités privées de sécurité (CNAPS), les activités des services de sécurité incendie et d\'assistance à personnes ne relèvent pas de la surveillance humaine ou du gardiennage. Il précise aussi que l\'effectif de sécurité incendie imposé dans certains établissements ne peut pas remplacer, au poste de sécurité, l\'agent autorisé à exercer la surveillance.'
+          content: 'Pour le Conseil national des activités privées de sécurité (CNAPS), les activités des services de sécurité incendie et d\'assistance à personne (SSIAP) ne sont pas des activités de surveillance humaine ou de gardiennage, sans être pour autant incompatibles avec elles. Il précise aussi que l\'effectif de sécurité incendie imposé dans certains établissements ne peut pas remplacer, au poste de sécurité, l\'agent autorisé à exercer la surveillance.'
         },
         {
           h3: 'Un seul interlocuteur à Toulon',
