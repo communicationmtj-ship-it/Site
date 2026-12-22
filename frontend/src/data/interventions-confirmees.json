@@ -1,0 +1,9 @@
+{
+  "_regle": "Pages Nîmes (n° 337 et n° 347, 22/12/2026). Une ville ou un type de site n'entre ici qu'avec la réponse de Théo : ses mots exacts dans « confirmePar » et la date dans « date » (JJ/MM/AAAA). Vide = rien ne s'affiche sur le site. Chaque type de site s'écrit avec son article (« les entrepôts logistiques »), car la page dit « MTJ Sécurité Privée protège … ». Aucun client, aucune référence, aucun délai, aucun chiffre.",
+  "nimes": {
+    "villes": [],
+    "typesDeSites": [],
+    "confirmePar": "",
+    "date": ""
+  }
+}
