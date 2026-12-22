@@ -21,6 +21,8 @@ import ouest from '../../data/maitre-chien/villes-ouest.json';
 import est from '../../data/maitre-chien/villes-est.json';
 import nord from '../../data/maitre-chien/villes-nord.json';
 import { companyInfo, cnapsCompanies } from '../../data/mock';
+import confirmees from '../../data/interventions-confirmees.json';
+import { phrasesConfirmees } from './pageLocale';
 
 export const REGIONS = [
   { cle: 'sud', titre: 'Provence, Côte d\'Azur et Occitanie', pages: sud.pages },
@@ -95,6 +97,18 @@ const faqCommune = (p) => [
 const blocs = (liste) => (liste || []).map((i) => ({ h3: i.h3, content: i.texte, list: i.liste }));
 
 const sansDoublon = (liens) => liens.filter(Boolean).filter((l, i, tous) => tous.findIndex((m) => m.href === l.href) === i);
+
+// Pages Nîmes (pilote, 22/12/2026) : villes et types de sites donnés par Théo, même source que la page
+// « Sécurité privée à Nîmes » ; rien ne s'affiche tant que sa réponse datée n'y est pas. Une ville déjà nommée
+// par la page (la ville elle-même, communes tirées du logiciel) n'est pas répétée.
+const CONFIRMES_PAR_SLUG = { '/maitre-chien-nimes': confirmees.nimes };
+
+function faitsConfirmes(p) {
+  const c = CONFIRMES_PAR_SLUG[p.slug];
+  if (!c) return '';
+  const dejaNommees = [p.nom, ...(p.communes || [])];
+  return phrasesConfirmees({ ...c, villes: (c.villes || []).filter((v) => !dejaNommees.includes(v)) });
+}
 
 function sectionsVille(p) {
   return [
@@ -177,6 +191,8 @@ function introduction(p) {
     if (p.communes && p.communes.length) {
       phrases.push(`Aux alentours, MTJ Sécurité Privée a aussi déjà travaillé ${listeCommunes(p.communes)}.`);
     }
+    const faits = faitsConfirmes(p);
+    if (faits) phrases.push(faits);
     if (phrases.length) paragraphes.push(phrases.join(' '));
   }
   return paragraphes.join('\n\n');

@@ -80,13 +80,36 @@ const faqCommune = () => [
   },
 ];
 
+// Pages Nîmes (pilote, 22/12/2026 : « Prépare la structure en attendant, sans inventer de ville ni de
+// référence »). Villes et types de sites donnés par Théo, dans data/interventions-confirmees.json : ils ne sortent
+// que si sa réponse y est recopiée avec ses mots et sa date ; vide, la page reste exactement celle d'aujourd'hui.
+// Pas de titre nouveau (décision du 15/11/2026, gardée par test_site_choix_theo_13_11.py) : deux phrases du site
+// en ligne (« MTJ Sécurité Privée intervient … », « MTJ Sécurité Privée protège … ») ajoutées à l'introduction.
+export const reponseDeTheo = (c) =>
+  Boolean(c && c.confirmePar && /^\d{2}\/\d{2}\/\d{4}$/.test(c.date || '')
+    && ((c.villes || []).length || (c.typesDeSites || []).length));
+
+const listeEt = (items) => (items.length > 1 ? `${items.slice(0, -1).join(', ')} et ${items[items.length - 1]}` : items[0]);
+const aLaVille = (v) => (v.startsWith('Le ') ? `au ${v.slice(3)}` : v.startsWith('Les ') ? `aux ${v.slice(4)}` : `à ${v}`);
+
+export function phrasesConfirmees(c) {
+  if (!reponseDeTheo(c)) return '';
+  const phrases = [];
+  if ((c.villes || []).length) phrases.push(`MTJ Sécurité Privée intervient ${listeEt(c.villes.map(aLaVille))}.`);
+  if ((c.typesDeSites || []).length) phrases.push(`MTJ Sécurité Privée protège ${listeEt(c.typesDeSites)}.`);
+  return phrases.join(' ');
+}
+
 /**
  * Données d'une page de ville pour SeoPageLayout.
  * `leDepartement` : le département avec son article (« la Gironde », « l'Hérault », « les Bouches-du-Rhône ») ;
- * `voisines` : adresses des pages de villes proches.
+ * `voisines` : adresses des pages de villes proches ;
+ * `confirme` : villes et types de sites donnés par Théo (data/interventions-confirmees.json), affichés seulement
+ *   avec sa réponse datée.
  */
-export function pageLocale({ slug, ville, departement, leDepartement, code, region, voisines = [] }) {
+export function pageLocale({ slug, ville, departement, leDepartement, code, region, voisines = [], confirme }) {
   const lieu = `dans ${leDepartement} et en ${region}`;
+  const faits = phrasesConfirmees(confirme);
   return {
     slug,
     // Titre et description pour Google et les aperçus de partage : modèle en ligne de la page de Bordeaux
@@ -96,7 +119,7 @@ export function pageLocale({ slug, ville, departement, leDepartement, code, regi
     breadcrumbCurrent: `Sécurité privée à ${ville}`,
     areaServed: `${ville}, ${departement}, ${region}`,
     h1: `Sécurité Privée à ${ville} — ${departement} (${code})`,
-    introduction: `MTJ Sécurité Privée intervient à ${ville} et dans ${leDepartement}. ${SECTEUR_TITRE} - Zone d'intervention prioritaire avec nos équipes dédiées disponibles 24/7. Siège basé à Toulon.\n\nNotre engagement se traduit par des interventions professionnelles, un respect strict des réglementations en vigueur et une disponibilité 24h/24 et 7j/7.`,
+    introduction: `MTJ Sécurité Privée intervient à ${ville} et dans ${leDepartement}. ${SECTEUR_TITRE} - Zone d'intervention prioritaire avec nos équipes dédiées disponibles 24/7. Siège basé à Toulon.\n\nNotre engagement se traduit par des interventions professionnelles, un respect strict des réglementations en vigueur et une disponibilité 24h/24 et 7j/7.` + (faits ? `\n\n${faits}` : ''),
     sections: [sectionMetiers(ville, leDepartement), sectionDomaines()],
     faq: faqCommune(),
     conclusion: `Agents de sécurité qualifiés, équipes cynophiles, agents SSIAP et maîtres-chiens CYNODEX : l'ensemble de nos compétences est à votre disposition pour protéger vos sites, vos événements et vos biens.\n\nContactez-nous pour un devis gratuit et découvrez comment MTJ Sécurité Privée peut répondre à vos besoins de sécurité à ${ville}.`,
